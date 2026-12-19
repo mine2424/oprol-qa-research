@@ -1,100 +1,92 @@
-# 競合・代替・追加候補の台帳
+# 掲載範囲と確認状況
 
-更新：2026年10月27日。[機能・導線比較](competitor-flows.md)・[画面／動画](competitor-evidence/2026-10-27/gallery.html)
+一覧更新：2026年12月20日。
 
-最初の26サービスの一覧だけで調査対象を閉じないための台帳。初回25件に追加15件を加え、詳細比較は40件。製品群・サービス・参考基盤を含むため「直接競合40社」「市場を網羅した」とは数えない。Autestは指示により除外する。
+[製品一覧](index.md)・[同じ項目で比較](catalog-comparison.md)
 
-「詳細あり」は文書があるという状態で、全機能の実操作済みを意味しない。画像がある製品も、公開素材・操作型ツアー・ログイン後の実画面を区別する。
+既存の40件に、過去の競合比較、公開情報の追加調査、調査候補を統合し、**158件**を掲載しています。製品・サービス・実行基盤・研究・未確認候補を含み、競合企業数や市場の網羅率を示す数ではありません。
 
-## 初回の25件
+## 確認状況の読み方
 
-[TestSprite](competitor-products/testsprite.md)、[QA.tech](competitor-products/qatech.md)、[Momentic／Mo](competitor-products/momentic.md)、[Touchstone](competitor-products/touchstone.md)、[TestNeo](competitor-products/testneo.md)、[Validate.QA](competitor-products/validate.md)、[Canary](competitor-products/canary.md)、[QA Wolf Platform](competitor-products/qawolf.md)、[MagicPod本体](competitor-products/magicpod.md)、[Autify Aximo](competitor-products/autify.md)、[Docket](competitor-products/docket.md)、[Meticulous](competitor-products/meticulous.md)、[Autosana](competitor-products/autosana.md)、[QualGent](competitor-products/qualgent.md)、[Spur](competitor-products/spur.md)、[Revyl](competitor-products/revyl.md)、[TesterArmy](competitor-products/testerarmy.md)、[Swarm](competitor-products/swarm.md)、[Tookii](competitor-products/tookii.md)、[Uxia](competitor-products/uxia.md)、[MagicPod AIテストセンター](competitor-products/magicpod-center.md)、[SHIFT AIテストエージェント](competitor-products/shift.md)、[AGEST QA for AI駆動開発](competitor-products/agest.md)、[アットストリーム](competitor-products/atstream.md)、[TESTRA](competitor-products/testra.md)。
+| 表示 | 件数 | 意味 |
+| --- | ---: | --- |
+| 今回、公開資料を確認 | 33 | 今回、公式ページなどの公開資料を読解。実操作検証を意味しません。 |
+| 過去の詳細調査あり | 40 | 2026年10月の詳細ページ・画面・動画を継承。製品ごとの確認範囲を確認してください。 |
+| 過去の調査を統合 | 43 | 過去の調査記録を統合。機能・価格を一律に再確認したものではありません。 |
+| 追加調査が必要 | 42 | 名称・暫定分類のみ、または一次資料・提供状態の確認が残る候補です。 |
 
-## 追加した15件と選定理由
+一覧の更新日と、個々の機能・価格の確認日は異なります。取得できなかったページを、提供終了や非対応の証拠にはしません。
 
-| 比較対象 | 位置付け | 追加する理由 |
-| --- | --- | --- |
-| [mabl](competitor-products/mabl.md) | 回帰・開発工程の直接比較 | 既存テスト・フロー・要求資料をAgentの文脈に使い、作成・編集・実行・保守まで扱うため。 |
-| [testRigor](competitor-products/testrigor.md) | 自然言語テスト・回帰の直接比較 | 自然言語の手順、認証、APIとUIの接続、実行証跡までを同じsuiteで扱うため。 |
-| [Amikoo（MuukTest）](competitor-products/amikoo.md) | 探索・PR検証の直接比較 | coverage gapの発見から自社repoのPlaywright生成・修復までが初期顧客の仕事と重なるため。 |
-| [MuukTest Managed QA](competitor-products/muuktest-service.md) | 人・AIによる代行の比較 | 顧客に残る設計・保守の作業を引き取る購入理由で重なるため。 |
-| [Checksum](competitor-products/checksum.md) | 探索・PR・保守の直接比較 | 検出→生成→失敗の切分け→修復PRまでを明示し、継続QAの責任範囲が広いため。 |
-| [TestDriver](competitor-products/testdriver.md) | 開発工程・デスクトップ検証の直接比較 | 実desktop sandboxでPRを確かめ、拡張機能・ネイティブアプリも扱うため。 |
-| [Panaya Test Dynamix](competitor-products/panaya.md) | 要求・UAT・証跡管理の比較 | 要求とテスト・担当・証拠・不具合を結び、業務担当が受け入れ確認する工程で重なるため。 |
-| [Testsigma／Atto](competitor-products/testsigma.md) | 要求・実行・リリース判断の直接比較 | 要求・既存テスト・coverage・人のaccept・実行・release gateを一巡させるため。 |
-| [Katalon True Platform](competitor-products/katalon.md) | テスト運用全体の直接比較 | Studio・TestOps・TestCloud・TrueTestで作成から本番行動の再利用までをつなぐため。 |
-| [Tricentis Testim](competitor-products/testim.md) | 回帰自動化・既存QAの比較 | 既存チームが使う記録・安定したUI認識・再利用・CIを代替候補から外さないため。 |
-| [UserTesting](competitor-products/usertesting.md) | 人によるUX調査の代替・補完 | AIペルソナだけでなく、人の行動・発話を調べる既存の予算と作業も比較するため。 |
-| [Synthetic Users](competitor-products/synthetic-users.md) | 合成ユーザー調査の隣接比較 | Swarm・Tookii等と同じ調査予算で比較され得るが、ブラウザQAとは異なる成果だから。 |
-| [Browser Use](competitor-products/browser-use.md) | 実行基盤・内製代替の参考 | 顧客が開発Agentとbrowser基盤を組み合わせて内製する代替手段を把握するため。 |
-| [KaneAI（TestMu AI）](competitor-products/kaneai.md) | 要求・作成・実行・保守の直接比較 | 要求資料からのケース、実行前review、操作中の介入、版・環境・修復まで、Oprolの作業範囲に広く重なるため。 |
-| [BrowserStack AI（Test Management／LCA）](competitor-products/browserstack-ai.md) | 要求・作成・実行・保守の直接比較 | 既存の要求・手動ケース・環境・結果の基盤にAgentが入り、追加ツールを買わずにQAを進める代替になるため。 |
+## 分野別の掲載対象
 
-## 元資料にあり、引き続き確認が必要な候補
+分野は比較する仕事を軸にした編集上の分類です。複数分野にまたがる製品も、一つの主分類で表示します。
 
-以下はユーザー提供資料の第6〜8節に挙がっていた候補を残したもの。分類は元資料の暫定分類で、今回の現行機能・商用提供状態の確認ではない。実機の画像・動画を収録した製品数へ足さない。先に確認する理由も調査者の仮説。
+### 要求・品質判断（18件）
 
-| 候補 | 元資料の分類 | 次に確認する点 |
-| --- | --- | --- |
-| Quell | 要求・受け入れ | 提供継続と、要求・承認・証跡への実際の対応。Quellの取得失敗を事業終了の証明にしない。 |
-| Superflow AI | 要求・受け入れ | 提供継続と、要求・承認・証跡への実際の対応。Quellの取得失敗を事業終了の証明にしない。 |
-| Test-Lab.ai | 探索・問題発見 | 同名別製品を避け、公式の現行提供・操作方式・期待の根拠を確認。 |
-| SUSATest | 探索・問題発見 | 同名別製品を避け、公式の現行提供・操作方式・期待の根拠を確認。 |
-| Orion | 探索・問題発見 | 同名別製品を避け、公式の現行提供・操作方式・期待の根拠を確認。 |
-| SanityCheck | 探索・問題発見 | 同名別製品を避け、公式の現行提供・操作方式・期待の根拠を確認。 |
-| AnyTest | 探索・問題発見 | 同名別製品を避け、公式の現行提供・操作方式・期待の根拠を確認。 |
-| TestOptim AI | 探索・問題発見 | 同名別製品を避け、公式の現行提供・操作方式・期待の根拠を確認。 |
-| T-DASH | 回帰・自動化 | 現行の作成・実行・保守の画面、国内顧客の準備負担。 |
-| ATgo | 回帰・自動化 | 現行の作成・実行・保守の画面、国内顧客の準備負担。 |
-| Synthers AI | AIユーザー・UX | 実ブラウザ操作か画面評価・推定回答か、証拠と認証の方式。 |
-| ClickStorm | AIユーザー・UX | 実ブラウザ操作か画面評価・推定回答か、証拠と認証の方式。 |
-| FlowLens | AIユーザー・UX | 実ブラウザ操作か画面評価・推定回答か、証拠と認証の方式。 |
-| Crowdi | AIユーザー・UX | 実ブラウザ操作か画面評価・推定回答か、証拠と認証の方式。 |
-| PersonaIQ | AIユーザー・UX | 実ブラウザ操作か画面評価・推定回答か、証拠と認証の方式。 |
-| Mimiq | AIユーザー・UX | 実ブラウザ操作か画面評価・推定回答か、証拠と認証の方式。 |
-| Menso | UXの個別候補 | 正式提供・対象フロー・ローカル接続・現行デモ。 |
-| Percio | UXの個別候補 | 正式提供・対象フロー・ローカル接続・現行デモ。 |
-| Neophyte | UXの個別候補 | 正式提供・対象フロー・ローカル接続・現行デモ。 |
-| Jina | 開発工程 | 同名サービスとの同一性、PR検証・操作・報告の範囲。 |
-| Releaseworthy | QA代行 | 誰が設計・判断・保守するか、顧客に残る作業、納品資産。 |
-| Applause | QA代行 | 誰が設計・判断・保守するか、顧客に残る作業、納品資産。 |
-| Autify AI Coworker | QA代行 | 誰が設計・判断・保守するか、顧客に残る作業、納品資産。 |
-| STEMS AI（テクバン） | QA代行 | 誰が設計・判断・保守するか、顧客に残る作業、納品資産。 |
-| Nioh（bubo） | 要求・設計 | 要求の不足をどう扱うか、実アプリ実行との境界、一般提供の範囲。 |
-| Persona AI（シースリーレーヴ） | ユーザー・市場調査 | 合成回答・人の調査・実操作を分け、現在の提供条件を確認。 |
-| TOPPANのAIペルソナCX支援 | ユーザー・市場調査 | 合成回答・人の調査・実操作を分け、現在の提供条件を確認。 |
-| Idea Echo（日経リサーチ×Relic） | ユーザー・市場調査 | 合成回答・人の調査・実操作を分け、現在の提供条件を確認。 |
-| RapiQ | ユーザー・市場調査 | 合成回答・人の調査・実操作を分け、現在の提供条件を確認。 |
-| Avenir-UX | 実行基盤・研究 | 研究・OSS・商用品を区別。部品の操作能力をQA精度と数えない。 |
-| NTTの仕様・コード・テスト不整合検出技術 | 実行基盤・研究 | 研究・OSS・商用品を区別。部品の操作能力をQA精度と数えない。 |
-| Scarlatti／Synthia | 計画・提供状態 | 計画と提供済みの機能を分け、利用可能なデモを確認。 |
-| AGEST ZERO TEST | 同社別製品 | 今回調べた同社サービスとの対象・価格・成果物の違い。 |
-| MagicPod SiteRover | 同社別製品 | 今回調べた同社サービスとの対象・価格・成果物の違い。 |
-| Autify Nexus | 同社別製品 | 今回調べた同社サービスとの対象・価格・成果物の違い。 |
-| Octomind | 提供状態に留保 | 終了・残存ページ・現在の新規提供を一次情報で分ける。 |
-| Bugster | 提供状態に留保 | 終了・残存ページ・現在の新規提供を一次情報で分ける。 |
-| Propolis | 買収記録のある候補 | 独立製品の現行購入先か、統合後の機能か。元資料の買収記録を現状へ転記しない。 |
-| Preflight | 買収記録のある候補 | 独立製品の現行購入先か、統合後の機能か。元資料の買収記録を現状へ転記しない。 |
-| Hamming AI | 音声・セキュリティの隣接 | 業務Webの機能QAと別の検証対象。拡張範囲を検討する際に確認。 |
-| Casco | 音声・セキュリティの隣接 | 業務Webの機能QAと別の検証対象。拡張範囲を検討する際に確認。 |
+[Aucert](competitor-products/aucert.md)、[Acsim テスト](competitor-products/acsim.md)、[Reliqa](competitor-products/reliqa.md)、[Quell](competitor-products/quell.md)、[Autify Genesis／Autifyプラットフォーム](competitor-products/autify-genesis.md)、[Touchstone](competitor-products/touchstone.md)、[TestNeo](competitor-products/testneo.md)、[TESTRA](competitor-products/testra.md)、[Panaya Test Dynamix](competitor-products/panaya.md)、[Superflow AI](competitor-products/superflow-ai.md)、[Nioh（bubo）](competitor-products/nioh.md)、[ConTrack](competitor-products/contrack.md)、[CucumberStudio](competitor-products/cucumberstudio.md)、[Tricentis Tosca](competitor-products/tosca.md)、[Tricentis qTest](competitor-products/qtest.md)、[Qase](competitor-products/qase.md)、[TestRail](competitor-products/testrail.md)、[Xray](competitor-products/xray.md)
 
-## 追加探索先
+### AIテスト・回帰（50件）
 
-今回の40件に入れていないものも、次の条件で優先順位を見直す。これは未調査の候補一覧であり、現行機能・契約可能性の保証ではない。
+[AGEST ZERO TEST](competitor-products/agest-zero-test.md)、[TestSprite](competitor-products/testsprite.md)、[QA.tech](competitor-products/qatech.md)、[Momentic／Mo](competitor-products/momentic.md)、[Validate.QA](competitor-products/validate.md)、[Canary](competitor-products/canary.md)、[QA Wolf Platform](competitor-products/qawolf.md)、[MagicPod本体](competitor-products/magicpod.md)、[Autify Aximo](competitor-products/autify.md)、[Docket](competitor-products/docket.md)、[Meticulous](competitor-products/meticulous.md)、[Autosana](competitor-products/autosana.md)、[QualGent](competitor-products/qualgent.md)、[Spur](competitor-products/spur.md)、[Revyl](competitor-products/revyl.md)、[TesterArmy](competitor-products/testerarmy.md)、[mabl](competitor-products/mabl.md)、[testRigor](competitor-products/testrigor.md)、[Amikoo（MuukTest）](competitor-products/amikoo.md)、[Checksum](competitor-products/checksum.md)、[TestDriver](competitor-products/testdriver.md)、[Testsigma／Atto](competitor-products/testsigma.md)、[Katalon True Platform](competitor-products/katalon.md)、[Tricentis Testim](competitor-products/testim.md)、[KaneAI（TestMu AI）](competitor-products/kaneai.md)、[BrowserStack AI（Test Management／LCA）](competitor-products/browserstack-ai.md)、[Test-Lab.ai](competitor-products/test-lab-ai.md)、[SUSATest](competitor-products/susatest.md)、[Orion](competitor-products/orion.md)、[SanityCheck](competitor-products/sanitycheck.md)、[AnyTest](competitor-products/anytest.md)、[TestOptim AI](competitor-products/testoptim-ai.md)、[T-DASH](competitor-products/t-dash.md)、[ATgo](competitor-products/atgo.md)、[Scarlatti／Synthia](competitor-products/scarlatti-synthia.md)、[MagicPod SiteRover](competitor-products/magicpod-siterover.md)、[Autify Nexus](competitor-products/autify-nexus.md)、[Octomind](competitor-products/octomind.md)、[Bugster](competitor-products/bugster.md)、[Propolis](competitor-products/propolis.md)、[Preflight](competitor-products/preflight.md)、[GoQA](competitor-products/goqa.md)、[BugBrain](competitor-products/bugbrain.md)、[Replay QA](competitor-products/replay-qa.md)、[UiPath Autonomous Testing](competitor-products/uipath.md)、[Applitools Autonomous](competitor-products/applitools.md)、[Functionize Studio](competitor-products/functionize.md)、[Reflect](competitor-products/reflect.md)、[Rainforest QA](competitor-products/rainforest-qa.md)、[AGEST ZERO TEST Lite](competitor-products/agest-zero-test-lite.md)
 
-| 探索先 | 比較を補う仕事 | 次の確認 |
-| --- | --- | --- |
-| Tricentis Tosca／qTest | 企業の業務テスト、要求・承認・管理 | Testimとは別単位で、実際の作成・実行・証拠・変更管理を見る |
-| Qase／TestRail／Xray | 兼務QAのケース・手動実行・要求・証跡管理 | AI実行ツールを加えず既存管理基盤だけで済む範囲を見る |
-| Reflect | 記録・自然言語のWeb回帰 | 現在の提供名・組織・作成と失敗レビューのUIを確認 |
-| PlaywrightのAgent・既存の開発Agent＋browser基盤 | 追加SaaSを買わない内製 | 同じ期待・時間・人の作業量で、準備・判定・証拠管理がどこまで残るか |
+### UX・ユーザー調査（24件）
 
-## 次に掘る基準
+[Synthers AI](competitor-products/synthers-ai.md)、[Synthetic Users（syntheticusers.io）](competitor-products/synthetic-users-io.md)、[Swarm](competitor-products/swarm.md)、[Tookii](competitor-products/tookii.md)、[Uxia](competitor-products/uxia.md)、[UserTesting](competitor-products/usertesting.md)、[Synthetic Users（syntheticusers.com）](competitor-products/synthetic-users.md)、[ClickStorm](competitor-products/clickstorm.md)、[FlowLens（UX）](competitor-products/flowlens.md)、[Crowdi](competitor-products/crowdi.md)、[PersonaIQ](competitor-products/personaiq.md)、[Mimiq](competitor-products/mimiq.md)、[Menso](competitor-products/menso.md)、[Percio](competitor-products/percio.md)、[Neophyte](competitor-products/neophyte.md)、[Persona AI（シースリーレーヴ）](competitor-products/persona-ai.md)、[TOPPANのAIペルソナCX支援](competitor-products/toppan-persona-cx.md)、[Idea Echo（日経リサーチ×Relic）](competitor-products/idea-echo.md)、[RapiQ](competitor-products/rapiq.md)、[CBrowser](competitor-products/cbrowser.md)、[Phanera](competitor-products/phanera.md)、[Versive](competitor-products/versive.md)、[Typeform Research Flow](competitor-products/typeform-research.md)、[Userbrain](competitor-products/userbrain.md)
 
-1. 初期顧客が同じ確認業務・予算の代替として使うか。
-2. URL以外に、要求・期待・認証・データ・人の作業を何が必要か。
-3. 作成だけでなく、失敗の診断・修復差分・再実行・次回の保守へ戻れるか。
-4. 公開の画面・実行デモ・操作動画に到達できるか。問い合わせフォームの画像では補わない。
-5. 提供済み・Alpha／Beta・計画・提供不明を機能単位で分けられるか。
+### QA代行・支援（20件）
 
-公開情報の不足は非対応の証拠ではない。候補数の多さを調査の深さ・性能の順位として使わない。
+[DeNA DAAQ](competitor-products/dena-daaq.md)、[MagicPod AIテストセンター](competitor-products/magicpod-center.md)、[SHIFT AIテストエージェント](competitor-products/shift.md)、[AGEST QA for AI駆動開発](competitor-products/agest.md)、[アットストリーム](competitor-products/atstream.md)、[MuukTest Managed QA](competitor-products/muuktest-service.md)、[Releaseworthy](competitor-products/releaseworthy.md)、[Applause](competitor-products/applause.md)、[AutifyのQA支援（AI Coworker・Pro Service）](competitor-products/autify-ai-coworker.md)、[STEMS AI（テクバン）](competitor-products/stems-ai.md)、[Bug0](competitor-products/bug0.md)、[バルテス](competitor-products/valtes.md)、[QA Wolf Service](competitor-products/qawolf-service.md)、[テスター10](competitor-products/tester10.md)、[Qualy（クオリー）](competitor-products/qualy.md)、[SHIFT ソフトウェアテスト・第三者検証](competitor-products/shift-testing.md)、[ベリサーブ 第三者検証・品質保証](competitor-products/veriserve-testing.md)、[AGEST ソフトウェアテスト・第三者検証](competitor-products/agest-testing.md)、[ポールトゥウィン（PTW）ソフトウェアテスト](competitor-products/pole-to-win.md)、[パーソル（対象サービス要確認）](competitor-products/persol-qa.md)
+
+### 開発・コードレビュー（11件）
+
+[Capy](competitor-products/capy.md)、[Jina](competitor-products/jina.md)、[Kiro](competitor-products/kiro.md)、[Claude Code](competitor-products/claude-code.md)、[Codex](competitor-products/codex.md)、[Devin](competitor-products/devin.md)、[GitHub Copilot coding agent](competitor-products/copilot-coding-agent.md)、[Cursor Cloud Agents](competitor-products/cursor-cloud-agents.md)、[Jules](competitor-products/jules.md)、[Factory](competitor-products/factory.md)、[CodeRabbit](competitor-products/coderabbit.md)
+
+### リリース・品質観測（7件）
+
+[LaunchDarkly](competitor-products/launchdarkly.md)、[Runway](competitor-products/runway.md)、[Checkly](competitor-products/checkly.md)、[Sentry](competitor-products/sentry.md)、[PostHog](competitor-products/posthog.md)、[LogRocket](competitor-products/logrocket.md)、[Datadog](competitor-products/datadog.md)
+
+### 実行基盤・OSS（18件）
+
+[Midscene.js](competitor-products/midscene.md)、[Peach](competitor-products/peach.md)、[OpenShell](competitor-products/openshell.md)、[Browser Use](competitor-products/browser-use.md)、[Playwright／Test Agents／MCP](competitor-products/playwright.md)、[Maestro](competitor-products/maestro.md)、[Appium](competitor-products/appium.md)、[Stagehand](competitor-products/stagehand.md)、[Skyvern](competitor-products/skyvern.md)、[Magnitude](competitor-products/magnitude.md)、[Shortest](competitor-products/shortest.md)、[Explorbot](competitor-products/explorbot.md)、[Mobile Agent Testers](competitor-products/mobile-agent-testers.md)、[Web Agent Testers](competitor-products/web-agent-testers.md)、[Explore-Compile-Replay（ECR）](competitor-products/ecr.md)、[GraphWalker](competitor-products/graphwalker.md)、[agent-device](competitor-products/agent-device.md)、[Cypress／Test Replay](competitor-products/cypress.md)
+
+### 研究・参考技術（4件）
+
+[NVIDIA NOCA](competitor-products/noca.md)、[Theta（Weight Space Labs）](competitor-products/theta.md)、[Avenir-UX](competitor-products/avenir-ux.md)、[NTTの仕様・コード・テスト不整合検出技術](competitor-products/ntt-mismatch-detection.md)
+
+### 製品の同定待ち（6件）
+
+[Hamming AI](competitor-products/hamming-ai.md)、[Casco](competitor-products/casco.md)、[Rook](competitor-products/rook.md)、[Remy](competitor-products/remy.md)、[ReplayQA.app](competitor-products/replayqa-app.md)、[AI Coworker（提供元未特定）](competitor-products/ai-coworker-unidentified.md)
+
+## 同名製品・旧名称・製品と代行の扱い
+
+| 対象 | 整理方法 |
+| --- | --- |
+| Synthetic Users | syntheticusers.comの合成回答者調査と、syntheticusers.ioの実ブラウザ検証を別ページにしています。Synthers AIも別製品です。 |
+| Replay QA | replay.ioの製品と、提供元未特定のReplayQA.appを分離しています。 |
+| Autify | Aximo・Genesis・Nexusの過去の機能比較を残し、国内のAutifyプラットフォーム契約への統合を注記しています。Pro ServiceはQA支援の比較枠です。 |
+| QA Wolf・MuukTest | 製品利用と、人が設計・運用・保守を引き取るサービスを別ページで比較しています。 |
+| AGEST | QA for AI駆動開発・ZERO TEST・ZERO TEST Lite・第三者検証を混同しません。Liteは今回の公式確認で補足した関連製品です。 |
+| Runway | runway.teamのリリース管理を指します。動画生成の同名製品ではありません。 |
+| AI Coworker | 提供元が未特定の名称は、Autifyへ推測で統合せず候補として残しています。 |
+
+## 画像・動画の範囲
+
+既存の[2026年10月27日のギャラリー](competitor-evidence/2026-10-27/gallery.html)を保存しています。新たに統合したページの公式デモや動画は、各ページのリンクから確認できます。未収録の製品にはその状態を表示し、画像のないページから存在しないギャラリーへ移動するリンクは出しません。
+
+R（実画面の読取操作）・S（公開サンプル操作）・V（公式の画面・動画）・D（公開文書）・U（未確認）の区分と、過去の実行範囲は[比較の見どころ](competitor-flows.md)を参照してください。
+
+## 集計の対象外にした参照情報
+
+[実行環境・操作部品の参照付録](research-references.md)には、競合の仕事の代替としてではなく、構成要素として調べた36件を残しています。掲載対象の件数には加えていません。
+
+Base44は価格設定の参考として挙がったものです。[公開料金](https://base44.com/pricing)への参照を残し、QA機能の比較対象には数えていません。
+
+手作業、フリーランスQA、QA採用、PM/PdMによる確認など、製品名のない一般的な代替手段も件数には加えていません。命名調査の商標候補、評価ベンチマーク、個別の研究手法は、競合製品として扱っていません。
+
+既存の公開台帳で除外されていたAutestは、今回も掲載していません。
+
+## 出典と更新
+
+各製品ページに公式サイト・公式文書・公開リポジトリ・確認範囲を記載しています。出典を特定できない候補は、その状態を明示しています。社内の資金計画、個人情報、非公開の契約・意思決定は掲載対象に含めていません。
+
+[2026年10月時点の公開候補台帳](https://github.com/mine2424/oprol-qa-research/blob/49a15ac0f2f9697572643df31eea0899448e8d9a/content/competitor-inventory.md)・[2026年10月の市場と価格](02-competitors.md)は、過去の調査として参照できます。

@@ -1,6 +1,8 @@
-# Synthetic Users — 機能・導線・画面
+# Synthetic Users（syntheticusers.com） — 機能・導線・画面
 
 確認日：2026年10月27日。[全体比較](../competitor-flows.md)・[画面／動画ギャラリー](../competitor-evidence/2026-10-27/gallery.html#synthetic-users)
+
+このページは **syntheticusers.com** の合成回答者による調査を扱います。実ブラウザで目標達成を試す [syntheticusers.io](synthetic-users-io.md)、および [Synthers AI](synthers-ai.md) は別の比較対象です。
 
 ## 調査範囲
 

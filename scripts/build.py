@@ -1,4 +1,4 @@
-"""Render the explicitly selected research documents through GitHub's GFM API."""
+"""Build the public research catalog and archived evidence locally."""
 
 import concurrent.futures
 import hashlib
@@ -9,8 +9,9 @@ from pathlib import Path
 import re
 import subprocess
 
-from presentation import comparison_notes, contents, directory, image_viewer
+from presentation import comparison_notes, contents, image_viewer
 from media import posters, previews
+from catalog import comparison, directory, export_catalog, load_catalog, sync_documents
 
 ROOT = Path(__file__).resolve().parents[1]
 CONTENT = ROOT / "content"
@@ -19,6 +20,7 @@ CACHE = ROOT / ".render-cache"
 BASE_URL = "https://mine2424.github.io/oprol-qa-research/"
 NAV = [
     ("index.html", "製品一覧"),
+    ("catalog-comparison.html", "比較表"),
     ("competitor-evidence/2026-10-27/gallery.html", "画像と動画"),
     ("02-competitors.html", "市場と価格"),
 ]
@@ -45,13 +47,13 @@ def rewrite_link(match):
 
 
 def render_markdown(source):
-    digest = hashlib.sha256(source.encode()).hexdigest()
+    digest = hashlib.sha256(("marked-17.0.5\n" + source).encode()).hexdigest()
     cached = CACHE / (digest + ".html")
     if cached.exists():
         return cached.read_text()
     result = subprocess.run(
-        ["gh", "api", "markdown", "--method", "POST", "--input", "-"],
-        input=json.dumps({"text": source, "mode": "gfm"}),
+        [os.environ.get("CODEX_PRIMARY_RUNTIME_NODE", "node"), str(ROOT / "scripts/render-markdown.mjs")],
+        input=source,
         text=True, capture_output=True, check=True,
     )
     cached.write_text(result.stdout)
@@ -59,11 +61,12 @@ def render_markdown(source):
 
 
 def wrap(title, body, page):
-    description = "AI QA・テスト支援40製品／サービスの機能・導線・画面・動画を整理した調査資料。確認日と未確認範囲を明記。"
+    catalog = load_catalog()
+    description = f'AI QA・テスト支援{len(catalog["products"])}件の製品・サービス・実行基盤・調査候補を整理。機能、出典、確認日、画像・動画を比較できます。'
     canonical = BASE_URL + str(page.relative_to(SITE))
     is_gallery = page.name == "gallery.html"
     is_directory = page in (SITE / "index.html", SITE / "competitor-products/README.html")
-    body, toc = (body, "") if is_gallery or is_directory else contents(body)
+    body, toc = (body, "") if is_gallery or is_directory or page.name == "catalog-comparison.html" else contents(body)
     product = page.parent.name == "competitor-products" and page.name != "README.html"
     breadcrumb = f'<p class="breadcrumb"><a href="{relative("index.html", page)}">製品一覧</a><span aria-hidden="true"> / </span>{html.escape(title.split(" — ")[0])}</p>' if product else ""
     page_class = "page-gallery" if is_gallery else "page-document"
@@ -80,13 +83,13 @@ def wrap(title, body, page):
 <meta property="og:image" content="{BASE_URL}social.png">
 <link rel="canonical" href="{canonical}">
 <link rel="icon" href="{relative('favicon.svg', page)}" type="image/svg+xml">
-<link rel="stylesheet" href="{relative('styles.css', page)}?v=5">
-<link rel="stylesheet" href="{relative('research.css', page)}?v=5">
+<link rel="stylesheet" href="{relative('styles.css', page)}?v=6">
+<link rel="stylesheet" href="{relative('research.css', page)}?v=6">
 </head><body><a class="skip" href="#content">本文へ移動</a>
-<header class="site-header"><div class="header-inner"><div class="header-top"><a class="brand" href="{relative('index.html', page)}">Oprol QA <span>Research</span></a><span class="edition">競合調査 / 2026.10.27</span></div>{navigation(page)}</div></header>
+<header class="site-header"><div class="header-inner"><div class="header-top"><a class="brand" href="{relative('index.html', page)}">Oprol QA <span>Research</span></a><span class="edition">一覧更新 / {catalog['updated_on'].replace('-', '.')}</span></div>{navigation(page)}</div></header>
 <div class="page-layout {page_class}{' with-toc' if toc else ''}"><main id="content" tabindex="-1">{breadcrumb}{body}</main>{toc}</div>
-<footer><p><a href="{relative('competitor-flows.html', page)}">比較の見どころ</a> · <a href="{relative('competitor-inventory.html', page)}">調査対象について</a> · <a href="{relative('competitor-evidence/2026-10-27/README.html', page)}">画像・動画の出典と確認方法</a></p><p>2026年10月27日版 · 各社の画面・映像の権利は各権利者に帰属します。</p></footer>
-{image_viewer()}<script src="{relative('site.js', page)}?v=5" defer></script></body></html>'''
+<footer><p><a href="{relative('competitor-flows.html', page)}">比較の見どころ</a> · <a href="{relative('competitor-inventory.html', page)}">掲載範囲と確認状況</a> · <a href="{relative('competitor-evidence/2026-10-27/README.html', page)}">画像・動画の出典と確認方法</a></p><p>機能・価格の確認日は各ページに記載 · 各社の画面・映像の権利は各権利者に帰属します。</p></footer>
+{image_viewer()}<script src="{relative('site.js', page)}?v=6" defer></script></body></html>'''
 
 
 def build_document(source, poster_paths):
@@ -104,11 +107,13 @@ def build_document(source, poster_paths):
     if target in (SITE / "index.html", SITE / "competitor-products/README.html"):
         title = "AI QA・テスト支援ツール比較"
         body = directory(poster_paths, target)
+    elif target.name == "catalog-comparison.html":
+        body = comparison(target)
     elif target.parent.name == "competitor-products":
         body = previews(body, target, poster_paths)
     body = body.replace(">全体比較</a>", ">比較の見どころ</a>")
     target.write_text(wrap(title, body, target))
-    print(target.relative_to(SITE), flush=True)
+    return target
 
 
 def build_gallery(poster_paths):
@@ -140,7 +145,10 @@ def build_gallery(poster_paths):
 
 if __name__ == "__main__":
     CACHE.mkdir(exist_ok=True)
+    sync_documents()
+    export_catalog()
     poster_paths = posters()
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
-        list(pool.map(lambda source: build_document(source, poster_paths), sorted(CONTENT.rglob("*.md"))))
+        built = list(pool.map(lambda source: build_document(source, poster_paths), sorted(CONTENT.rglob("*.md"))))
     build_gallery(poster_paths)
+    print(f"Built {len(built) + 1} HTML pages and catalog CSV/JSON.")

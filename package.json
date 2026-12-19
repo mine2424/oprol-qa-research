@@ -1,0 +1,13 @@
+{
+  "name": "oprol-qa-research",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Public, source-attributed QA competitor research catalog",
+  "scripts": {
+    "build": "python3 scripts/build.py",
+    "check": "python3 scripts/check_site.py"
+  },
+  "dependencies": {
+    "marked": "17.0.5"
+  }
+}

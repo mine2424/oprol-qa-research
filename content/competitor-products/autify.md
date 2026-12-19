@@ -2,6 +2,8 @@
 
 確認日：2026年10月27日。[全体比較](../competitor-flows.md)・[画面／動画ギャラリー](../competitor-evidence/2026-10-27/gallery.html#autify)
 
+> **2026年12月20日追記**：[国内公式の案内](https://autify.jp/platform)では、Genesis・Aximo・NexusはAutifyプラットフォーム契約に統合されています。以下は10月時点のAximoの機能・画面の調査記録です。現在も3製品を別契約で提供しているという意味ではありません。[Genesis／プラットフォーム](autify-genesis.md)・[Nexus](autify-nexus.md)も参照できます。
+
 ## 調査範囲
 
 Aximoは自然言語の期待から対象画面を操作し、ログ・結果へ進む。Autifyの他製品と混同しない。

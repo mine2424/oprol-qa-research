@@ -3,26 +3,60 @@ const normalize = (text) => text.normalize("NFKC").toLowerCase().trim();
 document.querySelectorAll("[data-filter-root]").forEach((root) => {
   const input = root.querySelector("[data-filter-query]");
   const items = [...root.querySelectorAll("[data-filter-item]")];
-  const update = () => {
+  const category = root.querySelector("[data-filter-category]");
+  const status = root.querySelector("[data-filter-status]");
+  const sort = root.querySelector("[data-filter-sort]");
+  const list = root.querySelector("[data-filter-list]");
+  const params = new URLSearchParams(window.location.search);
+  input.value = params.get("q") || "";
+  const setSelect = (select, value) => {
+    if (select && [...select.options].some((option) => option.value === value)) {
+      select.value = value;
+    }
+  };
+  setSelect(category, params.get("category") || "");
+  setSelect(status, params.get("status") || "");
+  setSelect(sort, params.get("sort") || "default");
+  const searchable = new Map(items.map((item) => [item, normalize(item.dataset.search || item.textContent)]));
+  const update = (writeUrl = true) => {
     const terms = normalize(input.value).split(/\s+/).filter(Boolean);
     let count = 0;
     items.forEach((item) => {
-      item.hidden = !terms.every((term) =>
-        normalize(item.textContent).includes(term),
-      );
+      item.hidden = !terms.every((term) => searchable.get(item).includes(term)) ||
+        Boolean(category?.value && item.dataset.category !== category.value) ||
+        Boolean(status?.value && item.dataset.status !== status.value);
       if (!item.hidden) count++;
     });
+    if (list && sort) {
+      [...items].sort((a, b) => {
+        if (sort.value === "name") return a.dataset.name.localeCompare(b.dataset.name, "ja");
+        if (sort.value === "newest") return b.dataset.date.localeCompare(a.dataset.date) || Number(a.dataset.order) - Number(b.dataset.order);
+        return Number(a.dataset.order) - Number(b.dataset.order);
+      }).forEach((item) => list.append(item));
+    }
     root.querySelector("[data-filter-count]").textContent =
       `${count} / ${items.length} 件`;
     root.querySelector("[data-filter-empty]").hidden = count > 0;
+    if (writeUrl) {
+      const url = new URL(window.location.href);
+      for (const [key, value] of [["q", input.value.trim()], ["category", category?.value], ["status", status?.value], ["sort", sort?.value === "default" ? "" : sort?.value]]) {
+        if (value) url.searchParams.set(key, value);
+        else url.searchParams.delete(key);
+      }
+      window.history.replaceState(null, "", url);
+    }
   };
-  input.addEventListener("input", update);
+  input.addEventListener("input", () => update());
+  [category, status, sort].filter(Boolean).forEach((select) => select.addEventListener("change", () => update()));
   root.querySelector("[data-filter-reset]").addEventListener("click", () => {
     input.value = "";
+    if (category) category.value = "";
+    if (status) status.value = "";
+    if (sort) sort.value = "default";
     update();
     input.focus();
   });
-  update();
+  update(false);
 });
 
 document.querySelectorAll(".page-toc details").forEach((details) => {

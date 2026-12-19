@@ -44,6 +44,9 @@ def previews(body, page, poster_paths):
 
     def anchor(match):
         url, label = match[1], match[2]
+        # Remote official media remain source links until collected and inspected.
+        if url.startswith(("https://", "http://")):
+            return match[0]
         if "<img" in label:
             return match[0]
         if url.endswith(".mp4"):
