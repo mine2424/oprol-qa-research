@@ -4,7 +4,7 @@
 
 [製品一覧](index.md)・[掲載範囲](competitor-inventory.md)
 
-過去の調査で、QAの仕組みを実装する構成要素として参照した36件です。機能の現行確認や商用契約の比較を完了した一覧ではありません。競合の製品数には加算しません。
+過去の調査で、QAの仕組みを実装する構成要素として参照した35件です。機能の現行確認や商用契約の比較を完了した一覧ではありません。競合の製品数には加算しません。Sauce Labsは過去の世界市場調査との照合により[本編の比較ページ](competitor-products/sauce-labs.md)へ移しました。
 
 | 名称 | 調べた位置付け | 過去に参照した公開資料 |
 | --- | --- | --- |
@@ -24,7 +24,6 @@
 | AWS Device Farm | デバイスクラウド | [公開資料1](https://aws.amazon.com/device-farm/pricing/) |
 | Firebase Test Lab | デバイスクラウド | [公開資料1](https://firebase.google.com/docs/test-lab/usage-quotas-pricing) |
 | Genymotion | デバイス実行環境 | [公開資料1](https://www.genymotion.com/pricing/) |
-| Sauce Labs | ブラウザ・デバイスクラウド | 対応する一次資料の再確認が必要 |
 | Claude Managed Agents | Agentの実行基盤 | [公開資料1](https://platform.claude.com/docs/en/managed-agents/overview) / [公開資料2](https://platform.claude.com/docs/en/managed-agents/self-hosted-sandboxes) |
 | Chrome DevTools MCP | ブラウザ操作部品 | [公開資料1](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
 | Mobile Next mobile-mcp／mobilecli | モバイル操作部品 | [公開資料1](https://github.com/mobile-next/mobile-mcp) / [公開資料2](https://github.com/mobile-next/mobilecli/blob/main/LICENSE) |

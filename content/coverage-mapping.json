@@ -1,0 +1,950 @@
+{
+  "audit_date": "2026-12-20",
+  "recovered_market_names_unmapped": 0,
+  "new_products": [
+    {
+      "name": "GIHOZ／GIHOZ AI",
+      "slug": "gihoz"
+    },
+    {
+      "name": "Sauce Labs（Sauce AI／AURA）",
+      "slug": "sauce-labs"
+    },
+    {
+      "name": "ACCELQ（Autopilot）",
+      "slug": "accelq"
+    },
+    {
+      "name": "Leapwork（Play／Flow）",
+      "slug": "leapwork"
+    },
+    {
+      "name": "BugBug",
+      "slug": "bugbug"
+    },
+    {
+      "name": "Cerberus Testing",
+      "slug": "cerberus-testing"
+    },
+    {
+      "name": "Testin XAgent（云测）",
+      "slug": "testin-xagent"
+    },
+    {
+      "name": "Alibaba Cloud 云效（Testhub）",
+      "slug": "alibaba-yunxiao-testhub"
+    },
+    {
+      "name": "Huawei CodeArts TestPlan",
+      "slug": "huawei-codearts-testplan"
+    },
+    {
+      "name": "Tencent WeTest",
+      "slug": "tencent-wetest"
+    },
+    {
+      "name": "MeterSphere",
+      "slug": "metersphere"
+    },
+    {
+      "name": "ONES テスト管理",
+      "slug": "ones-test-management"
+    },
+    {
+      "name": "Apifox",
+      "slug": "apifox"
+    },
+    {
+      "name": "Airtest Project",
+      "slug": "airtest"
+    },
+    {
+      "name": "AIQVE ONE テストサービス",
+      "slug": "aiqve-one"
+    },
+    {
+      "name": "QyrusAI",
+      "slug": "qyrusai"
+    },
+    {
+      "name": "Keploy",
+      "slug": "keploy"
+    },
+    {
+      "name": "スマートテストプロ-RT（クオリティ・アイ）",
+      "slug": "smarttestpro-rt"
+    },
+    {
+      "name": "AGEST TFACT",
+      "slug": "agest-tfact"
+    },
+    {
+      "name": "2WINS × PTW E2Eテスト設計システム",
+      "slug": "2wins-ptw-e2e-design"
+    },
+    {
+      "name": "DAIJOBU（AI駆動開発QA）",
+      "slug": "daijobu"
+    },
+    {
+      "name": "Radineer AI×テスト自動化代行",
+      "slug": "radineer-test-automation"
+    }
+  ],
+  "coverage_note": "検索で回収できた過去の市場比較名称は掲載先または対象外の理由へ対応付けた。全会話の全文取得を意味しない。",
+  "mapping": [
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "Momentic",
+      "disposition": "already_listed",
+      "slugs": [
+        "momentic"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "QA Wolf",
+      "disposition": "already_listed",
+      "slugs": [
+        "qawolf",
+        "qawolf-service"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "mabl",
+      "disposition": "already_listed",
+      "slugs": [
+        "mabl"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "TestSprite",
+      "disposition": "already_listed",
+      "slugs": [
+        "testsprite"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "Quell",
+      "disposition": "already_listed",
+      "slugs": [
+        "quell"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "Functionize",
+      "disposition": "already_listed",
+      "slugs": [
+        "functionize"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "testRigor",
+      "disposition": "already_listed",
+      "slugs": [
+        "testrigor"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "SmartBear",
+      "disposition": "alias",
+      "slugs": [
+        "cucumberstudio",
+        "reflect"
+      ],
+      "note": "企業総称。過去に個別比較した製品へ関連付け、企業カードを重複追加しない。"
+    },
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "Sauce Labs",
+      "disposition": "new_missing",
+      "slugs": [
+        "sauce-labs"
+      ],
+      "note": "旧版では実行環境の参考付録のみ。AIテスト製品として本編へ移す。"
+    },
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "ACCELQ",
+      "disposition": "new_missing",
+      "slugs": [
+        "accelq"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "Virtuoso QA",
+      "disposition": "alias",
+      "slugs": [
+        "touchstone"
+      ],
+      "note": "既存Touchstoneの公式URLはvirtuosoqa.com/touchstone。別称とURLを照合済み。"
+    },
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "QA.tech",
+      "disposition": "already_listed",
+      "slugs": [
+        "qatech"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "Leapwork",
+      "disposition": "new_missing",
+      "slugs": [
+        "leapwork"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "Tricentis",
+      "disposition": "alias",
+      "slugs": [
+        "tosca",
+        "testim",
+        "qtest"
+      ],
+      "note": "企業総称。既存の個別製品へ関連付ける。"
+    },
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "BugBug",
+      "disposition": "new_missing",
+      "slugs": [
+        "bugbug"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "Cerberus Testing",
+      "disposition": "new_missing",
+      "slugs": [
+        "cerberus-testing"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "Uxia",
+      "disposition": "already_listed",
+      "slugs": [
+        "uxia"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "Testin XAgent",
+      "disposition": "new_missing",
+      "slugs": [
+        "testin-xagent"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "Alibaba 云效",
+      "disposition": "new_missing",
+      "slugs": [
+        "alibaba-yunxiao-testhub"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "Huawei CodeArts",
+      "disposition": "new_missing",
+      "slugs": [
+        "huawei-codearts-testplan"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "Tencent WeTest",
+      "disposition": "new_missing",
+      "slugs": [
+        "tencent-wetest"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "MeterSphere",
+      "disposition": "new_missing",
+      "slugs": [
+        "metersphere"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "ONES",
+      "disposition": "new_missing",
+      "slugs": [
+        "ones-test-management"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "Apifox",
+      "disposition": "new_missing",
+      "slugs": [
+        "apifox"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "Airtest",
+      "disposition": "new_missing",
+      "slugs": [
+        "airtest"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "MagicPod",
+      "disposition": "already_listed",
+      "slugs": [
+        "magicpod"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "Autify",
+      "disposition": "alias",
+      "slugs": [
+        "autify",
+        "autify-genesis",
+        "autify-nexus",
+        "autify-ai-coworker"
+      ],
+      "note": "製品ファミリーを既存の個別カードへ対応。"
+    },
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "SHIFT ネムラナイ",
+      "disposition": "alias",
+      "slugs": [
+        "shift"
+      ],
+      "note": "既存SHIFT AIテストエージェントの別称。"
+    },
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "ベリサーブ TESTRA",
+      "disposition": "already_listed",
+      "slugs": [
+        "testra"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "AGEST ZERO TEST",
+      "disposition": "already_listed",
+      "slugs": [
+        "agest-zero-test"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "T-DASH",
+      "disposition": "already_listed",
+      "slugs": [
+        "t-dash"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "AIQVE ONE",
+      "disposition": "new_missing",
+      "slugs": [
+        "aiqve-one"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "BrowserStack",
+      "disposition": "already_listed",
+      "slugs": [
+        "browserstack-ai"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "TestMu AI",
+      "disposition": "alias",
+      "slugs": [
+        "kaneai"
+      ],
+      "note": "旧LambdaTestとKaneAIを同じ関連製品として整理。"
+    },
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "Testsigma",
+      "disposition": "already_listed",
+      "slugs": [
+        "testsigma"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "QyrusAI",
+      "disposition": "new_missing",
+      "slugs": [
+        "qyrusai"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "Keploy",
+      "disposition": "new_missing",
+      "slugs": [
+        "keploy"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "Katalon",
+      "disposition": "already_listed",
+      "slugs": [
+        "katalon"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-15 世界・中国比較",
+      "name": "Applitools",
+      "disposition": "already_listed",
+      "slugs": [
+        "applitools"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-06 初回UAT競合比較",
+      "name": "Uxia",
+      "disposition": "already_listed",
+      "slugs": [
+        "uxia"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-06 初回UAT競合比較",
+      "name": "Synthers AI",
+      "disposition": "already_listed",
+      "slugs": [
+        "synthers-ai"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-06 初回UAT競合比較",
+      "name": "QA.tech",
+      "disposition": "already_listed",
+      "slugs": [
+        "qatech"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-06 初回UAT競合比較",
+      "name": "Momentic/Mo",
+      "disposition": "already_listed",
+      "slugs": [
+        "momentic"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-06 初回UAT競合比較",
+      "name": "TestSprite",
+      "disposition": "already_listed",
+      "slugs": [
+        "testsprite"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-06 初回UAT競合比較",
+      "name": "Autify Aximo/Nexus/AI Coworker",
+      "disposition": "already_listed",
+      "slugs": [
+        "autify",
+        "autify-nexus",
+        "autify-ai-coworker"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-06 初回UAT競合比較",
+      "name": "ClickStorm",
+      "disposition": "already_listed",
+      "slugs": [
+        "clickstorm"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-06 初回UAT競合比較",
+      "name": "FlowLens",
+      "disposition": "already_listed",
+      "slugs": [
+        "flowlens"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-06 初回UAT競合比較",
+      "name": "Crowdi",
+      "disposition": "already_listed",
+      "slugs": [
+        "crowdi"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-06 初回UAT競合比較",
+      "name": "Synthetic Users",
+      "disposition": "alias",
+      "slugs": [
+        "synthetic-users",
+        "synthetic-users-io"
+      ],
+      "note": "履歴の総称のみでは.com/.ioを一意に同定できない。両製品を別カードで保持し、同一製品とはみなさない。"
+    },
+    {
+      "group": "2026-10-06 初回UAT競合比較",
+      "name": "Spur",
+      "disposition": "already_listed",
+      "slugs": [
+        "spur"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-06 初回UAT競合比較",
+      "name": "QA Wolf",
+      "disposition": "already_listed",
+      "slugs": [
+        "qawolf",
+        "qawolf-service"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-06 初回UAT競合比較",
+      "name": "Panaya",
+      "disposition": "already_listed",
+      "slugs": [
+        "panaya"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-06 初回UAT競合比較",
+      "name": "Applause",
+      "disposition": "already_listed",
+      "slugs": [
+        "applause"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-06 初回UAT競合比較",
+      "name": "UserTesting",
+      "disposition": "already_listed",
+      "slugs": [
+        "usertesting"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-06 初回UAT競合比較",
+      "name": "mabl",
+      "disposition": "already_listed",
+      "slugs": [
+        "mabl"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-06 初回UAT競合比較",
+      "name": "testRigor",
+      "disposition": "already_listed",
+      "slugs": [
+        "testrigor"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-06 初回UAT競合比較",
+      "name": "Browser Use",
+      "disposition": "already_listed",
+      "slugs": [
+        "browser-use"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-06 初回UAT競合比較",
+      "name": "MagicPod/SiteRover",
+      "disposition": "already_listed",
+      "slugs": [
+        "magicpod",
+        "magicpod-siterover"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-10-06 初回UAT競合比較",
+      "name": "SHIFT/ネムラナイ",
+      "disposition": "already_listed",
+      "slugs": [
+        "shift",
+        "shift-testing"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-11-09 国内AIテスト比較",
+      "name": "クオリティ・アイ／スマートテストプロ-RT",
+      "disposition": "new_missing",
+      "slugs": [
+        "smarttestpro-rt"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-11-09 国内AIテスト比較",
+      "name": "AGEST TFACT",
+      "disposition": "new_missing",
+      "slugs": [
+        "agest-tfact"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-11-09 国内AIテスト比較",
+      "name": "2WINS×ポールトゥウィン",
+      "disposition": "new_missing",
+      "slugs": [
+        "2wins-ptw-e2e-design"
+      ],
+      "note": "共同研究・PTW内部利用の事例。別売SaaSと表現しない。"
+    },
+    {
+      "group": "2026-11-09 国内AIテスト比較",
+      "name": "DAIJOBU",
+      "disposition": "new_missing",
+      "slugs": [
+        "daijobu"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-11-09 国内AIテスト比較",
+      "name": "Acsim",
+      "disposition": "already_listed",
+      "slugs": [
+        "acsim"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-11-09 国内AIテスト比較",
+      "name": "DeNA DAAQ",
+      "disposition": "already_listed",
+      "slugs": [
+        "dena-daaq"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-11-09 国内AIテスト比較",
+      "name": "TESTRA",
+      "disposition": "already_listed",
+      "slugs": [
+        "testra"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-11-09 国内AIテスト比較",
+      "name": "SHIFT ネムラナイ",
+      "disposition": "already_listed",
+      "slugs": [
+        "shift"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-11-09 国内AIテスト比較",
+      "name": "ATgo",
+      "disposition": "already_listed",
+      "slugs": [
+        "atgo"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-11-09 国内AIテスト比較",
+      "name": "Nioh",
+      "disposition": "already_listed",
+      "slugs": [
+        "nioh"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-11-09 国内AIテスト比較",
+      "name": "MagicPod Autopilot",
+      "disposition": "alias",
+      "slugs": [
+        "magicpod"
+      ],
+      "note": "既存製品の機能として整理。"
+    },
+    {
+      "group": "2026-11-09 国内AIテスト比較",
+      "name": "Autest",
+      "disposition": "excluded",
+      "slugs": [],
+      "note": "前回からの明示的な除外を維持。"
+    },
+    {
+      "group": "2026-09-22 国内・海外競合台帳",
+      "name": "Autify（Genesis/Aximo/Nexus/AI Coworker）",
+      "disposition": "already_listed",
+      "slugs": [
+        "autify-genesis",
+        "autify",
+        "autify-nexus",
+        "autify-ai-coworker"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-09-22 国内・海外競合台帳",
+      "name": "MagicPod/Autopilot",
+      "disposition": "already_listed",
+      "slugs": [
+        "magicpod"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-09-22 国内・海外競合台帳",
+      "name": "TESTRA",
+      "disposition": "already_listed",
+      "slugs": [
+        "testra"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-09-22 国内・海外競合台帳",
+      "name": "T-DASH/T-DASH Pro",
+      "disposition": "alias",
+      "slugs": [
+        "t-dash"
+      ],
+      "note": "Proを別サービスとして重複計上しない。"
+    },
+    {
+      "group": "2026-09-22 国内・海外競合台帳",
+      "name": "ATgo",
+      "disposition": "already_listed",
+      "slugs": [
+        "atgo"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-09-22 国内・海外競合台帳",
+      "name": "GIHOZ/GIHOZ AI",
+      "disposition": "new_missing",
+      "slugs": [
+        "gihoz"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-09-22 国内・海外競合台帳",
+      "name": "SiteRover",
+      "disposition": "already_listed",
+      "slugs": [
+        "magicpod-siterover"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-09-22 国内・海外競合台帳",
+      "name": "SHIFT/ベリサーブのQAサービス",
+      "disposition": "already_listed",
+      "slugs": [
+        "shift-testing",
+        "veriserve-testing"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-09-22 国内・海外競合台帳",
+      "name": "QA Wolf",
+      "disposition": "already_listed",
+      "slugs": [
+        "qawolf",
+        "qawolf-service"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-09-22 国内・海外競合台帳",
+      "name": "mabl",
+      "disposition": "already_listed",
+      "slugs": [
+        "mabl"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-09-22 国内・海外競合台帳",
+      "name": "Momentic",
+      "disposition": "already_listed",
+      "slugs": [
+        "momentic"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-09-22 国内・海外競合台帳",
+      "name": "Rainforest QA",
+      "disposition": "already_listed",
+      "slugs": [
+        "rainforest-qa"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-09-22 国内・海外競合台帳",
+      "name": "testRigor",
+      "disposition": "already_listed",
+      "slugs": [
+        "testrigor"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-09-22 国内・海外競合台帳",
+      "name": "TestSprite",
+      "disposition": "already_listed",
+      "slugs": [
+        "testsprite"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-09-22 国内・海外競合台帳",
+      "name": "QA.tech",
+      "disposition": "already_listed",
+      "slugs": [
+        "qatech"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-09-22 国内・海外競合台帳",
+      "name": "KaneAI/TestMu AI（旧LambdaTest）",
+      "disposition": "already_listed",
+      "slugs": [
+        "kaneai"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-09-22 国内・海外競合台帳",
+      "name": "BrowserStack",
+      "disposition": "already_listed",
+      "slugs": [
+        "browserstack-ai"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-09-22 国内・海外競合台帳",
+      "name": "Qase",
+      "disposition": "already_listed",
+      "slugs": [
+        "qase"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-09-22 国内・海外競合台帳",
+      "name": "Meticulous",
+      "disposition": "already_listed",
+      "slugs": [
+        "meticulous"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-09-22 国内・海外競合台帳",
+      "name": "Functionize Studio",
+      "disposition": "already_listed",
+      "slugs": [
+        "functionize"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-09-22 国内・海外競合台帳",
+      "name": "Tricentis Tosca",
+      "disposition": "already_listed",
+      "slugs": [
+        "tosca"
+      ],
+      "note": ""
+    },
+    {
+      "group": "2026-09-22 国内・海外競合台帳",
+      "name": "Playwright Test Agents＋AIコーディングエージェント",
+      "disposition": "already_listed",
+      "slugs": [
+        "playwright"
+      ],
+      "note": "構成要素として既存掲載。特定されていないAI製品を新たに推測しない。"
+    }
+  ]
+}

@@ -1,18 +1,24 @@
-# AutifyのQA支援（AI Coworker・Pro Service） — 機能・導線・出典
+# Autify Pro Service — 機能・導線・出典
 
-原調査の確認日：2026-12-18。一覧への統合：2026-12-20。
+公開資料を再確認：2026-12-20。一覧への統合：2026-12-20。
 
 [製品一覧](../index.md)・[比較表](../catalog-comparison.md)・[掲載範囲](../competitor-inventory.md)
 
-**分類：QA代行・支援 / 過去の調査を統合**
+**分類：QA代行・支援 / 今回、公開資料を確認**
 
-別名・関連名称：Autify AI Coworker / Autify Pro Service / Autify ProService
+別名・関連名称：Autify AI Coworker / Autify Pro Service / Autify ProService / AutifyのQA支援
+
+## 今回の確認結果（2026-12-20）
+
+**記載を更新**。公開資料の読解であり、製品内での実操作・性能の検証ではありません。
+
+- 旧AI CoworkerのURLが現行Pro Serviceへ転送されることを確認しました。過去名称を検索用に残し、現在の窓口と提供内容をPro Serviceに更新しました。
 
 ## 調査範囲
 
-AIとQA専門家による運用支援を比較する枠。AI CoworkerとPro Serviceの両名称について、同一性と現在の提供範囲を確認する。
+Autify Pro ServiceはQAコンサルティング、AI導入、テスト運用代行、内製化を支援します。専門家がAutifyの各機能とAgentを組み合わせて設計・実行・保守を担います。
 
-2026-12-18の調査記録を統合しました。今回、機能・料金・提供状態を一律に再確認したものではありません。
+2026-12-20に公式ページ・公式文書または公開リポジトリを読解しました。記載の機能・提供条件の確認であり、製品内での実行や性能の検証ではありません。
 
 ## 人の担当と比較上の着眼点
 
@@ -24,12 +30,11 @@ AIとQA専門家による運用支援を比較する枠。AI CoworkerとPro Serv
 
 ## 料金・提供条件
 
-現行価格は未確認。利用枠・実行環境・最低契約・サポート範囲を公式資料で確認。
+個別相談。Autifyプラットフォームの製品契約と、支援サービスの範囲・費用を分けて確認します。
 
 ## 未確認事項・制約
 
-- AI CoworkerとPro Serviceの現行名称・契約範囲の同一性は再確認する。別カードで二重計上しない。
-- このページは公開資料または過去の調査記録の整理です。製品を実行した性能比較は行っていません。
+- URLの転送は確認済みですが、旧契約からの移行条件や全機能の同一性まで確認したものではありません。
 
 ## 画面・動画・デモ
 
@@ -37,6 +42,6 @@ AIとQA専門家による運用支援を比較する枠。AI CoworkerとPro Serv
 
 ## 出典
 
-- [公式資料 1](https://autify.jp/products/ai-coworker)
+- [現行Pro Service](https://autify.jp/products/proservice)
 
-- [公式資料 2](https://autify.jp/products/proservice)
+- [旧AI Coworkerの入口](https://autify.jp/products/ai-coworker)

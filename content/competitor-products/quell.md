@@ -1,16 +1,22 @@
 # Quell — 機能・導線・出典
 
-原調査の確認日：2026-12-16。一覧への統合：2026-12-20。
+再確認を試行：2026-12-20（確認が残る）。一覧への統合：2026-12-20。
 
 [製品一覧](../index.md)・[比較表](../catalog-comparison.md)・[掲載範囲](../competitor-inventory.md)
 
 **分類：要求・品質判断 / 過去の調査を統合**
 
+## 今回の確認結果（2026-12-20）
+
+**確認が残る**。公開資料の読解であり、製品内での実操作・性能の検証ではありません。
+
+- 公式トップを再取得できず、過去の公式ブログと検索収録の範囲に留まりました。提供終了とは判断せず、現行の利用可否・機能・料金は未確定のまま残します。
+
 ## 調査範囲
 
 受け入れ条件を基にテストを生成・実行するUAT製品。チケット、プレビュー環境、部門別Agent、バグ起票とビルド単位の結果管理をつなぐ。
 
-公式公開文書は取得できたが、旧記事の内容。現行ページの安定した再取得と利用画面の確認は未完了のため、現行確認日を設定しない。
+公式トップを再取得できず、過去の公式ブログと検索収録の範囲に留まりました。提供終了とは判断せず、現行の利用可否・機能・料金は未確定のまま残します。
 
 ## 作業の流れ
 
@@ -51,8 +57,6 @@
 
 ## 出典
 
-- [公式トップ](https://www.quellit.ai/)
+- [過去の公式v2紹介](https://www.quellit.ai/blog/quell-v2-0-launching-the-next-generation-of-intelligent-uat)
 
-- [公式v2発表（2025年7月28日）](https://www.quellit.ai/blog/quell-v2-0-launching-the-next-generation-of-intelligent-uat)
-
-- [公式機能解説（2025年6月10日）](https://www.quellit.ai/blog/bofu-10-unique-features-of-quell-that-solve-your-biggest-challenges)
+- [再確認対象の公式トップ](https://www.quellit.ai/)

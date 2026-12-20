@@ -11,7 +11,7 @@ import subprocess
 
 from presentation import comparison_notes, contents, image_viewer
 from media import posters, previews
-from catalog import comparison, directory, export_catalog, load_catalog, sync_documents
+from catalog import comparison, directory, export_catalog, load_catalog, review_document, sync_documents
 
 ROOT = Path(__file__).resolve().parents[1]
 CONTENT = ROOT / "content"
@@ -21,6 +21,7 @@ BASE_URL = "https://mine2424.github.io/oprol-qa-research/"
 NAV = [
     ("index.html", "製品一覧"),
     ("catalog-comparison.html", "比較表"),
+    ("coverage-review.html", "更新・漏れ確認"),
     ("competitor-evidence/2026-10-27/gallery.html", "画像と動画"),
     ("02-competitors.html", "市場と価格"),
 ]
@@ -98,6 +99,15 @@ def build_document(source, poster_paths):
     text = source.read_text()
     title = text.splitlines()[0].removeprefix("# ")
     body = render_markdown(text)
+    if target.parent.name == "competitor-products":
+        product = next((p for p in load_catalog()["products"] if p["slug"] == target.stem), None)
+        if product and product.get("detail_source") == "markdown" and product.get("current_check"):
+            # The 2026-10-27 Markdown remains byte-for-byte unchanged in source.
+            title = f'{product["name"]} — 機能・導線・画面'
+            archived = re.sub(r'<h1[^>]*>.*?</h1>', '', body, count=1, flags=re.S)
+            archived = re.sub(r'<(/?)h([2-5])(?=[ >])', lambda m: f'<{m[1]}h{int(m[2])+1}', archived)
+            current = render_markdown(f'# {title}\n\n{review_document(product, full=True)}')
+            body = current + '<hr><h2 id="archived-research">過去の詳細調査（2026-10-27）</h2><p>以下は当時の本文と画面・動画の記録です。現在の提供条件は上の確認結果を参照してください。</p>' + archived
     body = re.sub(r'(href|src)="([^"]+)"', rewrite_link, body)
     body = body.replace('<img ', '<img loading="lazy" ')
     body = re.sub(r'<table(?: [^>]*)?>(.*?)</table>', r'<div class="table-scroll" role="region" aria-label="比較表。横にスクロールできます" tabindex="0"><table>\1</table></div>', body, flags=re.S)

@@ -9,7 +9,7 @@ import re
 import sys
 from urllib.parse import unquote, urlsplit
 
-from catalog import CATEGORIES, STATUSES, load_catalog
+from catalog import CATEGORIES, STATUSES, CHECK_OUTCOMES, load_catalog
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "site"
@@ -89,6 +89,14 @@ def check():
         for related_slug, _ in product.get("related_slugs", []):
             if related_slug not in slugs:
                 errors.append(f"Missing related product: {product['slug']} -> {related_slug}")
+        check = product.get("current_check", {})
+        if catalog.get("coverage_review") and (not check.get("checked_on") or check.get("outcome") not in CHECK_OUTCOMES or not check.get("notes")):
+            errors.append(f"Incomplete recheck record: {product['slug']}")
+    review = catalog.get("coverage_review")
+    if review:
+        added = [row["slug"] for row in review["additions"]]
+        if len(set(added)) != len(added) or not set(added) <= slugs or review["baseline_count"] + len(added) != len(products):
+            errors.append("Coverage audit additions do not reconcile with the catalog")
     serialized = json.dumps(catalog, ensure_ascii=False)
     if re.search(r"libfile_|/workspace/|mine2424/QA-Mesh|\"provenance\"", serialized):
         errors.append("Internal source identifiers found in public catalog")
@@ -100,6 +108,10 @@ def check():
     for product in legacy:
         if product["gallery_slug"] not in gallery.ids:
             errors.append(f"Missing archived gallery section: {product['slug']}")
+        if product.get("current_check"):
+            body = (SITE / f"competitor-products/{product['slug']}.html").read_text()
+            if "今回の確認結果" not in body or 'id="archived-research"' not in body or "2026年10月27日" not in body:
+                errors.append(f"Current review or dated legacy detail missing: {product['slug']}")
     if errors:
         print("Validation failed:")
         print("\n".join(f"- {error}" for error in errors))

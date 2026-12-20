@@ -2,18 +2,18 @@
 
 一覧更新：2026年12月20日。
 
-[製品一覧](index.md)・[同じ項目で比較](catalog-comparison.md)
+[製品一覧](index.md)・[同じ項目で比較](catalog-comparison.md)・[掲載漏れの確認と更新結果](coverage-review.md)
 
-既存の40件に、過去の競合比較、公開情報の追加調査、調査候補を統合し、**158件**を掲載しています。製品・サービス・実行基盤・研究・未確認候補を含み、競合企業数や市場の網羅率を示す数ではありません。
+既存の40件に、過去の競合比較、公開情報の追加調査、調査候補を統合し、**181件**を掲載しています。製品・サービス・実行基盤・研究・未確認候補を含み、競合企業数や市場の網羅率を示す数ではありません。
 
 ## 確認状況の読み方
 
 | 表示 | 件数 | 意味 |
 | --- | ---: | --- |
-| 今回、公開資料を確認 | 33 | 今回、公式ページなどの公開資料を読解。実操作検証を意味しません。 |
-| 過去の詳細調査あり | 40 | 2026年10月の詳細ページ・画面・動画を継承。製品ごとの確認範囲を確認してください。 |
-| 過去の調査を統合 | 43 | 過去の調査記録を統合。機能・価格を一律に再確認したものではありません。 |
-| 追加調査が必要 | 42 | 名称・暫定分類のみ、または一次資料・提供状態の確認が残る候補です。 |
+| 今回、公開資料を確認 | 161 | 今回、公式ページなどの公開資料を読解。ベータや終了告知も含み、実操作や一般提供の保証ではありません。 |
+| 過去の詳細調査あり | 3 | 2026年10月の詳細ページ・画面・動画を継承。製品ごとの確認範囲を確認してください。 |
+| 過去の調査を統合 | 8 | 過去の調査記録を統合。今回の取得でも現行の確認が残る部分があります。 |
+| 追加調査が必要 | 9 | 名称・暫定分類のみ、または一次資料・提供状態の確認が残る候補です。 |
 
 一覧の更新日と、個々の機能・価格の確認日は異なります。取得できなかったページを、提供終了や非対応の証拠にはしません。
 
@@ -21,41 +21,41 @@
 
 分野は比較する仕事を軸にした編集上の分類です。複数分野にまたがる製品も、一つの主分類で表示します。
 
-### 要求・品質判断（18件）
+### 要求・品質判断（23件）
 
-[Aucert](competitor-products/aucert.md)、[Acsim テスト](competitor-products/acsim.md)、[Reliqa](competitor-products/reliqa.md)、[Quell](competitor-products/quell.md)、[Autify Genesis／Autifyプラットフォーム](competitor-products/autify-genesis.md)、[Touchstone](competitor-products/touchstone.md)、[TestNeo](competitor-products/testneo.md)、[TESTRA](competitor-products/testra.md)、[Panaya Test Dynamix](competitor-products/panaya.md)、[Superflow AI](competitor-products/superflow-ai.md)、[Nioh（bubo）](competitor-products/nioh.md)、[ConTrack](competitor-products/contrack.md)、[CucumberStudio](competitor-products/cucumberstudio.md)、[Tricentis Tosca](competitor-products/tosca.md)、[Tricentis qTest](competitor-products/qtest.md)、[Qase](competitor-products/qase.md)、[TestRail](competitor-products/testrail.md)、[Xray](competitor-products/xray.md)
+[Aucert](competitor-products/aucert.md)、[Acsim テスト](competitor-products/acsim.md)、[Reliqa](competitor-products/reliqa.md)、[Quell](competitor-products/quell.md)、[Autify Genesis／Autifyプラットフォーム](competitor-products/autify-genesis.md)、[Virtuoso QA／Touchstone](competitor-products/touchstone.md)、[TestNeo](competitor-products/testneo.md)、[TESTRA](competitor-products/testra.md)、[Panaya Test Dynamix](competitor-products/panaya.md)、[Superflow AI](competitor-products/superflow-ai.md)、[Nioh（仁王／bubo）](competitor-products/nioh.md)、[ConTrack](competitor-products/contrack.md)、[CucumberStudio](competitor-products/cucumberstudio.md)、[Tricentis qTest](competitor-products/qtest.md)、[Qase](competitor-products/qase.md)、[TestRail](competitor-products/testrail.md)、[Xray Test Management for Jira](competitor-products/xray.md)、[GIHOZ／GIHOZ AI](competitor-products/gihoz.md)、[Alibaba Cloud 云效（Testhub）](competitor-products/alibaba-yunxiao-testhub.md)、[Huawei CodeArts TestPlan](competitor-products/huawei-codearts-testplan.md)、[MeterSphere](competitor-products/metersphere.md)、[ONES テスト管理](competitor-products/ones-test-management.md)、[AGEST TFACT](competitor-products/agest-tfact.md)
 
-### AIテスト・回帰（50件）
+### AIテスト・回帰（60件）
 
-[AGEST ZERO TEST](competitor-products/agest-zero-test.md)、[TestSprite](competitor-products/testsprite.md)、[QA.tech](competitor-products/qatech.md)、[Momentic／Mo](competitor-products/momentic.md)、[Validate.QA](competitor-products/validate.md)、[Canary](competitor-products/canary.md)、[QA Wolf Platform](competitor-products/qawolf.md)、[MagicPod本体](competitor-products/magicpod.md)、[Autify Aximo](competitor-products/autify.md)、[Docket](competitor-products/docket.md)、[Meticulous](competitor-products/meticulous.md)、[Autosana](competitor-products/autosana.md)、[QualGent](competitor-products/qualgent.md)、[Spur](competitor-products/spur.md)、[Revyl](competitor-products/revyl.md)、[TesterArmy](competitor-products/testerarmy.md)、[mabl](competitor-products/mabl.md)、[testRigor](competitor-products/testrigor.md)、[Amikoo（MuukTest）](competitor-products/amikoo.md)、[Checksum](competitor-products/checksum.md)、[TestDriver](competitor-products/testdriver.md)、[Testsigma／Atto](competitor-products/testsigma.md)、[Katalon True Platform](competitor-products/katalon.md)、[Tricentis Testim](competitor-products/testim.md)、[KaneAI（TestMu AI）](competitor-products/kaneai.md)、[BrowserStack AI（Test Management／LCA）](competitor-products/browserstack-ai.md)、[Test-Lab.ai](competitor-products/test-lab-ai.md)、[SUSATest](competitor-products/susatest.md)、[Orion](competitor-products/orion.md)、[SanityCheck](competitor-products/sanitycheck.md)、[AnyTest](competitor-products/anytest.md)、[TestOptim AI](competitor-products/testoptim-ai.md)、[T-DASH](competitor-products/t-dash.md)、[ATgo](competitor-products/atgo.md)、[Scarlatti／Synthia](competitor-products/scarlatti-synthia.md)、[MagicPod SiteRover](competitor-products/magicpod-siterover.md)、[Autify Nexus](competitor-products/autify-nexus.md)、[Octomind](competitor-products/octomind.md)、[Bugster](competitor-products/bugster.md)、[Propolis](competitor-products/propolis.md)、[Preflight](competitor-products/preflight.md)、[GoQA](competitor-products/goqa.md)、[BugBrain](competitor-products/bugbrain.md)、[Replay QA](competitor-products/replay-qa.md)、[UiPath Autonomous Testing](competitor-products/uipath.md)、[Applitools Autonomous](competitor-products/applitools.md)、[Functionize Studio](competitor-products/functionize.md)、[Reflect](competitor-products/reflect.md)、[Rainforest QA](competitor-products/rainforest-qa.md)、[AGEST ZERO TEST Lite](competitor-products/agest-zero-test-lite.md)
+[AGEST ZERO TEST](competitor-products/agest-zero-test.md)、[TestSprite](competitor-products/testsprite.md)、[QA.tech](competitor-products/qatech.md)、[Momentic／Mo](competitor-products/momentic.md)、[Validate.QA](competitor-products/validate.md)、[Canary](competitor-products/canary.md)、[QA Wolf Platform](competitor-products/qawolf.md)、[MagicPod本体](competitor-products/magicpod.md)、[Autify Aximo](competitor-products/autify.md)、[Docket](competitor-products/docket.md)、[Meticulous](competitor-products/meticulous.md)、[Autosana](competitor-products/autosana.md)、[QualGent](competitor-products/qualgent.md)、[Spur](competitor-products/spur.md)、[Revyl](competitor-products/revyl.md)、[TesterArmy](competitor-products/testerarmy.md)、[mabl](competitor-products/mabl.md)、[testRigor](competitor-products/testrigor.md)、[Amikoo（MuukTest）](competitor-products/amikoo.md)、[Checksum](competitor-products/checksum.md)、[Testsigma／Atto](competitor-products/testsigma.md)、[Katalon True Platform](competitor-products/katalon.md)、[Tricentis Testim](competitor-products/testim.md)、[KaneAI（TestMu AI）](competitor-products/kaneai.md)、[BrowserStack AI（Test Management／LCA）](competitor-products/browserstack-ai.md)、[Test-Lab.ai](competitor-products/test-lab-ai.md)、[SUSATest](competitor-products/susatest.md)、[Orion](competitor-products/orion.md)、[SanityCheck](competitor-products/sanitycheck.md)、[AnyTest](competitor-products/anytest.md)、[TestOptim AI](competitor-products/testoptim-ai.md)、[T-DASH（Standard／Pro）](competitor-products/t-dash.md)、[ATgo](competitor-products/atgo.md)、[MagicPod SiteRover](competitor-products/magicpod-siterover.md)、[Autify Nexus](competitor-products/autify-nexus.md)、[Octomind](competitor-products/octomind.md)、[Bugster](competitor-products/bugster.md)、[Propolis](competitor-products/propolis.md)、[Preflight（Applitools買収）](competitor-products/preflight.md)、[Hamming AI](competitor-products/hamming-ai.md)、[Casco](competitor-products/casco.md)、[GoQA](competitor-products/goqa.md)、[BugBrain](competitor-products/bugbrain.md)、[Replay QA](competitor-products/replay-qa.md)、[UiPath Autonomous Testing](competitor-products/uipath.md)、[Applitools Autonomous](competitor-products/applitools.md)、[Functionize Studio](competitor-products/functionize.md)、[Tricentis Tosca](competitor-products/tosca.md)、[Reflect](competitor-products/reflect.md)、[Rainforest QA](competitor-products/rainforest-qa.md)、[AGEST ZERO TEST Lite](competitor-products/agest-zero-test-lite.md)、[Sauce Labs（Sauce AI／AURA）](competitor-products/sauce-labs.md)、[ACCELQ（Autopilot）](competitor-products/accelq.md)、[Leapwork（Play／Flow）](competitor-products/leapwork.md)、[BugBug](competitor-products/bugbug.md)、[Testin XAgent（云测）](competitor-products/testin-xagent.md)、[Tencent WeTest](competitor-products/tencent-wetest.md)、[Apifox](competitor-products/apifox.md)、[QyrusAI](competitor-products/qyrusai.md)、[Keploy](competitor-products/keploy.md)
 
-### UX・ユーザー調査（24件）
+### UX・ユーザー調査（25件）
 
-[Synthers AI](competitor-products/synthers-ai.md)、[Synthetic Users（syntheticusers.io）](competitor-products/synthetic-users-io.md)、[Swarm](competitor-products/swarm.md)、[Tookii](competitor-products/tookii.md)、[Uxia](competitor-products/uxia.md)、[UserTesting](competitor-products/usertesting.md)、[Synthetic Users（syntheticusers.com）](competitor-products/synthetic-users.md)、[ClickStorm](competitor-products/clickstorm.md)、[FlowLens（UX）](competitor-products/flowlens.md)、[Crowdi](competitor-products/crowdi.md)、[PersonaIQ](competitor-products/personaiq.md)、[Mimiq](competitor-products/mimiq.md)、[Menso](competitor-products/menso.md)、[Percio](competitor-products/percio.md)、[Neophyte](competitor-products/neophyte.md)、[Persona AI（シースリーレーヴ）](competitor-products/persona-ai.md)、[TOPPANのAIペルソナCX支援](competitor-products/toppan-persona-cx.md)、[Idea Echo（日経リサーチ×Relic）](competitor-products/idea-echo.md)、[RapiQ](competitor-products/rapiq.md)、[CBrowser](competitor-products/cbrowser.md)、[Phanera](competitor-products/phanera.md)、[Versive](competitor-products/versive.md)、[Typeform Research Flow](competitor-products/typeform-research.md)、[Userbrain](competitor-products/userbrain.md)
+[Synthers AI](competitor-products/synthers-ai.md)、[Synthetic Users（syntheticusers.io）](competitor-products/synthetic-users-io.md)、[Swarm](competitor-products/swarm.md)、[Tookii](competitor-products/tookii.md)、[Uxia](competitor-products/uxia.md)、[UserTesting](competitor-products/usertesting.md)、[Synthetic Users（syntheticusers.com）](competitor-products/synthetic-users.md)、[ClickStorm](competitor-products/clickstorm.md)、[FlowLens（UX）](competitor-products/flowlens.md)、[Crowdi](competitor-products/crowdi.md)、[PersonaIQ](competitor-products/personaiq.md)、[Mimiq AI](competitor-products/mimiq.md)、[Menso](competitor-products/menso.md)、[Percio](competitor-products/percio.md)、[Neophyte](competitor-products/neophyte.md)、[Persona AI（シースリーレーヴ）](competitor-products/persona-ai.md)、[TOPPANのAIペルソナCX支援](competitor-products/toppan-persona-cx.md)、[Idea Echo powered by NIKKEI AMP](competitor-products/idea-echo.md)、[RapiQ](competitor-products/rapiq.md)、[Scarlatti／Synthia（開発中）](competitor-products/scarlatti-synthia.md)、[CBrowser](competitor-products/cbrowser.md)、[Phanera](competitor-products/phanera.md)、[Versive](competitor-products/versive.md)、[Typeform Research Flow](competitor-products/typeform-research.md)、[Userbrain](competitor-products/userbrain.md)
 
-### QA代行・支援（20件）
+### QA代行・支援（24件）
 
-[DeNA DAAQ](competitor-products/dena-daaq.md)、[MagicPod AIテストセンター](competitor-products/magicpod-center.md)、[SHIFT AIテストエージェント](competitor-products/shift.md)、[AGEST QA for AI駆動開発](competitor-products/agest.md)、[アットストリーム](competitor-products/atstream.md)、[MuukTest Managed QA](competitor-products/muuktest-service.md)、[Releaseworthy](competitor-products/releaseworthy.md)、[Applause](competitor-products/applause.md)、[AutifyのQA支援（AI Coworker・Pro Service）](competitor-products/autify-ai-coworker.md)、[STEMS AI（テクバン）](competitor-products/stems-ai.md)、[Bug0](competitor-products/bug0.md)、[バルテス](competitor-products/valtes.md)、[QA Wolf Service](competitor-products/qawolf-service.md)、[テスター10](competitor-products/tester10.md)、[Qualy（クオリー）](competitor-products/qualy.md)、[SHIFT ソフトウェアテスト・第三者検証](competitor-products/shift-testing.md)、[ベリサーブ 第三者検証・品質保証](competitor-products/veriserve-testing.md)、[AGEST ソフトウェアテスト・第三者検証](competitor-products/agest-testing.md)、[ポールトゥウィン（PTW）ソフトウェアテスト](competitor-products/pole-to-win.md)、[パーソル（対象サービス要確認）](competitor-products/persol-qa.md)
+[DeNA DAAQ](competitor-products/dena-daaq.md)、[MagicPod AIテストセンター](competitor-products/magicpod-center.md)、[SHIFT ネムラナイ](competitor-products/shift.md)、[AGEST QA for AI駆動開発](competitor-products/agest.md)、[アットストリーム](competitor-products/atstream.md)、[MuukTest Managed QA](competitor-products/muuktest-service.md)、[TestDriver](competitor-products/testdriver.md)、[Releaseworthy](competitor-products/releaseworthy.md)、[Applause](competitor-products/applause.md)、[Autify Pro Service](competitor-products/autify-ai-coworker.md)、[STEMS AI（テクバン）](competitor-products/stems-ai.md)、[Bug0](competitor-products/bug0.md)、[バルテス](competitor-products/valtes.md)、[QA Wolf Service](competitor-products/qawolf-service.md)、[テスター10](competitor-products/tester10.md)、[Qualy（クオリー）](competitor-products/qualy.md)、[SHIFT ソフトウェアテスト・第三者検証](competitor-products/shift-testing.md)、[ベリサーブ 第三者検証・品質保証](competitor-products/veriserve-testing.md)、[AGEST ソフトウェアテスト・第三者検証](competitor-products/agest-testing.md)、[ポールトゥウィン（PTW）ソフトウェアテスト](competitor-products/pole-to-win.md)、[AIQVE ONE テストサービス](competitor-products/aiqve-one.md)、[スマートテストプロ-RT（クオリティ・アイ）](competitor-products/smarttestpro-rt.md)、[DAIJOBU（AI駆動開発QA）](competitor-products/daijobu.md)、[Radineer AI×テスト自動化代行](competitor-products/radineer-test-automation.md)
 
 ### 開発・コードレビュー（11件）
 
-[Capy](competitor-products/capy.md)、[Jina](competitor-products/jina.md)、[Kiro](competitor-products/kiro.md)、[Claude Code](competitor-products/claude-code.md)、[Codex](competitor-products/codex.md)、[Devin](competitor-products/devin.md)、[GitHub Copilot coding agent](competitor-products/copilot-coding-agent.md)、[Cursor Cloud Agents](competitor-products/cursor-cloud-agents.md)、[Jules](competitor-products/jules.md)、[Factory](competitor-products/factory.md)、[CodeRabbit](competitor-products/coderabbit.md)
+[Capy](competitor-products/capy.md)、[Jina（usejina.com）](competitor-products/jina.md)、[Kiro](competitor-products/kiro.md)、[Claude Code](competitor-products/claude-code.md)、[Codex](competitor-products/codex.md)、[Devin](competitor-products/devin.md)、[GitHub Copilot cloud agent](competitor-products/copilot-coding-agent.md)、[Grok Build Cloud Agents（旧Cursor Cloud Agents）](competitor-products/cursor-cloud-agents.md)、[Jules](competitor-products/jules.md)、[Factory／Droids](competitor-products/factory.md)、[CodeRabbit](competitor-products/coderabbit.md)
 
 ### リリース・品質観測（7件）
 
 [LaunchDarkly](competitor-products/launchdarkly.md)、[Runway](competitor-products/runway.md)、[Checkly](competitor-products/checkly.md)、[Sentry](competitor-products/sentry.md)、[PostHog](competitor-products/posthog.md)、[LogRocket](competitor-products/logrocket.md)、[Datadog](competitor-products/datadog.md)
 
-### 実行基盤・OSS（18件）
+### 実行基盤・OSS（21件）
 
-[Midscene.js](competitor-products/midscene.md)、[Peach](competitor-products/peach.md)、[OpenShell](competitor-products/openshell.md)、[Browser Use](competitor-products/browser-use.md)、[Playwright／Test Agents／MCP](competitor-products/playwright.md)、[Maestro](competitor-products/maestro.md)、[Appium](competitor-products/appium.md)、[Stagehand](competitor-products/stagehand.md)、[Skyvern](competitor-products/skyvern.md)、[Magnitude](competitor-products/magnitude.md)、[Shortest](competitor-products/shortest.md)、[Explorbot](competitor-products/explorbot.md)、[Mobile Agent Testers](competitor-products/mobile-agent-testers.md)、[Web Agent Testers](competitor-products/web-agent-testers.md)、[Explore-Compile-Replay（ECR）](competitor-products/ecr.md)、[GraphWalker](competitor-products/graphwalker.md)、[agent-device](competitor-products/agent-device.md)、[Cypress／Test Replay](competitor-products/cypress.md)
+[Midscene.js](competitor-products/midscene.md)、[Peach](competitor-products/peach.md)、[OpenShell](competitor-products/openshell.md)、[Browser Use](competitor-products/browser-use.md)、[Playwright／Test Agents／MCP](competitor-products/playwright.md)、[Maestro](competitor-products/maestro.md)、[Appium](competitor-products/appium.md)、[Stagehand](competitor-products/stagehand.md)、[Skyvern](competitor-products/skyvern.md)、[Magnitude](competitor-products/magnitude.md)、[Shortest](competitor-products/shortest.md)、[Explorbot](competitor-products/explorbot.md)、[Mobile Agent Testers](competitor-products/mobile-agent-testers.md)、[Web Agent Testers](competitor-products/web-agent-testers.md)、[Explore-Compile-Replay（ECR）](competitor-products/ecr.md)、[GraphWalker](competitor-products/graphwalker.md)、[agent-device](competitor-products/agent-device.md)、[Cypress／Test Replay](competitor-products/cypress.md)、[Cerberus Testing](competitor-products/cerberus-testing.md)、[Airtest Project](competitor-products/airtest.md)、[e2e](competitor-products/e2e.md)
 
-### 研究・参考技術（4件）
+### 研究・参考技術（6件）
 
-[NVIDIA NOCA](competitor-products/noca.md)、[Theta（Weight Space Labs）](competitor-products/theta.md)、[Avenir-UX](competitor-products/avenir-ux.md)、[NTTの仕様・コード・テスト不整合検出技術](competitor-products/ntt-mismatch-detection.md)
+[NVIDIA NOCA](competitor-products/noca.md)、[Theta（Weight Space Labs）](competitor-products/theta.md)、[Avenir-UX](competitor-products/avenir-ux.md)、[NTTの仕様・コード・テスト不整合検出技術](competitor-products/ntt-mismatch-detection.md)、[パーソルのUAT準備効率化事例](competitor-products/persol-qa.md)、[2WINS × PTW E2Eテスト設計システム](competitor-products/2wins-ptw-e2e-design.md)
 
-### 製品の同定待ち（6件）
+### 製品の同定待ち（4件）
 
-[Hamming AI](competitor-products/hamming-ai.md)、[Casco](competitor-products/casco.md)、[Rook](competitor-products/rook.md)、[Remy](competitor-products/remy.md)、[ReplayQA.app](competitor-products/replayqa-app.md)、[AI Coworker（提供元未特定）](competitor-products/ai-coworker-unidentified.md)
+[Rook](competitor-products/rook.md)、[Remy](competitor-products/remy.md)、[ReplayQA.app](competitor-products/replayqa-app.md)、[AI Coworker（提供元未特定）](competitor-products/ai-coworker-unidentified.md)
 
 ## 同名製品・旧名称・製品と代行の扱い
 
@@ -67,6 +67,9 @@
 | QA Wolf・MuukTest | 製品利用と、人が設計・運用・保守を引き取るサービスを別ページで比較しています。 |
 | AGEST | QA for AI駆動開発・ZERO TEST・ZERO TEST Lite・第三者検証を混同しません。Liteは今回の公式確認で補足した関連製品です。 |
 | Runway | runway.teamのリリース管理を指します。動画生成の同名製品ではありません。 |
+| Virtuoso QA／Touchstone | 既存のTouchstoneページがVirtuoso QAの製品です。企業名と製品名を別名で検索できるようにし、二重計上しません。 |
+| AnyTest・Orion | 同名の別サービスがあるため、過去の名称だけでは一方へ断定しません。 |
+| パーソル | 原典は社内UAT準備の事例であり、外販QA代行から研究・事例枠へ修正しました。 |
 | AI Coworker | 提供元が未特定の名称は、Autifyへ推測で統合せず候補として残しています。 |
 
 ## 画像・動画の範囲
@@ -77,7 +80,7 @@ R（実画面の読取操作）・S（公開サンプル操作）・V（公式�
 
 ## 集計の対象外にした参照情報
 
-[実行環境・操作部品の参照付録](research-references.md)には、競合の仕事の代替としてではなく、構成要素として調べた36件を残しています。掲載対象の件数には加えていません。
+[実行環境・操作部品の参照付録](research-references.md)には、競合の仕事の代替としてではなく、構成要素として調べた35件を残しています。掲載対象の件数には加えていません。
 
 Base44は価格設定の参考として挙がったものです。[公開料金](https://base44.com/pricing)への参照を残し、QA機能の比較対象には数えていません。
 

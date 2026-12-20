@@ -1,16 +1,24 @@
-# GitHub Copilot coding agent — 機能・導線・出典
+# GitHub Copilot cloud agent — 機能・導線・出典
 
-原調査の確認日：2026-11-24。一覧への統合：2026-12-20。
+公開資料を再確認：2026-12-20。一覧への統合：2026-12-20。
 
 [製品一覧](../index.md)・[比較表](../catalog-comparison.md)・[掲載範囲](../competitor-inventory.md)
 
-**分類：開発・コードレビュー / 過去の調査を統合**
+**分類：開発・コードレビュー / 今回、公開資料を確認**
+
+別名・関連名称：GitHub Copilot coding agent
+
+## 今回の確認結果（2026-12-20）
+
+**記載を更新**。公開資料の読解であり、製品内での実操作・性能の検証ではありません。
+
+- 現行公式文書が使うCopilot cloud agentの名称を追記しました。ネットワーク制御の適用範囲を、全実行プロセス共通の保証としないよう注記しました。
 
 ## 調査範囲
 
-Issue・PRと実行環境を接続する開発Agentの比較対象。
+GitHubのタスクとPRをつなぎ、管理された環境でコード変更を進めるCopilot cloud agent。実行環境の接続方針は組織・リポジトリで管理します。
 
-2026-11-24の調査記録を統合しました。今回、機能・料金・提供状態を一律に再確認したものではありません。
+2026-12-20に公式ページ・公式文書または公開リポジトリを読解しました。記載の機能・提供条件の確認であり、製品内での実行や性能の検証ではありません。
 
 ## 人の担当と比較上の着眼点
 
@@ -26,8 +34,8 @@ Issue・PRと実行環境を接続する開発Agentの比較対象。
 
 ## 未確認事項・制約
 
-- 実機比較は未実施。現行機能・契約条件は再確認が必要。
-- このページは公開資料または過去の調査記録の整理です。製品を実行した性能比較は行っていません。
+- 実行環境の接続制御には適用範囲があります。MCPやセットアップ処理を含む全体の統制は別途確認が必要です。
+- 自動変更の受入れ・マージ判断は人や既存の開発手順の責任です。
 
 ## 画面・動画・デモ
 
@@ -35,6 +43,4 @@ Issue・PRと実行環境を接続する開発Agentの比較対象。
 
 ## 出典
 
-- [公式資料 1](https://docs.github.com/en/copilot/how-tos/use-copilot-agents/coding-agent/customize-the-agent-firewall)
-
-- [公式資料 2](https://docs.github.com/en/copilot/how-tos/use-copilot-agents/coding-agent/customize-the-agent-environment)
+- [今回確認した公式資料](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-the-firewall)

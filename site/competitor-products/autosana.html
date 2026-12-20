@@ -2,11 +2,11 @@
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Autosana — 機能・導線・画面 | Oprol QA Research</title>
-<meta name="description" content="AI QA・テスト支援158件の製品・サービス・実行基盤・調査候補を整理。機能、出典、確認日、画像・動画を比較できます。">
+<meta name="description" content="AI QA・テスト支援181件の製品・サービス・実行基盤・調査候補を整理。機能、出典、確認日、画像・動画を比較できます。">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:title" content="Autosana — 機能・導線・画面 | Oprol QA Research">
-<meta property="og:description" content="AI QA・テスト支援158件の製品・サービス・実行基盤・調査候補を整理。機能、出典、確認日、画像・動画を比較できます。">
+<meta property="og:description" content="AI QA・テスト支援181件の製品・サービス・実行基盤・調査候補を整理。機能、出典、確認日、画像・動画を比較できます。">
 <meta property="og:url" content="https://mine2424.github.io/oprol-qa-research/competitor-products/autosana.html">
 <meta property="og:image" content="https://mine2424.github.io/oprol-qa-research/social.png">
 <link rel="canonical" href="https://mine2424.github.io/oprol-qa-research/competitor-products/autosana.html">
@@ -14,15 +14,42 @@
 <link rel="stylesheet" href="../styles.css?v=6">
 <link rel="stylesheet" href="../research.css?v=6">
 </head><body><a class="skip" href="#content">本文へ移動</a>
-<header class="site-header"><div class="header-inner"><div class="header-top"><a class="brand" href="../index.html">Oprol QA <span>Research</span></a><span class="edition">一覧更新 / 2026.12.20</span></div><nav aria-label="資料ナビゲーション"><a href="../index.html" aria-current="page">製品一覧</a><a href="../catalog-comparison.html">比較表</a><a href="../competitor-evidence/2026-10-27/gallery.html">画像と動画</a><a href="../02-competitors.html">市場と価格</a></nav></div></header>
+<header class="site-header"><div class="header-inner"><div class="header-top"><a class="brand" href="../index.html">Oprol QA <span>Research</span></a><span class="edition">一覧更新 / 2026.12.20</span></div><nav aria-label="資料ナビゲーション"><a href="../index.html" aria-current="page">製品一覧</a><a href="../catalog-comparison.html">比較表</a><a href="../coverage-review.html">更新・漏れ確認</a><a href="../competitor-evidence/2026-10-27/gallery.html">画像と動画</a><a href="../02-competitors.html">市場と価格</a></nav></div></header>
 <div class="page-layout page-document with-toc"><main id="content" tabindex="-1"><p class="breadcrumb"><a href="../index.html">製品一覧</a><span aria-hidden="true"> / </span>Autosana</p><h1>Autosana — 機能・導線・画面</h1>
+<h2 id="section-1">今回の確認結果（2026-12-20）</h2>
+<p><strong>記載を更新</strong>。公開資料の読解であり、製品内での実操作・性能の検証ではありません。</p>
+<ul>
+<li>現行の repo 内 YAML／CLI・MCP と、step＋runtime の価格構造を旧カタログへ追加した。</li>
+</ul>
+<h3>現在の位置づけ</h3>
+<p>Autosana は iOS・Android・Web の検証を、リポジトリ内の YAML フロー、CLI、MCP、PR の実行へつなぐ。エージェントが結果を読み、修正と再検証へ戻る運用を説明している。Chrome extensions・App Clips も対象として案内する。</p>
+<p>分類：AIテスト・回帰 / 今回、公開資料を確認</p>
+<h3>作業の流れ</h3>
+<p>.autosana 内のフロー／suite と環境を設定 → ローカルまたは PR のビルドで選択実行 → 動画・ログ等を確認 → coding agent が修正・再実行 → 継続回帰。</p>
+<h3>現在の料金・提供条件</h3>
+<p>公式現行料金：Starter $0 開始、月 $25 の credit（カード保存で $100 と案内）。Team $500/月で $650 credit。AI step $0.03、cached step $0.003 に加え実行環境の時間料金がかかる。browser $0.03/分、iOS／Android simulator $0.09/分、Team の実機 $0.27/分。Enterprise 見積。</p>
+<h3>確認が残る点</h3>
+<ul>
+<li>step 課金と端末／browser 時間を合算して比較する。月額に無制限の cloud 実行が含まれるわけではない。</li>
+<li>ローカルと cloud の並列条件は別。実機の利用条件もプラン依存。</li>
+<li>公開機能・価格の確認であり、新規フローの実行や修復の成功率は未検証。</li>
+</ul>
+<h3>今回の出典</h3>
+<ul>
+<li><p><a href="https://autosana.ai/">Autosana 公式製品ページ</a></p>
+</li>
+<li><p><a href="https://autosana.ai/pricing">Autosana 公式料金</a></p>
+</li>
+</ul>
+<p><a href="../coverage-review.html">更新・漏れ確認の全体結果</a>・<a href="../catalog-comparison.html">同じ項目で比較</a></p>
+<hr><h2 id="archived-research">過去の詳細調査（2026-10-27）</h2><p>以下は当時の本文と画面・動画の記録です。現在の提供条件は上の確認結果を参照してください。</p>
 <p>確認日：2026年10月27日。<a href="../competitor-flows.html">比較の見どころ</a>・<a href="../competitor-evidence/2026-10-27/gallery.html#autosana">画面／動画ギャラリー</a></p>
-<h2 id="section-1">調査範囲</h2>
+<h3>調査範囲</h3>
 <p>Web／モバイルのフロー、ローカル／クラウド、PR検証、開発Agentの修正ループを広く扱う。</p>
 <p>公式動画とDocs。自社アプリ接続、hooks・private network・実機・PR botは未実行。動画に表示された成功は提供者のサンプル。</p>
-<h2 id="section-2">作業の流れ</h2>
+<h3>作業の流れ</h3>
 <p>Apps → Flows → Suites → Environment・Variables・Hooks → Run／Automation／PR → Issues・動画・Network → Agent修正 → 再実行</p>
-<h2 id="section-3">機能の構成</h2>
+<h3>機能の構成</h3>
 <p>Overview / Issues / Runs / Flows / Apps / Hooks / Automations / Settings。DocsにSuites / Environments / Variables / Notifications / Performance / Network。</p>
 <p>下表は公開説明・文書の要約。実操作した範囲は画面一覧と調査範囲に限定し、表全体を実機検証済みとはしない。</p>
 <div class="table-scroll" role="region" aria-label="比較表。横にスクロールできます" tabindex="0"><table>
@@ -74,17 +101,17 @@
 <td>PRに結果を返し、文脈付きで修正Agentへ渡し、修正後を再確認する。</td>
 </tr>
 </tbody></table></div>
-<h2 id="section-4">人の担当と比較上の着眼点</h2>
+<h3>人の担当と比較上の着眼点</h3>
 <p>アプリ・認証・実行データ、フローの期待、issueの妥当性、修正の採否。</p>
 <p>調査者の解釈：QA画面単独ではなく、IDE→PR→結果→Agent修正→再実行の往復全体が比較対象になる。 製品性能の優劣を実証した結論ではない。</p>
-<h2 id="section-5">動画と見る場面</h2>
+<h3>動画と見る場面</h3>
 <ul>
 <li><span class="inline-video"><video controls playsinline preload="none" poster="../competitor-evidence/2026-10-27/deep/autosana-official-01-t036.png" src="../competitor-evidence/2026-10-27/deep/autosana-official-01.mp4" aria-label="開発Agent→CLI→PR検証→不具合→修正→再検証の公式紹介"></video><a href="../competitor-evidence/2026-10-27/deep/autosana-official-01.mp4">開発Agent→CLI→PR検証→不具合→修正→再検証の公式紹介</a></span>（119.7秒、official-product-video）。<a href="https://autosana.ai/">公式の掲載元</a>。
 見る場面：<a class="inline-image" href="../competitor-evidence/2026-10-27/deep/autosana-official-01-t036.png"><img loading="lazy" src="../competitor-evidence/2026-10-27/deep/autosana-official-01-t036.png" alt="36秒：CLIの検証"><span>36秒：CLIの検証</span></a>、<a class="inline-image" href="../competitor-evidence/2026-10-27/deep/autosana-official-01-t046.png"><img loading="lazy" src="../competitor-evidence/2026-10-27/deep/autosana-official-01-t046.png" alt="46秒：端末での実行"><span>46秒：端末での実行</span></a>、<a class="inline-image" href="../competitor-evidence/2026-10-27/deep/autosana-official-01-t060.png"><img loading="lazy" src="../competitor-evidence/2026-10-27/deep/autosana-official-01-t060.png" alt="60秒：PRへの結果"><span>60秒：PRへの結果</span></a>、<a class="inline-image" href="../competitor-evidence/2026-10-27/deep/autosana-official-01-t081.png"><img loading="lazy" src="../competitor-evidence/2026-10-27/deep/autosana-official-01-t081.png" alt="81秒：修正Agentへの文脈"><span>81秒：修正Agentへの文脈</span></a>、<a class="inline-image" href="../competitor-evidence/2026-10-27/deep/autosana-official-01-t090.png"><img loading="lazy" src="../competitor-evidence/2026-10-27/deep/autosana-official-01-t090.png" alt="90秒：再検証の動画"><span>90秒：再検証の動画</span></a>、<a class="inline-image" href="../competitor-evidence/2026-10-27/deep/autosana-official-01-t096.png"><img loading="lazy" src="../competitor-evidence/2026-10-27/deep/autosana-official-01-t096.png" alt="96秒：UX finding"><span>96秒：UX finding</span></a>、<a class="inline-image" href="../competitor-evidence/2026-10-27/deep/autosana-official-01-t099.png"><img loading="lazy" src="../competitor-evidence/2026-10-27/deep/autosana-official-01-t099.png" alt="99秒：network・device logs"><span>99秒：network・device logs</span></a>。</li>
 </ul>
-<h2 id="section-6">画面一覧</h2>
+<h3>画面一覧</h3>
 <p>製品内の画面は未収録。公開説明に基づく機能表と、実際のUIを確認できた範囲を分けている。</p>
-<h2 id="section-7">一次情報</h2>
+<h3>一次情報</h3>
 <ul>
 <li><a href="https://autosana.ai/">公式製品ページ</a></li>
 <li><a href="https://docs.autosana.ai/quickstart">Quickstart</a></li>
@@ -100,7 +127,7 @@
 <li><a href="https://docs.autosana.ai/network-traffic">Network Traffic</a></li>
 <li><a href="https://docs.autosana.ai/apps">Apps</a></li>
 </ul>
-</main><aside class="page-toc"><details open><summary>このページの目次</summary><nav aria-label="このページの目次"><a href="#section-1">調査範囲</a><a href="#section-2">作業の流れ</a><a href="#section-3">機能の構成</a><a href="#section-4">人の担当と比較上の着眼点</a><a href="#section-5">動画と見る場面</a><a href="#section-6">画面一覧</a><a href="#section-7">一次情報</a></nav></details></aside></div>
+</main><aside class="page-toc"><details open><summary>このページの目次</summary><nav aria-label="このページの目次"><a href="#section-1">今回の確認結果（2026-12-20）</a></nav></details></aside></div>
 <footer><p><a href="../competitor-flows.html">比較の見どころ</a> · <a href="../competitor-inventory.html">掲載範囲と確認状況</a> · <a href="../competitor-evidence/2026-10-27/README.html">画像・動画の出典と確認方法</a></p><p>機能・価格の確認日は各ページに記載 · 各社の画面・映像の権利は各権利者に帰属します。</p></footer>
 <dialog id="image-viewer" aria-labelledby="image-title">
 <div class="viewer-toolbar"><h2 id="image-title">画面を拡大</h2><a id="image-original" target="_blank" rel="noopener">元画像を開く</a><button type="button" id="image-close" autofocus>閉じる</button></div>
