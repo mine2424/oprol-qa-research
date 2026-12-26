@@ -2,11 +2,11 @@
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>掲載漏れの確認と更新結果 | Oprol QA Research</title>
-<meta name="description" content="AI QA・テスト支援181件の製品・サービス・実行基盤・調査候補を整理。機能、出典、確認日、画像・動画を比較できます。">
+<meta name="description" content="AI QA・テスト支援210件の製品・サービス・実行基盤・調査候補を整理。機能、出典、確認日、画像・動画を比較できます。">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:title" content="掲載漏れの確認と更新結果 | Oprol QA Research">
-<meta property="og:description" content="AI QA・テスト支援181件の製品・サービス・実行基盤・調査候補を整理。機能、出典、確認日、画像・動画を比較できます。">
+<meta property="og:description" content="AI QA・テスト支援210件の製品・サービス・実行基盤・調査候補を整理。機能、出典、確認日、画像・動画を比較できます。">
 <meta property="og:url" content="https://mine2424.github.io/oprol-qa-research/coverage-review.html">
 <meta property="og:image" content="https://mine2424.github.io/oprol-qa-research/social.png">
 <link rel="canonical" href="https://mine2424.github.io/oprol-qa-research/coverage-review.html">
@@ -14,12 +14,201 @@
 <link rel="stylesheet" href="styles.css?v=6">
 <link rel="stylesheet" href="research.css?v=6">
 </head><body><a class="skip" href="#content">本文へ移動</a>
-<header class="site-header"><div class="header-inner"><div class="header-top"><a class="brand" href="index.html">Oprol QA <span>Research</span></a><span class="edition">一覧更新 / 2026.12.20</span></div><nav aria-label="資料ナビゲーション"><a href="index.html">製品一覧</a><a href="catalog-comparison.html">比較表</a><a href="coverage-review.html" aria-current="page">更新・漏れ確認</a><a href="competitor-evidence/2026-10-27/gallery.html">画像と動画</a><a href="02-competitors.html">市場と価格</a></nav></div></header>
+<header class="site-header"><div class="header-inner"><div class="header-top"><a class="brand" href="index.html">Oprol QA <span>Research</span></a><span class="edition">一覧更新 / 2026.12.26</span></div><nav aria-label="資料ナビゲーション"><a href="index.html">製品一覧</a><a href="catalog-comparison.html">比較表</a><a href="coverage-review.html" aria-current="page">更新・漏れ確認</a><a href="competitor-evidence/2026-10-27/gallery.html">画像と動画</a><a href="02-competitors.html">市場と価格</a></nav></div></header>
 <div class="page-layout page-document with-toc"><main id="content" tabindex="-1"><h1>掲載漏れの確認と更新結果</h1>
-<p>確認日：2026-12-20。</p>
+<p>一覧更新日：2026-12-26。現在の掲載対象：<strong>210件</strong>。</p>
 <p><a href="index.html">製品一覧</a>・<a href="catalog-comparison.html">比較表</a>・<a href="catalog.csv">確認結果を含むCSV</a>・<a href="catalog.json">出典つきJSON</a></p>
-<p>以前の158件には、過去に調査済みの対象の掲載漏れがありました。今回、<strong>22件</strong>を本編に補い、更新確認で発見した後継製品も追加して、掲載対象は<strong>181件</strong>になりました。Sauce Labsは参照付録からの移動です。件数は製品・サービス・基盤・研究・未同定候補の合計で、競合企業数ではありません。</p>
-<h2 id="section-1">確認した範囲</h2>
+<p>件数は製品・サービス・基盤・研究・未同定候補の合計で、競合企業数ではありません。製品ごとの確認日は各詳細ページに記載しています。</p>
+<h2 id="update-20261226">2026-12-26：未掲載の対象を追加</h2>
+
+<p>前回の<strong>181件</strong>に<strong>29件</strong>を追加し、この更新後は<strong>210件</strong>になりました。</p>
+<ul>
+<li>前回の181件と、公式製品ページ・料金・ドキュメント・公開リポジトリを照合し、未掲載の29件を追加しました。すべてがこの期間に新発売されたという意味ではありません。</li>
+<li>最近の調査で参照した対象も照合しました。今回は過去チャット検索を利用できなかったため、会話で共有されたURLと関連する調査課題で回収できた名称を使い、製品の説明は公式公開資料で確認しています。</li>
+<li>追加対象はAIテスト、UX調査、テスト管理、QA支援、実行基盤、研究事例に分けています。用途・提供段階・料金条件・未検証事項は各ページに記載しています。</li>
+<li>既存全181件をこの日に再調査したものではありません。各製品の確認日を保持し、e2eの追加記事のみ新しい確認として記録しました。</li>
+</ul>
+<div class="table-scroll" role="region" aria-label="比較表。横にスクロールできます" tabindex="0"><table>
+<thead>
+<tr>
+<th>追加対象</th>
+<th>分野</th>
+<th>掲載理由・確認した特徴</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="competitor-products/smartbear-bearq.html">SmartBear BearQ</a></td>
+<td>AIテスト・回帰</td>
+<td>実アプリを探索して画面・フロー・状態を把握し、ユーザージャーニーの検証と変更後の再探索を行うQAエージェント。人が探索範囲や承認箇所を設定できる。既存のReflectとは別製品。</td>
+</tr>
+<tr>
+<td><a href="competitor-products/shiplight.html">Shiplight</a></td>
+<td>AIテスト・回帰</td>
+<td>コーディングエージェントからブラウザやモバイルを検証し、自然言語に近いYAMLとしてテストをリポジトリに保存するE2E基盤。WebはPlaywright、mobileはAppiumを使い、既知の操作再生とAIによる修復を分ける。</td>
+</tr>
+<tr>
+<td><a href="competitor-products/minitap.html">Minitap／Mini</a></td>
+<td>AIテスト・回帰</td>
+<td>iOS・Android・Webのテストを、仕様やチケット、ビルドから作成して実行するQA基盤。変更PRの検証、回帰実行、失敗箇所の動画・ログ確認、リリース用レポートをつなぐ。</td>
+</tr>
+<tr>
+<td><a href="competitor-products/quash.html">Quash</a></td>
+<td>AIテスト・回帰</td>
+<td>Android・iOS・Webを実端末・ブラウザで検証し、画面操作に加えてバックエンドの結果も確認するQA基盤。自然言語のケースをチームがレビューし、Runbookとして繰り返し実行する。</td>
+</tr>
+<tr>
+<td><a href="competitor-products/mobileboost.html">MobileBoost（AI SDET／PR Test Agent）</a></td>
+<td>AIテスト・回帰</td>
+<td>モバイルの継続回帰を担うAI SDETと、ビルド・変更説明から一度の機能検証を行うPR Test Agentを提供する。実機／仮想端末とMCP・APIを共有し、動画や再現手順を開発エージェントへ返す。</td>
+</tr>
+<tr>
+<td><a href="competitor-products/ranger.html">Ranger</a></td>
+<td>AIテスト・回帰</td>
+<td>開発エージェントの変更をブラウザで確認し、画像・録画・traceと判定を返すQA基盤。人が承認したテストをsuiteへ追加し、デプロイ前の選択実行や保守へつなげる。</td>
+</tr>
+<tr>
+<td><a href="competitor-products/contextqa.html">ContextQA／Ship</a></td>
+<td>AIテスト・回帰</td>
+<td>Web・mobile・API等のテスト基盤ContextQAと、PR影響分析・不具合再現・回帰実行を進めるQAエージェントShip。コード、仕様、チケット、過去の不具合を検証文脈として使う。</td>
+</tr>
+<tr>
+<td><a href="competitor-products/botgauge.html">BotGauge（AIエージェント評価）</a></td>
+<td>AIテスト・回帰</td>
+<td>現在の提供範囲はAIエージェントの評価・trace・red-teaming。一般UI検証と異なる隣接製品。</td>
+</tr>
+<tr>
+<td><a href="competitor-products/testcollab.html">TestCollab／QA Copilot</a></td>
+<td>要求・品質判断</td>
+<td>テスト管理とAIによる作成・実行支援をまとめる基盤。QA Copilotは要求や自然言語ケースから提案・自動化を作り、外部の開発エージェントの結果もMCP／CLI経由で同じテスト記録へ集約する。</td>
+</tr>
+<tr>
+<td><a href="competitor-products/autonoma.html">Autonoma</a></td>
+<td>AIテスト・回帰</td>
+<td>リポジトリから自然言語のE2Eテストを生成し、PRごとのpreview環境でブラウザを操作してレビューを返す基盤。実行前後のテストデータをEnvironment Factoryで隔離・作成・削除する構成を説明している。</td>
+</tr>
+<tr>
+<td><a href="competitor-products/mechasm.html">Mechasm</a></td>
+<td>AIテスト・回帰</td>
+<td>自然言語のユーザージャーニーを実行可能なブラウザテストへ変換し、変更時の修復や複数ユーザー・タブをまたぐ検証を扱う。CLI・Skillからテスト作成、実行、ログ・証跡の取得ができる。</td>
+</tr>
+<tr>
+<td><a href="competitor-products/testlio.html">Testlio</a></td>
+<td>QA代行・支援</td>
+<td>AIによる運用支援と人のテスターを組み合わせるマネージドQA。機能・決済・ローカライズ等に加え、AIエージェントのタスク達成やツール利用を人の文脈判断付きで検証する。</td>
+</tr>
+<tr>
+<td><a href="competitor-products/panto-ai.html">Panto AI QA Testing</a></td>
+<td>AIテスト・回帰</td>
+<td>開発エージェントからAndroid・iOSの実機を使い、自然言語で検証・結果確認を進めるモバイルQA。端末差の結果、原因分析、レポート、Appium／Maestroのテスト作成・保守を案内している。</td>
+</tr>
+<tr>
+<td><a href="competitor-products/testdino.html">TestDino</a></td>
+<td>リリース・品質観測</td>
+<td>Playwrightの実行結果・証跡・失敗の分析を集約する品質観測・実行支援基盤。CIの結果、flaky test、PRの品質基準を管理し、MCP経由で開発エージェントから結果の調査や再実行を扱える。</td>
+</tr>
+<tr>
+<td><a href="competitor-products/sofy.html">Sofy</a></td>
+<td>AIテスト・回帰</td>
+<td>自然言語によるテスト作成・実行・失敗分析を、Web・モバイル・API・企業向け業務システムで提供するAIテスト基盤。実機を使うモバイル検証と、Webの継続的な回帰検証を比較対象にする。</td>
+</tr>
+<tr>
+<td><a href="competitor-products/shift-asia-ai-test-design.html">SHIFT ASIA AI駆動テスト設計サービス</a></td>
+<td>QA代行・支援</td>
+<td>仕様書からAIがテストケースを起こし、SHIFT ASIAのテストエンジニアが確認・補完して設計書を納品するサービス。2026年12月3日発表。顧客によるAIツールの導入・操作を前提としない。</td>
+</tr>
+<tr>
+<td><a href="competitor-products/sqc-ai-test-design.html">SQC 生成AIテスト設計支援</a></td>
+<td>QA代行・支援</td>
+<td>エス・キュー・シーが、仕様書・要件定義書からのテスト条件リスト作成を生成AIと専門家で支援。観点・因子・水準の洗い出しと、人による業務条件・優先度の補正を組み合わせる。</td>
+</tr>
+<tr>
+<td><a href="competitor-products/veriserve-aidd-kaizen.html">ベリサーブ AIDDカイゼンソリューション</a></td>
+<td>QA代行・支援</td>
+<td>QA4AIDDの知見をもとに、AI駆動開発の導入、実行環境、プロセス監査、AI生成ソフトウェアの第三者検証を組み合わせる法人向け支援。2026年12月4日に従来サービスを再編して発表。</td>
+</tr>
+<tr>
+<td><a href="competitor-products/nec-user-test-simulation.html">NEC ユーザーテストシミュレーション</a></td>
+<td>研究・参考技術</td>
+<td>AIペルソナを用いる開発・運用事例。商用SaaSではなく研究・事例として掲載。</td>
+</tr>
+<tr>
+<td><a href="competitor-products/delve-ai-ux-research.html">Delve AI Synthetic Research／AI UX Research</a></td>
+<td>UX・ユーザー調査</td>
+<td>顧客の分析データ・CRM・調査資料などを使ったAIペルソナで、デザインやプロトタイプ、URL上のフローを評価する調査基盤。個別の行動・感情と、集約したジャーニーを確認できる。</td>
+</tr>
+<tr>
+<td><a href="competitor-products/mockingbird-ux.html">Mockingbird UX Research</a></td>
+<td>UX・ユーザー調査</td>
+<td>画面・動画・Figma・URLなどを文脈として、AIペルソナがコピー、デザイン、フローの問題を評価するUX調査。公式トップでは招待制のprivate betaと案内されている。</td>
+</tr>
+<tr>
+<td><a href="competitor-products/canaryusers.html">CanaryUsers</a></td>
+<td>UX・ユーザー調査</td>
+<td>公開・プレビューURLにAIユーザーと目標を設定して、迷い・離脱・視覚上の不具合を探すUX検証。quickの静的チェックとdeepのブラウザ操作を分け、MCP経由の結果取得も案内する。</td>
+</tr>
+<tr>
+<td><a href="competitor-products/seldon-finch.html">Seldon Finch（Blok系）</a></td>
+<td>UX・ユーザー調査</td>
+<td>実ユーザーのクリックストリームや調査文脈で行動エージェントを構成し、プロトタイプ・ステージング・稼働製品のUXを評価する。旧BlokのURLは現在Seldonへ転送される。</td>
+</tr>
+<tr>
+<td><a href="competitor-products/seldon-wren.html">Seldon Wren</a></td>
+<td>AIテスト・回帰</td>
+<td>開始場所・タスク・期待結果を平易な英語で指定し、行動モデルを使うエージェントが並列にWebワークフローを検証する。実行の記録と失敗の根拠をたどり、想定外の操作経路も調べる。</td>
+</tr>
+<tr>
+<td><a href="competitor-products/apksim.html">APKSim（aglose/apksim）</a></td>
+<td>実行基盤・OSS</td>
+<td>最近の調査で参照したAndroid実行基盤。Googleの同名コマンドとは分けて掲載。</td>
+</tr>
+<tr>
+<td><a href="competitor-products/deskdive.html">DeskDive</a></td>
+<td>実行基盤・OSS</td>
+<td>最近の調査で参照したデスクトップ操作ランタイム。仮想OSの提供サービスとは分けて掲載。</td>
+</tr>
+<tr>
+<td><a href="competitor-products/crawljax.html">Crawljax</a></td>
+<td>実行基盤・OSS</td>
+<td>探索・状態遷移モデルの比較に関係する、未掲載のWebテスト基盤。</td>
+</tr>
+<tr>
+<td><a href="competitor-products/fastbot-android.html">Fastbot Android</a></td>
+<td>実行基盤・OSS</td>
+<td>参照付録の研究候補Fastbot2を、実装・ライセンスを確認してFastbot Androidの本編ページとして補足。</td>
+</tr>
+<tr>
+<td><a href="competitor-products/android-journeys.html">Android Journeys（Android Studio／CLI）</a></td>
+<td>AIテスト・回帰</td>
+<td>Android Studio／CLIの自然言語E2E検証。既存一覧に未掲載だった公式機能。</td>
+</tr>
+</tbody></table></div>
+<h3>既存項目の更新</h3>
+<div class="table-scroll" role="region" aria-label="比較表。横にスクロールできます" tabindex="0"><table>
+<thead>
+<tr>
+<th>対象</th>
+<th>更新内容</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="competitor-products/e2e.html">e2e</a></td>
+<td>12月22日の公式記事から、決定モデルとテキストモデルを分担するdecisionExecutorの構成を追記。別製品として重複追加していない。</td>
+</tr>
+</tbody></table></div>
+<h3>重複・掲載範囲の確認</h3>
+<ul>
+<li>Minitap／Mini／Minitest、ContextQA／Shipは製品群として統合しました。旧BlokはSeldon Finchとの関係を記録し、Blokという別カードは増やしていません。</li>
+<li>CanaryUsersと既存Canaryは別製品。SeldonのRookは国防向けであり、既存の未同定Rookへ推測で結びつけていません。</li>
+<li>Mockingbirdは招待制private beta。NECの取り組みは研究・開発事例として扱います。API・CI・端末対応の予告は、提供済みと区別しています。</li>
+<li>APKSim・DeskDiveは実行基盤、Crawljax・Fastbotは探索テストの基盤として掲載し、要求やリリース可否を単独で判断する製品とはしていません。</li>
+<li>Capy、Midscene.js、NOCA、OpenShell、Peach、e2eは既掲載。excalictl等の作図・モデル表現用ツールは今回のQA製品の追加対象外です。</li>
+<li>LaunchQAとMeerkatは今回、現行の公式本文・提供範囲を確認できず追加を保留しました。サイト取得の失敗だけを終了の証拠にはしていません。</li>
+<li>追加ページは公式資料の読解に基づきます。新規の製品内操作・実行性能の検証・画面や動画の収録は行っていません。</li>
+<li>Fastbot2は従来の参照付録に研究候補名がありました。今回、Fastbot Androidの詳細ページへ結びつけています。付録の構成部品35件とは別の記述のため、その35件の件数は変えていません。</li>
+</ul>
+<h2 id="section-1">2026-12-20：過去の調査との照合</h2>
+<p>以前の158件には、過去に調査済みの対象の掲載漏れがありました。この照合で<strong>22件</strong>を本編に補い、更新確認で発見した後継製品も追加して、当時の掲載対象は<strong>181件</strong>になりました。Sauce Labsは参照付録からの移動です。</p>
+<h2 id="section-2">確認した範囲</h2>
 <ul>
 <li>検索で取得できた過去チャットを確認。10月6日からの初期比較、10月15日の世界市場39代表例・中国市場、11月の国内QA、12月の追加調査を名称と旧名称で照合しました。</li>
 <li>保存ライブラリの全247件のメタデータを走査し、関連する競合台帳・市場・品質・代行サービスの文書を読みました。9月22日の競合レポートと12月の代行比較からも不足を補いました。</li>
@@ -27,13 +216,13 @@
 <li>既存158件のうち125件について公式情報の検索・取得・同定を再試行し、確認できた内容を更新しました。未解決はその状態を明記し、残る33件は直前の同日の公式確認を継承しました。見つかった不足22件と後継製品1件も公式情報を確認しました。</li>
 </ul>
 <p><a href="coverage-mapping.html">過去の調査名と掲載先の対応表</a>には、初期比較・世界市場・国内調査・9月の台帳で回収した93行の名称と、掲載先・重複・除外の扱いを載せています。同じ製品が複数の調査に出るため、93製品という意味ではありません。</p>
-<h2 id="section-2">全チャットを確認できたか</h2>
+<h2 id="section-3">全チャットを確認できたか</h2>
 <ul>
 <li>検索可能な履歴と取得できた資料の範囲で照合しました。全チャットの全文を一括で列挙・取得できる手段ではないため、「すべての過去会話を完全に監査した」とは断言できません。</li>
 <li>10月20日の技術調査報告2件は保存タイトルを確認できたものの、ライブラリから本文を取得できませんでした。関連するリポジトリの統合報告で一部を補いましたが、元の2文書の全内容を取得したものではありません。</li>
 <li>世界市場39代表例の名称は履歴から回収できましたが、当時の全表・脚注・元URLのすべてを復元できたわけではありません。現在の掲載説明には別途確認した公式資料を使っています。</li>
 </ul>
-<h2 id="section-3">過去の調査から補った対象</h2>
+<h2 id="section-4">過去の調査から補った対象</h2>
 <div class="table-scroll" role="region" aria-label="比較表。横にスクロールできます" tabindex="0"><table>
 <thead>
 <tr>
@@ -134,7 +323,7 @@
 <td>更新確認で発見した後継製品</td>
 </tr>
 </tbody></table></div>
-<h2 id="section-4">既存掲載分の再確認</h2>
+<h2 id="section-5">既存掲載分の再確認</h2>
 <p>「記載を更新」は旧カタログの説明・分類・料金等を修正した件数です。すべてが今回発表された新機能という意味ではありません。機能と料金を別々に確認し、未確認の価格は推定していません。</p>
 <div class="table-scroll" role="region" aria-label="比較表。横にスクロールできます" tabindex="0"><table>
 <thead>
@@ -161,7 +350,7 @@
 </tr>
 </tbody></table></div>
 <p>同日の確認結果を継承した項目は、今回の再照合に先立って2026年12月20日に公式資料を確認したものです。同じ資料を二度確認したとは数えていません。</p>
-<h2 id="section-5">主な修正</h2>
+<h2 id="section-6">主な修正</h2>
 <div class="table-scroll" role="region" aria-label="比較表。横にスクロールできます" tabindex="0"><table>
 <thead>
 <tr>
@@ -218,7 +407,7 @@
 <td>Analyst → Architect → Autopilot と承認を挟む基本構造、および Journey 基準の価格体系は確認できた。 / 2026-09-30 の一般提供発表に対して現行 Docs は段階展開・待機リストを案内するため、アカウントごとの利用可否は未解決。Virtuoso QA と Touchstone は同一レコードで扱う。</td>
 </tr>
 </tbody></table></div>
-<h2 id="section-6">確認が残る対象</h2>
+<h2 id="section-7">現在のカタログで確認が残る対象</h2>
 <p>公式ページの取得制約、同名製品、提供範囲の不明確さを残しています。取得できないことだけで終了や非対応とは判断していません。</p>
 <div class="table-scroll" role="region" aria-label="比較表。横にスクロールできます" tabindex="0"><table>
 <thead>
@@ -288,10 +477,10 @@
 <td>一般的な製品表現のため供給元を特定できず、既存レコードと別の候補として保持。</td>
 </tr>
 </tbody></table></div>
-<h2 id="section-7">過去の資料と新しい情報の分離</h2>
+<h2 id="section-8">過去の資料と新しい情報の分離</h2>
 <p>2026年10月27日の40件の詳細調査・画像・動画を保存しています。該当ページでは今回の確認結果を先に表示し、その下に当時の本文を調査日付きで残しています。以前の料金、画面、製品名を現行の条件として読み替えないでください。</p>
 <p>同名製品・旧名称は別名と注記で追えるようにしました。QA代行の料金をセルフサービス製品へ流用せず、社内利用の事例を外販サービスとして数えないよう分類を修正しています。</p>
-</main><aside class="page-toc"><details open><summary>このページの目次</summary><nav aria-label="このページの目次"><a href="#section-1">確認した範囲</a><a href="#section-2">全チャットを確認できたか</a><a href="#section-3">過去の調査から補った対象</a><a href="#section-4">既存掲載分の再確認</a><a href="#section-5">主な修正</a><a href="#section-6">確認が残る対象</a><a href="#section-7">過去の資料と新しい情報の分離</a></nav></details></aside></div>
+</main><aside class="page-toc"><details open><summary>このページの目次</summary><nav aria-label="このページの目次"><a href="#section-1">2026-12-20：過去の調査との照合</a><a href="#section-2">確認した範囲</a><a href="#section-3">全チャットを確認できたか</a><a href="#section-4">過去の調査から補った対象</a><a href="#section-5">既存掲載分の再確認</a><a href="#section-6">主な修正</a><a href="#section-7">現在のカタログで確認が残る対象</a><a href="#section-8">過去の資料と新しい情報の分離</a></nav></details></aside></div>
 <footer><p><a href="competitor-flows.html">比較の見どころ</a> · <a href="competitor-inventory.html">掲載範囲と確認状況</a> · <a href="competitor-evidence/2026-10-27/README.html">画像・動画の出典と確認方法</a></p><p>機能・価格の確認日は各ページに記載 · 各社の画面・映像の権利は各権利者に帰属します。</p></footer>
 <dialog id="image-viewer" aria-labelledby="image-title">
 <div class="viewer-toolbar"><h2 id="image-title">画面を拡大</h2><a id="image-original" target="_blank" rel="noopener">元画像を開く</a><button type="button" id="image-close" autofocus>閉じる</button></div>
