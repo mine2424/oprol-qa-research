@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fastbot Android — 機能・導線・出典 | Oprol QA Research</title>
+<meta name="description" content="AI QA・テスト支援210件の製品・サービス・実行基盤・調査候補を整理。機能、出典、確認日、画像・動画を比較できます。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="Fastbot Android — 機能・導線・出典 | Oprol QA Research">
+<meta property="og:description" content="AI QA・テスト支援210件の製品・サービス・実行基盤・調査候補を整理。機能、出典、確認日、画像・動画を比較できます。">
+<meta property="og:url" content="https://mine2424.github.io/oprol-qa-research/competitor-products/fastbot-android.html">
+<meta property="og:image" content="https://mine2424.github.io/oprol-qa-research/social.png">
+<link rel="canonical" href="https://mine2424.github.io/oprol-qa-research/competitor-products/fastbot-android.html">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../styles.css?v=6">
+<link rel="stylesheet" href="../research.css?v=6">
+</head><body><a class="skip" href="#content">本文へ移動</a>
+<header class="site-header"><div class="header-inner"><div class="header-top"><a class="brand" href="../index.html">Oprol QA <span>Research</span></a><span class="edition">一覧更新 / 2026.12.26</span></div><nav aria-label="資料ナビゲーション"><a href="../index.html" aria-current="page">製品一覧</a><a href="../catalog-comparison.html">比較表</a><a href="../coverage-review.html">更新・漏れ確認</a><a href="../competitor-evidence/2026-10-27/gallery.html">画像と動画</a><a href="../02-competitors.html">市場と価格</a></nav></div></header>
+<div class="page-layout page-document with-toc"><main id="content" tabindex="-1"><p class="breadcrumb"><a href="../index.html">製品一覧</a><span aria-hidden="true"> / </span>Fastbot Android</p><h1>Fastbot Android — 機能・導線・出典</h1>
+<p>公開資料を確認：2026-12-26。一覧への追加：2026-12-26。</p>
+<p><a href="../index.html">製品一覧</a>・<a href="../catalog-comparison.html">比較表</a>・<a href="../competitor-inventory.html">掲載範囲</a></p>
+<p><strong>分類：実行基盤・OSS / 公開資料を確認済み</strong></p>
+<p>別名・関連名称：Fastbot / Fastbot2 / Fastbot_Android</p>
+<h2 id="section-1">今回の確認結果（2026-12-26）</h2>
+<p><strong>追加対象を確認</strong>。公開資料の読解であり、製品内での実操作・性能の検証ではありません。</p>
+<ul>
+<li>未掲載の対象として追加。機能・提供条件は公式公開情報に基づき、実行検証とは区別しています。</li>
+</ul>
+<h2 id="section-2">調査範囲</h2>
+<p>GUI状態遷移をモデル化し、機械学習・強化学習を用いてAndroidアプリを探索するテストツール。クラッシュ・ANRなどの安定性問題の検出と探索モデル再利用が中心。</p>
+<p>公式の公開説明・文書を確認。インストール、製品内の実行、独立した性能評価は行っていない。</p>
+<h2 id="section-3">作業の流れ</h2>
+<p>端末へ実行資材を配置 → 対象パッケージと探索時間を指定 → GUI情報から次の操作を選択 → クラッシュ・ANR・Activity到達範囲を記録する。</p>
+<h2 id="section-4">入力と成果物</h2>
+<h3>入力・準備</h3>
+<ul>
+<li>接続したAndroid端末と対象アプリのパッケージ名</li>
+<li>探索時間・操作間隔などの設定</li>
+<li>必要に応じテスト文字列や既存探索モデル</li>
+</ul>
+<h3>得られる成果物</h3>
+<ul>
+<li>Java／nativeクラッシュとANRのログ</li>
+<li>探索したActivity一覧と到達率</li>
+<li>再利用できる探索モデル</li>
+</ul>
+<h2 id="section-5">人の担当と比較上の着眼点</h2>
+<ul>
+<li>探索モデルの再利用と未知画面の到達</li>
+<li>クラッシュ検出と意味的な不具合判定の違い</li>
+<li>利用・配布条件と対応OS</li>
+</ul>
+<p>この節は比較・検証のための着眼点です。製品性能の優劣を実証した評価ではありません。</p>
+<h2 id="section-6">料金・提供条件</h2>
+<p>ソースを公開。Fastbot Revised Licenseは内部利用等に条件を設けるため、一般的な制約の少ないOSSライセンスと同一視しない。端末・CI費用は別途。</p>
+<h2 id="section-7">未確認事項・制約</h2>
+<ul>
+<li>公式LICENSEは内部利用を許す一方、第三者への提供・配布を制限している。再配布や製品への組み込みの条件は個別に確認が必要。</li>
+<li>READMEの対応説明はAndroid 5〜14。より新しいOSの互換性を確認済みとはしていない。</li>
+<li>Activity到達率の分母には到達不能・未使用のActivityも含み得る。業務条件の網羅率とは異なる。</li>
+<li>主眼は安定性問題とGUI探索。要求に対する期待結果やUX上の違和感の判定をそのまま代替しない。</li>
+</ul>
+<h2 id="section-8">画面・動画・デモ</h2>
+<p>製品内画面・操作動画は未収録です。公開資料の記述から実操作の成功や品質の判定精度を推定しません。</p>
+<h2 id="section-9">出典</h2>
+<ul>
+<li><p><a href="https://github.com/bytedance/Fastbot_Android">公式リポジトリ・README</a></p>
+</li>
+<li><p><a href="https://github.com/bytedance/Fastbot_Android/blob/main/LICENSE">Fastbot Revised License</a></p>
+</li>
+</ul>
+</main><aside class="page-toc"><details open><summary>このページの目次</summary><nav aria-label="このページの目次"><a href="#section-1">今回の確認結果（2026-12-26）</a><a href="#section-2">調査範囲</a><a href="#section-3">作業の流れ</a><a href="#section-4">入力と成果物</a><a href="#section-5">人の担当と比較上の着眼点</a><a href="#section-6">料金・提供条件</a><a href="#section-7">未確認事項・制約</a><a href="#section-8">画面・動画・デモ</a><a href="#section-9">出典</a></nav></details></aside></div>
+<footer><p><a href="../competitor-flows.html">比較の見どころ</a> · <a href="../competitor-inventory.html">掲載範囲と確認状況</a> · <a href="../competitor-evidence/2026-10-27/README.html">画像・動画の出典と確認方法</a></p><p>機能・価格の確認日は各ページに記載 · 各社の画面・映像の権利は各権利者に帰属します。</p></footer>
+<dialog id="image-viewer" aria-labelledby="image-title">
+<div class="viewer-toolbar"><h2 id="image-title">画面を拡大</h2><a id="image-original" target="_blank" rel="noopener">元画像を開く</a><button type="button" id="image-close" autofocus>閉じる</button></div>
+<p id="image-status" role="status" hidden></p><div class="viewer-scroll"><img id="image-full" alt=""></div></dialog><script src="../site.js?v=6" defer></script></body></html>

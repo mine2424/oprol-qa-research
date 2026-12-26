@@ -1,6 +1,6 @@
 # 実行環境・操作部品の参照付録
 
-整理日：2026年12月20日。
+整理日：2026年12月20日。Fastbot Androidへの導線を2026年12月26日に補足。
 
 [製品一覧](index.md)・[掲載範囲](competitor-inventory.md)
 
@@ -54,7 +54,7 @@ WebArena、VisualWebArena、OSWorld、AndroidWorld、BrowserGym、AgentRewardBen
 
 手法・論文・モデルの研究候補。製品比較とは別の研究資料に残す。
 
-ReAct、Reflexion、QMSum、LLMDroid、LLM-Explorer、DroidAgent、AdaptiTest、Fastbot2、UI-TARS、UI-TARS-2、Agent S2、EVIDENT、SeekJudge
+ReAct、Reflexion、QMSum、LLMDroid、LLM-Explorer、DroidAgent、AdaptiTest、[Fastbot2（Fastbot Androidの実装比較）](competitor-products/fastbot-android.md)、UI-TARS、UI-TARS-2、Agent S2、EVIDENT、SeekJudge
 
 OSS事業モデル・UI設計・開発方法の参照。QAの競合製品として調べたものではない。
 

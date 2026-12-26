@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_on": "2026-12-20",
+  "updated_on": "2026-12-26",
   "counting_unit": "製品・サービス・実行基盤・研究・未確認候補。企業数ではない。",
   "products": [
     {
@@ -12483,7 +12483,7 @@
       "status": "verified",
       "summary": "TesterArmy の終了告知から確認した同じチームの後継・関連プロジェクト。TypeScript の E2E テストで、決定的な locator・assertion と自然言語のエージェント操作を組み合わせる OSS runner。ローカル環境・自分の CI で Web と mobile を検証する。",
       "official_url": "https://e2e.com/",
-      "mechanism": "TypeScript に locator・assertion と agent の目標を記述 → ローカルまたは CI で Web／mobile を操作 → 結果・証跡を確認 → 再現テストで問題を確かめる。検証済みの agent.act の操作は cache から再生できるが、agent.assert／waitFor／extract はモデルで評価する。",
+      "mechanism": "TypeScript に locator・assertion と agent の目標を記述 → ローカルまたは CI で Web／mobile を操作 → 結果・証跡を確認 → 再現テストで問題を確かめる。検証済みの agent.act の操作は cache から再生できるが、agent.assert／waitFor／extract はモデルで評価する。 2026年12月22日の公式記事では、decisionExecutorで操作・対象選択を決定モデル、入力文字列の生成を別モデルへ分担する構成を紹介している。",
       "inputs": [
         "TypeScript のテストと期待値",
         "Web の browser 環境、または iOS／Android の simulator・emulator・実機",
@@ -12501,10 +12501,11 @@
         "TesterArmy は e2e への自動移行はなく TypeScript への書き直しが必要と案内する。",
         "確認できた具体的なセットアップは Web と mobile。トップの broader desktop 表現だけで任意の native desktop に全面対応と断定しない。",
         "agent.act の cache と、常に live 評価する agent.assert／waitFor／extract を区別する。",
-        "公式サイト・終了告知の公開説明のみ確認。コードをインストール・実行したり、モデルへ接続したりしていない。"
+        "公式サイト・終了告知の公開説明のみ確認。コードをインストール・実行したり、モデルへ接続したりしていない。",
+        "System Oneモデルの記事は著者が作成した9件のE2Eテストでの比較。全アプリでの速度・費用・成功率の優位を保証するものではない。"
       ],
       "recorded_on": "2026-12-20",
-      "checked_on": "2026-12-20",
+      "checked_on": "2026-12-26",
       "detail_source": "catalog",
       "sources": [
         {
@@ -12518,36 +12519,32 @@
         {
           "label": "TesterArmy 公式終了告知・後継案内",
           "url": "https://tester.army/"
+        },
+        {
+          "label": "System Oneモデルをe2eで使う公式記事（2026-12-22）",
+          "url": "https://e2e.com/blog/system-one-models-with-e2e"
         }
       ],
       "images": 0,
       "videos": 0,
       "media_links": [],
       "execution_verified": false,
-      "retrieval_scope": "公式 e2e.com の説明と TesterArmy の終了・後継案内を確認。GitHub URL は公式サイトからのリンクを確認したもの。リポジトリの独立監査・インストール・製品内実行・新規収録は行っていない。",
+      "retrieval_scope": "公式 e2e.com の説明と TesterArmy の終了・後継案内を確認。GitHub URL は公式サイトからのリンクを確認したもの。リポジトリの独立監査・インストール・製品内実行・新規収録は行っていない。 2026年12月26日は公式のSystem Oneモデル記事を追加確認。既存の全機能・料金を同日に再検証したものではない。",
       "comparison_points": [
         "既存 TesterArmy の手順を TypeScript へ移すコスト",
         "決定的な assertion とモデルを使う評価の分担",
         "ローカル・CI・端末・モデルの運用責任と費用"
       ],
       "current_check": {
-        "checked_on": "2026-12-20",
-        "outcome": "new_record",
+        "checked_on": "2026-12-26",
+        "outcome": "changed",
         "notes": [
-          "更新確認で発見した後継製品。公式の製品説明・文書で掲載内容を確認しました。"
+          "2026-12-22の公式記事で、decisionExecutorを使い、操作・対象選択をTypeSafe Jev、入力文字列の生成を別モデルに分担する構成を確認。既存製品への追加情報として扱う。"
         ],
         "sources": [
           {
-            "label": "e2e 公式サイト",
-            "url": "https://e2e.com/"
-          },
-          {
-            "label": "公式サイトから案内された GitHub リポジトリ",
-            "url": "https://github.com/e2e-inc/e2e"
-          },
-          {
-            "label": "TesterArmy 公式終了告知・後継案内",
-            "url": "https://tester.army/"
+            "label": "System Oneモデルをe2eで使う公式記事（2026-12-22）",
+            "url": "https://e2e.com/blog/system-one-models-with-e2e"
           }
         ]
       },
@@ -12556,7 +12553,2311 @@
           "testerarmy",
           "TesterArmy（終了予定と移行条件）"
         ]
-      ]
+      ],
+      "check_history": [
+        {
+          "checked_on": "2026-12-20",
+          "outcome": "new_record",
+          "notes": [
+            "更新確認で発見した後継製品。公式の製品説明・文書で掲載内容を確認しました。"
+          ],
+          "sources": [
+            {
+              "label": "e2e 公式サイト",
+              "url": "https://e2e.com/"
+            },
+            {
+              "label": "公式サイトから案内された GitHub リポジトリ",
+              "url": "https://github.com/e2e-inc/e2e"
+            },
+            {
+              "label": "TesterArmy 公式終了告知・後継案内",
+              "url": "https://tester.army/"
+            }
+          ]
+        }
+      ],
+      "previous_checked_on": "2026-12-20"
+    },
+    {
+      "slug": "smartbear-bearq",
+      "name": "SmartBear BearQ",
+      "aliases": [
+        "BearQ",
+        "SmartBear BearQ"
+      ],
+      "category": "direct",
+      "status": "verified",
+      "summary": "実アプリを探索して画面・フロー・状態を把握し、ユーザージャーニーの検証と変更後の再探索を行うQAエージェント。人が探索範囲や承認箇所を設定できる。既存のReflectとは別製品。",
+      "official_url": "https://smartbear.com/product/bearq/",
+      "mechanism": "Webアプリと探索方針を接続 → ページ・フロー・状態をマッピング → UI／APIを含むテストを作成・実行 → 不具合・カバレッジ・リスクを確認 → 変更箇所を再探索。",
+      "inputs": [
+        "検証対象のWebアプリと必要なアクセス",
+        "重要なユーザージャーニー、探索範囲・除外条件",
+        "人の承認が必要な操作・判断の設定"
+      ],
+      "outputs": [
+        "アプリの画面・フロー・状態のマップ",
+        "テスト結果、検出した問題と調査用の文脈",
+        "カバレッジ・リリースリスク・エージェント活動の記録"
+      ],
+      "price": "Agent Compute Units（ACU）を基準に、試用時の実使用量から個別見積。座席数・機能階層ではなく使用量で契約を構成。公式は案内付き7日間の無料試用を掲載している。",
+      "limits": [
+        "今回確認した具体的な導入対象はWebアプリ。2026年3月の発表にあるモバイル・オンプレミスの予定を、現在の一律提供済み機能とは扱わない。",
+        "画面マップや不具合検出の精度、承認による制御の実動作は未検証。"
+      ],
+      "recorded_on": "2026-12-26",
+      "checked_on": "2026-12-26",
+      "detail_source": "catalog",
+      "sources": [
+        {
+          "label": "公式製品・機能",
+          "url": "https://smartbear.com/product/bearq/"
+        },
+        {
+          "label": "公式料金",
+          "url": "https://smartbear.com/product/bearq/pricing/"
+        },
+        {
+          "label": "公式リリース発表",
+          "url": "https://smartbear.com/news/news-releases/smartbear-introduces-bearqautonomous-testing-for/"
+        }
+      ],
+      "images": 0,
+      "videos": 0,
+      "media_links": [],
+      "execution_verified": false,
+      "retrieval_scope": "2026-12-26に公式公開ページ・文書を確認した追加調査。製品内でのテスト実行、精度・性能の実測、新規の画面・動画収録はしていない。",
+      "comparison_points": [
+        "探索マップと要求・受入条件を結び付ける範囲",
+        "自動で変更する部分と人が承認する部分",
+        "探索・生成・実行のACU消費と見積根拠"
+      ],
+      "tags": [
+        "自律探索",
+        "Web",
+        "人の承認"
+      ],
+      "current_check": {
+        "checked_on": "2026-12-26",
+        "outcome": "new_record",
+        "notes": [
+          "今回の追加調査で確認した未掲載対象。既存181件の名称・別名・公式URLと照合した。"
+        ],
+        "sources": [
+          {
+            "label": "公式製品・機能",
+            "url": "https://smartbear.com/product/bearq/"
+          },
+          {
+            "label": "公式料金",
+            "url": "https://smartbear.com/product/bearq/pricing/"
+          },
+          {
+            "label": "公式リリース発表",
+            "url": "https://smartbear.com/news/news-releases/smartbear-introduces-bearqautonomous-testing-for/"
+          }
+        ],
+        "execution_verified": false
+      },
+      "listed_on": "2026-12-26"
+    },
+    {
+      "slug": "shiplight",
+      "name": "Shiplight",
+      "aliases": [
+        "Shiplight AI",
+        "Shiplight by Continuum AI"
+      ],
+      "category": "direct",
+      "status": "verified",
+      "summary": "コーディングエージェントからブラウザやモバイルを検証し、自然言語に近いYAMLとしてテストをリポジトリに保存するE2E基盤。WebはPlaywright、mobileはAppiumを使い、既知の操作再生とAIによる修復を分ける。",
+      "official_url": "https://www.shiplight.ai/",
+      "mechanism": "Skill／MCPで開発エージェントに接続 → アプリを操作してYAMLテストを作成 → ローカル・CIで実行 → 変化した操作を再解決 → 不具合と証跡を人がレビュー。",
+      "inputs": [
+        "Web URLまたはAndroid／iOSアプリと実行端末",
+        "検証フロー、期待結果、認証・テストデータ",
+        "YAMLテスト、利用する開発エージェントと実行先"
+      ],
+      "outputs": [
+        "リポジトリに保存するYAMLテスト、Web用Playwright出力",
+        "ログ、スクリーンショット、trace、実行履歴",
+        "有料機能の記録動画と操作・通信情報"
+      ],
+      "price": "DeckhandはWebの明示ステップをローカル／自社CIで動かすCLIが無料。Skipperは月払い$60（年払い$600、月換算$50）、Crewは月払い$200（年払い$2,000、表示月換算$167）。プラン料金は利用creditになり、AI・runner・保存等で消費。Fleetは個別契約。",
+      "limits": [
+        "モバイル、hosted AI、自動修復、debugger、Cloudを無料CLIの範囲と混同しない。",
+        "無料で明示ステップを実行しても、コーディングエージェントや自社CIの費用は別に生じ得る。",
+        "UI変更への修復は人がレビューする。自動修復が正しい期待結果を保証するとは扱わない。"
+      ],
+      "recorded_on": "2026-12-26",
+      "checked_on": "2026-12-26",
+      "detail_source": "catalog",
+      "sources": [
+        {
+          "label": "公式製品",
+          "url": "https://www.shiplight.ai/"
+        },
+        {
+          "label": "公式Quick Start",
+          "url": "https://docs.shiplight.ai/getting-started/quick-start.html"
+        },
+        {
+          "label": "公式料金",
+          "url": "https://www.shiplight.ai/pricing"
+        }
+      ],
+      "images": 0,
+      "videos": 0,
+      "media_links": [],
+      "execution_verified": false,
+      "retrieval_scope": "2026-12-26に公式公開ページ・文書を確認した追加調査。製品内でのテスト実行、精度・性能の実測、新規の画面・動画収録はしていない。",
+      "comparison_points": [
+        "YAML・Playwrightへの持ち出しとテスト資産の所有",
+        "既知操作の再生とAI判断の切り替え",
+        "端末・AI・CI・証跡保存を合わせた利用費用"
+      ],
+      "tags": [
+        "Web",
+        "iOS",
+        "Android",
+        "YAML",
+        "MCP"
+      ],
+      "current_check": {
+        "checked_on": "2026-12-26",
+        "outcome": "new_record",
+        "notes": [
+          "今回の追加調査で確認した未掲載対象。既存181件の名称・別名・公式URLと照合した。"
+        ],
+        "sources": [
+          {
+            "label": "公式製品",
+            "url": "https://www.shiplight.ai/"
+          },
+          {
+            "label": "公式Quick Start",
+            "url": "https://docs.shiplight.ai/getting-started/quick-start.html"
+          },
+          {
+            "label": "公式料金",
+            "url": "https://www.shiplight.ai/pricing"
+          }
+        ],
+        "execution_verified": false
+      },
+      "listed_on": "2026-12-26"
+    },
+    {
+      "slug": "minitap",
+      "name": "Minitap／Mini",
+      "aliases": [
+        "Minitap",
+        "Mini",
+        "Minitest",
+        "minitest"
+      ],
+      "category": "direct",
+      "status": "verified",
+      "summary": "iOS・Android・Webのテストを、仕様やチケット、ビルドから作成して実行するQA基盤。変更PRの検証、回帰実行、失敗箇所の動画・ログ確認、リリース用レポートをつなぐ。",
+      "official_url": "https://www.minitap.ai/",
+      "mechanism": "ビルド・URL・仕様・チケットを接続 → 受入条件付きシナリオをレビュー → PRやリリース単位で実行 → 失敗箇所の動画・端末ログを確認 → 必要な指摘をチケット化して再検証。",
+      "inputs": [
+        "iOS／Androidのビルド、またはWebのURL",
+        "仕様・PRD・チケット・既存テスト・認証情報",
+        "期待結果、実行対象の端末・ブラウザ"
+      ],
+      "outputs": [
+        "受入条件付きのシナリオと回帰suite",
+        "記録動画、スクリーンショット、端末ログ、再現手順",
+        "PDFの承認用サマリー／詳細レポート、CSV、修正用の文脈"
+      ],
+      "price": "現行Testing料金は従量制：Webの既知ステップ再実行$0.016/分、mobile再実行$0.07/分、新規・変更箇所のlive AI実行$0.22/分。端末・ブラウザごとに時間を数え秒単位課金。Enterpriseは個別見積。Machines料金とは別。",
+      "limits": [
+        "検索結果に残る旧来の固定プラン説明より、現在のTesting料金ページを優先した。",
+        "安い再実行単価は学習済み操作に限る。途中でAIが適応する時間はlive AI単価となる。",
+        "公開サンプルの成功率や高速化率を当調査で検証したものではない。"
+      ],
+      "recorded_on": "2026-12-26",
+      "checked_on": "2026-12-26",
+      "detail_source": "catalog",
+      "sources": [
+        {
+          "label": "公式製品",
+          "url": "https://www.minitap.ai/"
+        },
+        {
+          "label": "公式Testing料金",
+          "url": "https://www.minitap.ai/pricing"
+        },
+        {
+          "label": "公式Reports and triage",
+          "url": "https://www.minitap.ai/platform/reports-and-triage"
+        },
+        {
+          "label": "Minitestの公式発表",
+          "url": "https://www.minitap.ai/blog/announcing-minitest-the-agent-owns-the-suite-now"
+        }
+      ],
+      "images": 0,
+      "videos": 0,
+      "media_links": [],
+      "execution_verified": false,
+      "retrieval_scope": "2026-12-26に公式公開ページ・文書を確認した追加調査。製品内でのテスト実行、精度・性能の実測、新規の画面・動画収録はしていない。",
+      "comparison_points": [
+        "受入条件と不具合判定の人による修正",
+        "動画・ログから再現とリリース判断へ渡す流れ",
+        "再実行とlive AIの比率、端末並列時の総費用"
+      ],
+      "tags": [
+        "iOS",
+        "Android",
+        "Web",
+        "動画証跡",
+        "リリース判断"
+      ],
+      "current_check": {
+        "checked_on": "2026-12-26",
+        "outcome": "new_record",
+        "notes": [
+          "今回の追加調査で確認した未掲載対象。既存181件の名称・別名・公式URLと照合した。"
+        ],
+        "sources": [
+          {
+            "label": "公式製品",
+            "url": "https://www.minitap.ai/"
+          },
+          {
+            "label": "公式Testing料金",
+            "url": "https://www.minitap.ai/pricing"
+          },
+          {
+            "label": "公式Reports and triage",
+            "url": "https://www.minitap.ai/platform/reports-and-triage"
+          },
+          {
+            "label": "Minitestの公式発表",
+            "url": "https://www.minitap.ai/blog/announcing-minitest-the-agent-owns-the-suite-now"
+          }
+        ],
+        "execution_verified": false
+      },
+      "listed_on": "2026-12-26"
+    },
+    {
+      "slug": "quash",
+      "name": "Quash",
+      "aliases": [
+        "Quash Platform",
+        "Quash Bugs",
+        "quashbugs.com"
+      ],
+      "category": "direct",
+      "status": "verified",
+      "summary": "Android・iOS・Webを実端末・ブラウザで検証し、画面操作に加えてバックエンドの結果も確認するQA基盤。自然言語のケースをチームがレビューし、Runbookとして繰り返し実行する。",
+      "official_url": "https://quashbugs.com/",
+      "mechanism": "自然言語でフローを説明 → 生成ケースを人が編集・承認 → 実端末・ブラウザでUIとバックエンドを検証 → 操作ごとの証跡をレビュー → Runbookを定期・CI実行。",
+      "inputs": [
+        "対象アプリ・Web環境と必要なアクセス",
+        "検証するフロー、期待するデータ・結果",
+        "バックエンド接続、端末・実行条件"
+      ],
+      "outputs": [
+        "チームが編集できるテストケースとRunbook",
+        "ステップ、スクリーンショット、推論説明と実行履歴",
+        "アプリ変更への修正提案"
+      ],
+      "price": "現在の公式料金は個別見積。月間run数、アプリ、ユーザー、端末、同時実行数で規模を決め、機能・実端末・AI・導入支援を含む。自社アプリでの案内付き無料試用あり。runはAIが端末上で実行する1テストケースとして説明。",
+      "limits": [
+        "過去のSolo $99や単純なAPI費用上乗せの説明は、現在の共通料金として採用しない。",
+        "料金ページでは成功・失敗・キャンセルのrunを同様に数える。5ケースのRunbookは5run。",
+        "private deploymentや自社モデルキー、追加並列数は個別の条件確認が必要。"
+      ],
+      "recorded_on": "2026-12-26",
+      "checked_on": "2026-12-26",
+      "detail_source": "catalog",
+      "sources": [
+        {
+          "label": "公式製品",
+          "url": "https://quashbugs.com/"
+        },
+        {
+          "label": "公式料金とrunの数え方",
+          "url": "https://quashbugs.com/pricing"
+        }
+      ],
+      "images": 0,
+      "videos": 0,
+      "media_links": [],
+      "execution_verified": false,
+      "retrieval_scope": "2026-12-26に公式公開ページ・文書を確認した追加調査。製品内でのテスト実行、精度・性能の実測、新規の画面・動画収録はしていない。",
+      "comparison_points": [
+        "UI表示とバックエンドの実結果の突き合わせ",
+        "修復提案を人が承認する条件",
+        "run数・端末・並列数と見積範囲"
+      ],
+      "tags": [
+        "iOS",
+        "Android",
+        "Web",
+        "バックエンド検証"
+      ],
+      "current_check": {
+        "checked_on": "2026-12-26",
+        "outcome": "new_record",
+        "notes": [
+          "今回の追加調査で確認した未掲載対象。既存181件の名称・別名・公式URLと照合した。"
+        ],
+        "sources": [
+          {
+            "label": "公式製品",
+            "url": "https://quashbugs.com/"
+          },
+          {
+            "label": "公式料金とrunの数え方",
+            "url": "https://quashbugs.com/pricing"
+          }
+        ],
+        "execution_verified": false
+      },
+      "listed_on": "2026-12-26"
+    },
+    {
+      "slug": "mobileboost",
+      "name": "MobileBoost（AI SDET／PR Test Agent）",
+      "aliases": [
+        "MobileBoost",
+        "GPT Driver",
+        "MobileBoost GPT Driver",
+        "MobileBoost Test Agent"
+      ],
+      "category": "direct",
+      "status": "verified",
+      "summary": "モバイルの継続回帰を担うAI SDETと、ビルド・変更説明から一度の機能検証を行うPR Test Agentを提供する。実機／仮想端末とMCP・APIを共有し、動画や再現手順を開発エージェントへ返す。",
+      "official_url": "https://www.mobileboost.io/",
+      "mechanism": "回帰：自然言語仕様から端末でテストコードを作り、各ビルドで実行・保守。変更検証：ビルドとbriefを渡し、エージェントが端末で確認して判定と証跡を返す。",
+      "inputs": [
+        "Android APK、iOS simulator buildまたはIPA",
+        "テスト仕様、変更内容・期待結果の説明",
+        "テスト用アカウント・環境変数・stagingへの接続"
+      ],
+      "outputs": [
+        "回帰テスト資産と継続実行の結果",
+        "変更単位の判定、検出したバグと再現手順",
+        "スクリーンショット、画面録画、reportリンク、CIへの結果"
+      ],
+      "price": "確認した公式製品・文書には全製品共通の契約料金表を確認できず、利用製品・端末容量などを要問い合わせ。PR紹介の比較計算に使われたAI費用を、そのまま契約単価として採用しない。",
+      "limits": [
+        "PR Test Agentの1セッションは回帰ライブラリへ保存・定期実行・修復するテストではない。継続回帰にはAI SDETを使う。",
+        "PR Test Agentは組織で使える実機があれば実機を使い、それ以外はemulator／simulator。すべての契約で実機が常時確保されるとは扱わない。",
+        "プライベートなstagingへ接続する場合はLocal tunnelなどの構成が必要。"
+      ],
+      "recorded_on": "2026-12-26",
+      "checked_on": "2026-12-26",
+      "detail_source": "catalog",
+      "sources": [
+        {
+          "label": "公式製品",
+          "url": "https://www.mobileboost.io/"
+        },
+        {
+          "label": "公式AI SDET文書",
+          "url": "https://docs.mobileboost.io/ai-sdet/overview"
+        },
+        {
+          "label": "公式PR Test Agent文書",
+          "url": "https://docs.mobileboost.io/pr-test-agent/overview"
+        },
+        {
+          "label": "公式PR検証の流れ",
+          "url": "https://www.mobileboost.io/pr-testing"
+        }
+      ],
+      "images": 0,
+      "videos": 0,
+      "media_links": [],
+      "execution_verified": false,
+      "retrieval_scope": "2026-12-26に公式公開ページ・文書を確認した追加調査。製品内でのテスト実行、精度・性能の実測、新規の画面・動画収録はしていない。",
+      "comparison_points": [
+        "一度の変更確認と永続回帰資産の役割分担",
+        "曖昧な仕様をエージェントが質問する仕組み",
+        "動画と再現手順を使う修正・再検証ループ"
+      ],
+      "tags": [
+        "iOS",
+        "Android",
+        "MCP",
+        "動画証跡",
+        "PR検証"
+      ],
+      "current_check": {
+        "checked_on": "2026-12-26",
+        "outcome": "new_record",
+        "notes": [
+          "今回の追加調査で確認した未掲載対象。既存181件の名称・別名・公式URLと照合した。"
+        ],
+        "sources": [
+          {
+            "label": "公式製品",
+            "url": "https://www.mobileboost.io/"
+          },
+          {
+            "label": "公式AI SDET文書",
+            "url": "https://docs.mobileboost.io/ai-sdet/overview"
+          },
+          {
+            "label": "公式PR Test Agent文書",
+            "url": "https://docs.mobileboost.io/pr-test-agent/overview"
+          },
+          {
+            "label": "公式PR検証の流れ",
+            "url": "https://www.mobileboost.io/pr-testing"
+          }
+        ],
+        "execution_verified": false
+      },
+      "listed_on": "2026-12-26"
+    },
+    {
+      "slug": "ranger",
+      "name": "Ranger",
+      "aliases": [
+        "Ranger.net",
+        "Ranger QA"
+      ],
+      "category": "direct",
+      "status": "verified",
+      "summary": "開発エージェントの変更をブラウザで確認し、画像・録画・traceと判定を返すQA基盤。人が承認したテストをsuiteへ追加し、デプロイ前の選択実行や保守へつなげる。",
+      "official_url": "https://www.ranger.net/",
+      "mechanism": "変更した機能を検証対象に指定 → ブラウザで確認 → 証跡を共有 → 開発エージェントが修正・再検証 → 人が承認したテストをsuiteに追加。",
+      "inputs": [
+        "検証対象のWebアプリ・機能変更",
+        "実行に必要な認証・環境と検証の目的",
+        "レビュー時の人のフィードバック"
+      ],
+      "outputs": [
+        "判定、スクリーンショット、録画、trace",
+        "PRに添付・共有できるレビュー記録",
+        "追加候補のテストと継続回帰の結果"
+      ],
+      "price": "確認した現在の公式トップには一律の公開金額がなく、問い合わせ方式。古い比較記事の契約条件を現在の固定料金として転記しない。",
+      "limits": [
+        "確認した具体的な実行対象はブラウザ。native mobile／desktopの全面対応は確認していない。",
+        "公式トップの高速化・本番バグ削減の数値は当調査の実測ではない。",
+        "公式が紹介するBug Bashは同社関連サービスとして扱い、名称だけで別企業として増やさない。"
+      ],
+      "recorded_on": "2026-12-26",
+      "checked_on": "2026-12-26",
+      "detail_source": "catalog",
+      "sources": [
+        {
+          "label": "公式製品と現行ワークフロー",
+          "url": "https://www.ranger.net/"
+        }
+      ],
+      "images": 0,
+      "videos": 0,
+      "media_links": [],
+      "execution_verified": false,
+      "retrieval_scope": "2026-12-26に公式公開ページ・文書を確認した追加調査。製品内でのテスト実行、精度・性能の実測、新規の画面・動画収録はしていない。",
+      "comparison_points": [
+        "変更検証の証跡を人が短時間で判断できるか",
+        "テスト提案の承認と保守責任",
+        "PR確認とデプロイ前回帰のつながり"
+      ],
+      "tags": [
+        "Web",
+        "PR検証",
+        "動画証跡"
+      ],
+      "current_check": {
+        "checked_on": "2026-12-26",
+        "outcome": "new_record",
+        "notes": [
+          "今回の追加調査で確認した未掲載対象。既存181件の名称・別名・公式URLと照合した。"
+        ],
+        "sources": [
+          {
+            "label": "公式製品と現行ワークフロー",
+            "url": "https://www.ranger.net/"
+          }
+        ],
+        "execution_verified": false
+      },
+      "listed_on": "2026-12-26"
+    },
+    {
+      "slug": "contextqa",
+      "name": "ContextQA／Ship",
+      "aliases": [
+        "ContextQA",
+        "Ship by ContextQA",
+        "ContextQA Ship"
+      ],
+      "category": "direct",
+      "status": "verified",
+      "summary": "Web・mobile・API等のテスト基盤ContextQAと、PR影響分析・不具合再現・回帰実行を進めるQAエージェントShip。コード、仕様、チケット、過去の不具合を検証文脈として使う。",
+      "official_url": "https://contextqa.com/ship/",
+      "mechanism": "リポジトリ・稼働環境・仕様・課題を接続 → PRの影響範囲を分析 → 必要な回帰と不具合再現を実行 → 根拠と原因候補を開発者／開発エージェントへ返す。",
+      "inputs": [
+        "コードとデプロイ済み環境",
+        "仕様書・チケット・デザイン・既存テスト・過去の不具合",
+        "ユーザーセッションなどの品質シグナル"
+      ],
+      "outputs": [
+        "影響分析、回帰ケース、実行結果",
+        "不具合の再現手順、動画・trace・スクリーンショット",
+        "原因候補と修正へ渡す文脈"
+      ],
+      "price": "ShipはStarter $49/月（2,000 credits）、Pro $249/月（12,000 credits）、追加credit $0.025。15日・3,000 creditsの試用を案内。ContextQAプラットフォーム全体のStarter／Growth／Enterpriseは別の個別見積で、Ship料金と同一視しない。",
+      "limits": [
+        "ShipのPro欄ではmobile real devicesをComing soonと表示。ContextQA全体のmobile対応をShip全プランの提供済み機能と解釈しない。",
+        "PR影響分析、テスト実行、コード解析などでcredit消費単位が異なる。月額だけで実行総費用を比較しない。",
+        "紹介画面の処理件数や成功率はデモ／宣伝表示であり、当調査の実行結果ではない。"
+      ],
+      "recorded_on": "2026-12-26",
+      "checked_on": "2026-12-26",
+      "detail_source": "catalog",
+      "sources": [
+        {
+          "label": "公式Ship製品・料金",
+          "url": "https://contextqa.com/ship/"
+        },
+        {
+          "label": "ContextQA全体の公式料金",
+          "url": "https://contextqa.com/pricing/"
+        }
+      ],
+      "images": 0,
+      "videos": 0,
+      "media_links": [],
+      "execution_verified": false,
+      "retrieval_scope": "2026-12-26に公式公開ページ・文書を確認した追加調査。製品内でのテスト実行、精度・性能の実測、新規の画面・動画収録はしていない。",
+      "comparison_points": [
+        "要求・コード差分・本番の不具合をテストへ結び付ける方法",
+        "Shipとプラットフォーム全体の機能・料金の違い",
+        "人がレビューする原因候補・期待値の根拠"
+      ],
+      "tags": [
+        "Web",
+        "PR検証",
+        "不具合再現",
+        "要求・受入"
+      ],
+      "current_check": {
+        "checked_on": "2026-12-26",
+        "outcome": "new_record",
+        "notes": [
+          "今回の追加調査で確認した未掲載対象。既存181件の名称・別名・公式URLと照合した。"
+        ],
+        "sources": [
+          {
+            "label": "公式Ship製品・料金",
+            "url": "https://contextqa.com/ship/"
+          },
+          {
+            "label": "ContextQA全体の公式料金",
+            "url": "https://contextqa.com/pricing/"
+          }
+        ],
+        "execution_verified": false
+      },
+      "listed_on": "2026-12-26"
+    },
+    {
+      "slug": "botgauge",
+      "name": "BotGauge（AIエージェント評価）",
+      "aliases": [
+        "BotGauge AI",
+        "BotGauge AQaaS",
+        "BotGauge"
+      ],
+      "category": "direct",
+      "status": "verified",
+      "summary": "現行の中心はAIエージェントの挙動評価。適応的なred-teaming、実行trace、反復評価、方針・guardrailの管理を組み合わせる。一般Web画面の回帰自動化とは検証対象が異なる隣接製品。",
+      "official_url": "https://www.botgauge.com/",
+      "mechanism": "対象エージェントと評価基準を設定 → 会話・操作シナリオを評価 → prompt・response・tool call等のtraceを確認 → 重要な発見を継続評価へ追加。",
+      "inputs": [
+        "検証対象のAIエージェントと利用文脈",
+        "目標達成・正確性・方針遵守などの評価基準",
+        "会話・ツール利用・実行ログ"
+      ],
+      "outputs": [
+        "エージェント挙動の指摘と実行trace",
+        "継続評価用のテスト集合・スコア",
+        "レポートと監視・guardrailの設定"
+      ],
+      "price": "Freeは月3 red-team runs・10,000 evals・1GB logs。Teamは月払い$199、年払い月換算$166で月20 runs・100,000 evals・10GB logs。Team超過は$10/run、$2/1,000 evals、$3/GB。Enterpriseは個別契約。",
+      "limits": [
+        "旧来のテスト自動化・AQaaSとしての検索結果より、現在の公式トップと料金を優先した。",
+        "AIシステムの評価・安全性確認の隣接領域として掲載。一般業務UIの受入テストを代替すると解釈しない。",
+        "red-team runとevalとログ容量は別課金単位。実施・性能検証はしていない。"
+      ],
+      "recorded_on": "2026-12-26",
+      "checked_on": "2026-12-26",
+      "detail_source": "catalog",
+      "sources": [
+        {
+          "label": "現行公式製品",
+          "url": "https://www.botgauge.com/"
+        },
+        {
+          "label": "現行公式料金",
+          "url": "https://www.botgauge.com/pricing"
+        }
+      ],
+      "images": 0,
+      "videos": 0,
+      "media_links": [],
+      "execution_verified": false,
+      "retrieval_scope": "2026-12-26に公式公開ページ・文書を確認した追加調査。製品内でのテスト実行、精度・性能の実測、新規の画面・動画収録はしていない。",
+      "comparison_points": [
+        "AIのタスク達成と方針遵守の評価の分担",
+        "発見したケースを継続評価へ戻す仕組み",
+        "人によるレビューと自動スコアの使い分け"
+      ],
+      "tags": [
+        "隣接領域",
+        "AIエージェント評価",
+        "トレース"
+      ],
+      "current_check": {
+        "checked_on": "2026-12-26",
+        "outcome": "new_record",
+        "notes": [
+          "今回の追加調査で確認した未掲載対象。既存181件の名称・別名・公式URLと照合した。"
+        ],
+        "sources": [
+          {
+            "label": "現行公式製品",
+            "url": "https://www.botgauge.com/"
+          },
+          {
+            "label": "現行公式料金",
+            "url": "https://www.botgauge.com/pricing"
+          }
+        ],
+        "execution_verified": false
+      },
+      "listed_on": "2026-12-26"
+    },
+    {
+      "slug": "testcollab",
+      "name": "TestCollab／QA Copilot",
+      "aliases": [
+        "TestCollab",
+        "TestCollab QA Copilot",
+        "TestCollab AI QA Agents"
+      ],
+      "category": "requirements",
+      "status": "verified",
+      "summary": "テスト管理とAIによる作成・実行支援をまとめる基盤。QA Copilotは要求や自然言語ケースから提案・自動化を作り、外部の開発エージェントの結果もMCP／CLI経由で同じテスト記録へ集約する。",
+      "official_url": "https://testcollab.com/",
+      "mechanism": "要求・期待結果からケースを提案 → 人が編集・承認 → QA Copilotまたは外部エージェントで実行 → 各ステップの証跡を保存 → 失敗・完了率・人の確認をリリース判断へ使う。",
+      "inputs": [
+        "仕様・Jira要求・スクリーンショット・URL",
+        "テスト計画、手順、期待結果",
+        "自動テストのJUnit結果と画像・動画・trace"
+      ],
+      "outputs": [
+        "承認されたテストケースと計画",
+        "手動・自動・エージェント実行を集約した記録",
+        "合否、証跡、課題、要求への対応状況"
+      ],
+      "price": "年払い月換算でPremium $29/人、Elite $39/人、Enterprise $49/人（最低10人、人数割引あり）。月払い表示はPremium $35/人、Elite $45/人。AI生成・訓練には別のcreditを使い、paid seatあたり月$3の枠を案内。税別。",
+      "limits": [
+        "TestCollab自身のQA Copilotと、外部コーディングエージェントが実行するテストを区別する。",
+        "保存済みスクリプトの再生と新規のAI生成・訓練の課金を同一視しない。",
+        "テスト対象・期待結果・最終承認は人が管理する前提。"
+      ],
+      "recorded_on": "2026-12-26",
+      "checked_on": "2026-12-26",
+      "detail_source": "catalog",
+      "sources": [
+        {
+          "label": "公式QA Copilot",
+          "url": "https://testcollab.com/qa-copilot"
+        },
+        {
+          "label": "公式AIエージェント連携",
+          "url": "https://testcollab.com/for-ai-agents"
+        },
+        {
+          "label": "公式料金",
+          "url": "https://testcollab.com/pricing"
+        },
+        {
+          "label": "公式AI credit説明",
+          "url": "https://testcollab.com/help/article/ai-credits-and-qa-copilot-billing"
+        }
+      ],
+      "images": 0,
+      "videos": 0,
+      "media_links": [],
+      "execution_verified": false,
+      "retrieval_scope": "2026-12-26に公式公開ページ・文書を確認した追加調査。製品内でのテスト実行、精度・性能の実測、新規の画面・動画収録はしていない。",
+      "comparison_points": [
+        "要求とテスト結果の追跡性",
+        "手動・自動・AIによる確認を同じ記録に残す方法",
+        "AIに渡す権限と人によるリリース承認"
+      ],
+      "tags": [
+        "要求・受入",
+        "テスト管理",
+        "MCP",
+        "人の承認"
+      ],
+      "current_check": {
+        "checked_on": "2026-12-26",
+        "outcome": "new_record",
+        "notes": [
+          "今回の追加調査で確認した未掲載対象。既存181件の名称・別名・公式URLと照合した。"
+        ],
+        "sources": [
+          {
+            "label": "公式QA Copilot",
+            "url": "https://testcollab.com/qa-copilot"
+          },
+          {
+            "label": "公式AIエージェント連携",
+            "url": "https://testcollab.com/for-ai-agents"
+          },
+          {
+            "label": "公式料金",
+            "url": "https://testcollab.com/pricing"
+          },
+          {
+            "label": "公式AI credit説明",
+            "url": "https://testcollab.com/help/article/ai-credits-and-qa-copilot-billing"
+          }
+        ],
+        "execution_verified": false
+      },
+      "listed_on": "2026-12-26"
+    },
+    {
+      "slug": "autonoma",
+      "name": "Autonoma",
+      "aliases": [
+        "Autonoma AI",
+        "Autonoma-AI/autonoma",
+        "getautonoma.com"
+      ],
+      "category": "direct",
+      "status": "verified",
+      "summary": "リポジトリから自然言語のE2Eテストを生成し、PRごとのpreview環境でブラウザを操作してレビューを返す基盤。実行前後のテストデータをEnvironment Factoryで隔離・作成・削除する構成を説明している。",
+      "official_url": "https://getautonoma.com/",
+      "mechanism": "リポジトリを接続 → PR用previewを構築 → 独立したテストデータを準備 → agentがブラウザでテスト → 不具合と環境・シナリオの問題を区別してPRへ報告 → previewとデータを片付ける。",
+      "inputs": [
+        "GitHubリポジトリとアプリの構成・環境設定",
+        "自然言語のテストと期待結果",
+        "Environment Factoryのデータ生成・後片付け用endpoint"
+      ],
+      "outputs": [
+        "MarkdownとYAML frontmatterのテスト",
+        "PRごとのレビュー、期待と実結果の差",
+        "動画・スクリーンショット・原因候補"
+      ],
+      "price": "現行の共通クラウド料金は今回確定できず要確認。ソース公開版はBusiness Source License 1.1であり、モデル・環境運用の費用まで無料とは扱わない。旧ブログやMarketplaceの別契約金額を現行標準価格として転記しない。",
+      "limits": [
+        "現在のREADMEが主に説明する対象はWeb。Appiumのmobile engineは存在するが、現在のマネージドモバイル提供範囲・契約条件までは未確認。",
+        "BUSL-1.1のAdditional Use Grantには商用サービス提供に関する条件がある。Apache-2.0移行予定は2028-03-23で、現在すでにApache-2.0とは表記しない。",
+        "公式サイト・Docsの本文取得が一部失敗したため、今回の具体的な説明は現行公式リポジトリのREADME／LICENSEを優先。"
+      ],
+      "recorded_on": "2026-12-26",
+      "checked_on": "2026-12-26",
+      "detail_source": "catalog",
+      "sources": [
+        {
+          "label": "現行公式README",
+          "url": "https://github.com/Autonoma-AI/autonoma/blob/main/README.md"
+        },
+        {
+          "label": "現行公式ライセンス",
+          "url": "https://github.com/Autonoma-AI/autonoma/blob/main/LICENSE.md"
+        },
+        {
+          "label": "公式Docs",
+          "url": "https://docs.autonoma.app/"
+        }
+      ],
+      "images": 0,
+      "videos": 0,
+      "media_links": [],
+      "execution_verified": false,
+      "retrieval_scope": "2026-12-26に公式公開ページ・文書を確認した追加調査。製品内でのテスト実行、精度・性能の実測、新規の画面・動画収録はしていない。",
+      "comparison_points": [
+        "PRごとの環境・テストデータ隔離を含む導入負担",
+        "実バグ・実行環境・シナリオ不整合の区別",
+        "ソース公開版とマネージドサービスの利用条件"
+      ],
+      "tags": [
+        "Web",
+        "PR検証",
+        "テストデータ",
+        "ソース公開"
+      ],
+      "current_check": {
+        "checked_on": "2026-12-26",
+        "outcome": "new_record",
+        "notes": [
+          "今回の追加調査で確認した未掲載対象。既存181件の名称・別名・公式URLと照合した。"
+        ],
+        "sources": [
+          {
+            "label": "現行公式README",
+            "url": "https://github.com/Autonoma-AI/autonoma/blob/main/README.md"
+          },
+          {
+            "label": "現行公式ライセンス",
+            "url": "https://github.com/Autonoma-AI/autonoma/blob/main/LICENSE.md"
+          },
+          {
+            "label": "公式Docs",
+            "url": "https://docs.autonoma.app/"
+          }
+        ],
+        "execution_verified": false
+      },
+      "listed_on": "2026-12-26"
+    },
+    {
+      "slug": "mechasm",
+      "name": "Mechasm",
+      "aliases": [
+        "Mechasm.ai"
+      ],
+      "category": "direct",
+      "status": "verified",
+      "summary": "自然言語のユーザージャーニーを実行可能なブラウザテストへ変換し、変更時の修復や複数ユーザー・タブをまたぐ検証を扱う。CLI・Skillからテスト作成、実行、ログ・証跡の取得ができる。",
+      "official_url": "https://mechasm.ai/",
+      "mechanism": "プロジェクトのURL・認証を設定 → 自然言語でテストを作成 → クラウド／CIから実行 → 動画・ログ・traceを確認 → UI変更に応じて修復・再実行。",
+      "inputs": [
+        "WebアプリのURL、認証変数、必要な私設環境接続",
+        "期待結果とユーザーフロー",
+        "複数ユーザー・タブ、メール認証等の検証条件"
+      ],
+      "outputs": [
+        "編集・確認できるテストと生成ステップ",
+        "実行状態、動画・画像・ログ・trace",
+        "テストの傾向・保守状況を示す分析"
+      ],
+      "price": "Freeは25 credits・同時1実行。年払い表示ではPro $49/月（年$588、200 credits、同時1実行）、Scale $249/月（年$2,988、1,000 credits、同時4実行）。AI生成・修復はcredits、保存済みテストは実行容量を使う。追加保存$0.25/GB/月。",
+      "limits": [
+        "Unlimited Testsという記載を、無制限のAI生成・同時実行・保存容量と解釈しない。",
+        "確認した中心はWeb／APIの検証。任意のnative mobile・desktopの対応は今回確認していない。",
+        "価格は今回表示された年払い条件。月払いの同額提供を意味しない。"
+      ],
+      "recorded_on": "2026-12-26",
+      "checked_on": "2026-12-26",
+      "detail_source": "catalog",
+      "sources": [
+        {
+          "label": "公式製品",
+          "url": "https://mechasm.ai/"
+        },
+        {
+          "label": "公式CLI文書",
+          "url": "https://mechasm.ai/docs/mechasm-cli/getting-started"
+        },
+        {
+          "label": "公式料金",
+          "url": "https://mechasm.ai/pricing"
+        }
+      ],
+      "images": 0,
+      "videos": 0,
+      "media_links": [],
+      "execution_verified": false,
+      "retrieval_scope": "2026-12-26に公式公開ページ・文書を確認した追加調査。製品内でのテスト実行、精度・性能の実測、新規の画面・動画収録はしていない。",
+      "comparison_points": [
+        "要求文と実行ステップの変更を人が追えるか",
+        "複数ユーザー・メール認証を含む複雑なフロー",
+        "生成credit・並列数・証跡保存を合わせた費用"
+      ],
+      "tags": [
+        "Web",
+        "API",
+        "CLI",
+        "複数ユーザー"
+      ],
+      "current_check": {
+        "checked_on": "2026-12-26",
+        "outcome": "new_record",
+        "notes": [
+          "今回の追加調査で確認した未掲載対象。既存181件の名称・別名・公式URLと照合した。"
+        ],
+        "sources": [
+          {
+            "label": "公式製品",
+            "url": "https://mechasm.ai/"
+          },
+          {
+            "label": "公式CLI文書",
+            "url": "https://mechasm.ai/docs/mechasm-cli/getting-started"
+          },
+          {
+            "label": "公式料金",
+            "url": "https://mechasm.ai/pricing"
+          }
+        ],
+        "execution_verified": false
+      },
+      "listed_on": "2026-12-26"
+    },
+    {
+      "slug": "testlio",
+      "name": "Testlio",
+      "aliases": [
+        "Testlio LeoCore",
+        "Testlio AI Agent Testing"
+      ],
+      "category": "service",
+      "status": "verified",
+      "summary": "AIによる運用支援と人のテスターを組み合わせるマネージドQA。機能・決済・ローカライズ等に加え、AIエージェントのタスク達成やツール利用を人の文脈判断付きで検証する。",
+      "official_url": "https://www.testlio.com/",
+      "mechanism": "顧客の品質目標と対象地域・環境を整理 → 担当チームがテスター・観点を設計 → 実環境で検証 → 人が結果をレビュー → 証跡・優先度・改善案を開発とリリース判断へ渡す。",
+      "inputs": [
+        "検証対象の製品／AIエージェントと業務目標",
+        "地域・言語・端末・決済等の対象条件",
+        "期待する動作、評価基準、必要なアクセス"
+      ],
+      "outputs": [
+        "重要度・優先度付きの不具合と証跡",
+        "対象条件ごとの品質評価・改善提案",
+        "AI agent検証ではworkflow・tool call等の根拠とreadiness score"
+      ],
+      "price": "確認した公式製品・AI Agent Testingページは営業への問い合わせ方式。実施範囲、地域・端末、専門性、実行量などの契約条件を確認する。",
+      "limits": [
+        "人を含むマネージドサービスであり、自律エージェントだけで実行するセルフサービスSaaSとは分ける。",
+        "LeoPulse等のスコアは提供者の評価枠組みで、リリース可否を保証する第三者認証ではない。",
+        "公開しているcommunity規模や端末数を、契約で同時に使える実行容量として扱わない。"
+      ],
+      "recorded_on": "2026-12-26",
+      "checked_on": "2026-12-26",
+      "detail_source": "catalog",
+      "sources": [
+        {
+          "label": "公式サービス全体",
+          "url": "https://www.testlio.com/"
+        },
+        {
+          "label": "公式AI Agent Testing",
+          "url": "https://www.testlio.com/solutions/ai-testing/agent-testing"
+        },
+        {
+          "label": "AI Agent Testing公式発表",
+          "url": "https://www.testlio.com/blog/testlio-ai-agent-testing-announcement"
+        }
+      ],
+      "images": 0,
+      "videos": 0,
+      "media_links": [],
+      "execution_verified": false,
+      "retrieval_scope": "2026-12-26に公式公開ページ・文書を確認した追加調査。製品内でのテスト実行、精度・性能の実測、新規の画面・動画収録はしていない。",
+      "comparison_points": [
+        "自動化と人の業務・地域文脈判断の分担",
+        "実環境の不具合を証跡と再現条件へ落とす能力",
+        "内製QAと比較した運用責任・契約範囲"
+      ],
+      "tags": [
+        "QA支援",
+        "人による検証",
+        "AIエージェント評価",
+        "多地域"
+      ],
+      "current_check": {
+        "checked_on": "2026-12-26",
+        "outcome": "new_record",
+        "notes": [
+          "今回の追加調査で確認した未掲載対象。既存181件の名称・別名・公式URLと照合した。"
+        ],
+        "sources": [
+          {
+            "label": "公式サービス全体",
+            "url": "https://www.testlio.com/"
+          },
+          {
+            "label": "公式AI Agent Testing",
+            "url": "https://www.testlio.com/solutions/ai-testing/agent-testing"
+          },
+          {
+            "label": "AI Agent Testing公式発表",
+            "url": "https://www.testlio.com/blog/testlio-ai-agent-testing-announcement"
+          }
+        ],
+        "execution_verified": false
+      },
+      "listed_on": "2026-12-26"
+    },
+    {
+      "slug": "panto-ai",
+      "name": "Panto AI QA Testing",
+      "aliases": [
+        "Panto AI",
+        "Panto QA",
+        "Panto AI QA Agent"
+      ],
+      "category": "direct",
+      "status": "verified",
+      "summary": "開発エージェントからAndroid・iOSの実機を使い、自然言語で検証・結果確認を進めるモバイルQA。端末差の結果、原因分析、レポート、Appium／Maestroのテスト作成・保守を案内している。",
+      "official_url": "https://www.getpanto.ai/",
+      "mechanism": "開発エージェントをDevice Farmへ接続 → ビルド・自然言語の検証指示を渡す → 実機でテスト → 原因候補とレポートを確認 → CI／定期実行へ組み込む。",
+      "inputs": [
+        "Android／iOSアプリと検証対象の端末",
+        "自然言語のテスト指示・期待結果・動的変数",
+        "必要なAPI／DBデータと実行環境"
+      ],
+      "outputs": [
+        "端末・OS別の結果と不具合の原因候補",
+        "構造化レポートとSlack等への通知",
+        "Appium／Maestroを使うテスト資産の作成・変更"
+      ],
+      "price": "現行QA料金ページはScale $20／500 Credit、Enterpriseは個別相談。Code Reviewとは別のQA Testingの料金として確認。creditの消費と端末時間の換算は今回確定できず、500テスト実行が含まれるとは扱わない。",
+      "limits": [
+        "Scaleは実機を一度に1台使う説明。端末の選択肢が多いことと、同時に多台数を実行できることを区別する。",
+        "検索に残る旧Free／$999 Scaleの価格は現在のQA料金として採用しない。",
+        "Code Review製品とQA Testingを混同しない。公開のサンプル結果を当調査の実測として扱わない。"
+      ],
+      "recorded_on": "2026-12-26",
+      "checked_on": "2026-12-26",
+      "detail_source": "catalog",
+      "sources": [
+        {
+          "label": "公式QA製品",
+          "url": "https://www.getpanto.ai/"
+        },
+        {
+          "label": "公式QA料金",
+          "url": "https://www.getpanto.ai/pricing"
+        }
+      ],
+      "images": 0,
+      "videos": 0,
+      "media_links": [],
+      "execution_verified": false,
+      "retrieval_scope": "2026-12-26に公式公開ページ・文書を確認した追加調査。製品内でのテスト実行、精度・性能の実測、新規の画面・動画収録はしていない。",
+      "comparison_points": [
+        "実機・OS差と業務の期待結果をどう区別して報告するか",
+        "開発エージェント・既存Appium／Maestro資産との接続",
+        "credit消費、端末予約・待ち時間・並列数の条件"
+      ],
+      "tags": [
+        "iOS",
+        "Android",
+        "実機",
+        "開発エージェント連携"
+      ],
+      "current_check": {
+        "checked_on": "2026-12-26",
+        "outcome": "new_record",
+        "notes": [
+          "今回の追加調査で確認した未掲載対象。既存181件の名称・別名・公式URLと照合した。"
+        ],
+        "sources": [
+          {
+            "label": "公式QA製品",
+            "url": "https://www.getpanto.ai/"
+          },
+          {
+            "label": "公式QA料金",
+            "url": "https://www.getpanto.ai/pricing"
+          }
+        ],
+        "execution_verified": false
+      },
+      "listed_on": "2026-12-26"
+    },
+    {
+      "slug": "testdino",
+      "name": "TestDino",
+      "aliases": [
+        "TestDino MCP",
+        "TestDino Playwright"
+      ],
+      "category": "operations",
+      "status": "verified",
+      "summary": "Playwrightの実行結果・証跡・失敗の分析を集約する品質観測・実行支援基盤。CIの結果、flaky test、PRの品質基準を管理し、MCP経由で開発エージェントから結果の調査や再実行を扱える。",
+      "official_url": "https://testdino.com/",
+      "mechanism": "既存のPlaywright設定にreporterを追加 → CI実行の結果・証跡を集約 → 失敗を分類し履歴と比較 → 人またはMCPクライアントが調査・再実行・不具合管理を行う。",
+      "inputs": [
+        "PlaywrightのテストとCI環境",
+        "reporter設定・プロジェクトの認証情報",
+        "PRの合否やflaky testについてのチームの基準"
+      ],
+      "outputs": [
+        "実行レポート、trace、スクリーンショット・動画等の証跡",
+        "失敗分類、安定性の推移、原因の分析",
+        "PRの状態チェック、不具合管理への連携、MCPから参照できる実行データ"
+      ],
+      "price": "Freeは月5,000 executions、Proは10,000、Teamは40,000。料金ページの月払い基準はPro $49／月、Team $99／月。確認時は初年度の年額契約向け割引も表示されており、通常の更新価格と区別する。Enterpriseは個別見積もり。",
+      "limits": [
+        "テスト結果の集約・分析が中心。自然言語の要求だけから業務全体の正しさを判定する製品とは同一視しない。",
+        "利用可能なAI機能・MCP・品質ゲート・保持期間はプラン条件の確認が必要。",
+        "価格の実行数はテスト結果の送信量に基づく。CI計算資源の費用を一括で含むとは判断しない。",
+        "公開資料のみ確認。導入、MCP接続、CIでの実行は行っていない。"
+      ],
+      "comparison_points": [
+        "既存Playwright資産をそのまま利用できる範囲",
+        "不具合とflaky testの切り分け精度、証跡の追跡性",
+        "MCPで取得できる根拠と人のリリース判断の接続"
+      ],
+      "sources": [
+        {
+          "label": "TestDino 公式製品説明",
+          "url": "https://testdino.com/"
+        },
+        {
+          "label": "公式料金・契約枠",
+          "url": "https://testdino.com/pricing"
+        },
+        {
+          "label": "公式MCP連携説明",
+          "url": "https://testdino.com/integrations/testdino-mcp"
+        }
+      ],
+      "recorded_on": "2026-12-26",
+      "checked_on": "2026-12-26",
+      "listed_on": "2026-12-26",
+      "detail_source": "catalog",
+      "images": 0,
+      "videos": 0,
+      "media_links": [],
+      "execution_verified": false,
+      "retrieval_scope": "公式の製品説明・料金・機能ページを確認。製品内の実操作や性能検証は行っていない。",
+      "current_check": {
+        "checked_on": "2026-12-26",
+        "outcome": "new_record",
+        "notes": [
+          "前回の一覧にない対象として、公式公開資料で掲載内容を確認。新発売日を意味する追加ではない。"
+        ],
+        "sources": [
+          {
+            "label": "TestDino 公式製品説明",
+            "url": "https://testdino.com/"
+          },
+          {
+            "label": "公式料金・契約枠",
+            "url": "https://testdino.com/pricing"
+          },
+          {
+            "label": "公式MCP連携説明",
+            "url": "https://testdino.com/integrations/testdino-mcp"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "sofy",
+      "name": "Sofy",
+      "aliases": [
+        "Sofy AI Testing Agents",
+        "Sofy Automate",
+        "Sofy Live"
+      ],
+      "category": "direct",
+      "status": "verified",
+      "summary": "自然言語によるテスト作成・実行・失敗分析を、Web・モバイル・API・企業向け業務システムで提供するAIテスト基盤。実機を使うモバイル検証と、Webの継続的な回帰検証を比較対象にする。",
+      "official_url": "https://sofy.ai/",
+      "mechanism": "チームが期待する操作・シナリオを自然言語で伝える → エージェントがテストを作成・実行 → 失敗の原因候補を分析 → 人が結果・修正方針を確認し、継続実行に組み込む。",
+      "inputs": [
+        "検証対象のWebアプリやモバイルアプリ",
+        "自然言語のテストシナリオ・期待する動作",
+        "端末条件、テストデータ、認証やCI/CDの設定"
+      ],
+      "outputs": [
+        "生成されたテストと実行結果",
+        "失敗分析・原因候補",
+        "端末ごとのレポート、性能・安定性に関する観測"
+      ],
+      "price": "AI Agentsの公開料金はStarter $49／月（最大100 tests）、Pro $249／月（最大500 tests）、Enterpriseは要問い合わせ。従来のNo Code製品とAI Agentsは料金体系を分けて確認する。実機の利用量やテストの消費単位は契約条件の確認が必要。",
+      "limits": [
+        "Web・モバイル・API・ERPの訴求を確認したが、すべての機能が同じプランに含まれるとは断定しない。",
+        "自己修復や原因分析は提供者の説明。保守が不要になることや不具合を完全に検出することを実証していない。",
+        "実機やCI連携の対象、保持期間、個別の業務システム連携は契約・環境ごとの確認が必要。",
+        "公開資料のみ確認。アプリ投入やテスト実行は行っていない。"
+      ],
+      "comparison_points": [
+        "自然言語の期待値が実行時の判定にどう反映されるか",
+        "Webと実機モバイルの運用・証跡をどこまで共通化できるか",
+        "失敗分析と自己修復を人が承認・追跡する仕組み"
+      ],
+      "sources": [
+        {
+          "label": "Sofy 公式製品説明",
+          "url": "https://sofy.ai/"
+        },
+        {
+          "label": "AI AgentsとNo Codeの公式料金",
+          "url": "https://sofy.ai/pricing/"
+        },
+        {
+          "label": "公式Web Testing Agents",
+          "url": "https://sofy.ai/web-testing-agents/"
+        },
+        {
+          "label": "公式Mobile Testing Agents",
+          "url": "https://sofy.ai/mobile-testing-agents/"
+        }
+      ],
+      "recorded_on": "2026-12-26",
+      "checked_on": "2026-12-26",
+      "listed_on": "2026-12-26",
+      "detail_source": "catalog",
+      "images": 0,
+      "videos": 0,
+      "media_links": [],
+      "execution_verified": false,
+      "retrieval_scope": "公式の製品説明・料金・機能ページを確認。製品内の実操作や性能検証は行っていない。",
+      "current_check": {
+        "checked_on": "2026-12-26",
+        "outcome": "new_record",
+        "notes": [
+          "前回の一覧にない対象として、公式公開資料で掲載内容を確認。新発売日を意味する追加ではない。"
+        ],
+        "sources": [
+          {
+            "label": "Sofy 公式製品説明",
+            "url": "https://sofy.ai/"
+          },
+          {
+            "label": "AI AgentsとNo Codeの公式料金",
+            "url": "https://sofy.ai/pricing/"
+          },
+          {
+            "label": "公式Web Testing Agents",
+            "url": "https://sofy.ai/web-testing-agents/"
+          },
+          {
+            "label": "公式Mobile Testing Agents",
+            "url": "https://sofy.ai/mobile-testing-agents/"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "shift-asia-ai-test-design",
+      "name": "SHIFT ASIA AI駆動テスト設計サービス",
+      "aliases": [
+        "SHIFT ASIA",
+        "AI駆動テスト設計サービス"
+      ],
+      "category": "service",
+      "status": "verified",
+      "summary": "仕様書からAIがテストケースを起こし、SHIFT ASIAのテストエンジニアが確認・補完して設計書を納品するサービス。2026年12月3日発表。顧客によるAIツールの導入・操作を前提としない。",
+      "official_url": "https://shiftasia.com/ja/ai-driven-test-design/",
+      "mechanism": "対象資料・成果物条件を確認 → AIが観点とケースを作成 → 曖昧な仕様を人が顧客に確認 → 抜け漏れ・重複・期待結果をレビュー → 合意した書式の設計書を納品。",
+      "inputs": [
+        "仕様書などの設計対象資料",
+        "対象機能、必要な粒度・書式・納期"
+      ],
+      "outputs": [
+        "テスト観点・操作手順・期待結果を含むテスト設計書",
+        "設計中に見つかった仕様の曖昧さへの確認"
+      ],
+      "price": "個別見積もり。対象範囲、仕様書の充足度、成果物条件、納期などで算出すると公式に案内。",
+      "limits": [
+        "設計納品が中心。契約に含まれない実行・証跡収集まで自動で提供すると扱わない。",
+        "設計工数60%削減、AIによるケース70〜80%のカバーは、資料が十分な場合の提供者の参考値。料金・テスト工程全体の削減率ではない。",
+        "既存のSHIFT「ネムラナイ」と同じ製品ではなく、SHIFT ASIAの設計特化サービスとして整理。",
+        "公開された公式説明を確認したもので、契約・ログイン・テスト実行による性能検証は行っていない。"
+      ],
+      "recorded_on": "2026-12-26",
+      "checked_on": "2026-12-26",
+      "detail_source": "catalog",
+      "sources": [
+        {
+          "label": "SHIFT ASIA サービス紹介",
+          "url": "https://shiftasia.com/ja/ai-driven-test-design/"
+        },
+        {
+          "label": "SHIFT ASIA 2026年12月3日 提供開始発表",
+          "url": "https://shiftasia.com/ja/news/ai%E9%A7%86%E5%8B%95%E3%83%86%E3%82%B9%E3%83%88%E8%A8%AD%E8%A8%88%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E9%96%8B%E5%A7%8B/"
+        }
+      ],
+      "images": 0,
+      "videos": 0,
+      "media_links": [],
+      "execution_verified": false,
+      "retrieval_scope": "公式製品・サービス紹介と、記載した公式発表・料金ページの公開情報を確認。製品内の操作や第三者比較試験は未実施。",
+      "comparison_points": [
+        "仕様の曖昧さを人が解消する責任範囲",
+        "テスト設計の納品と、自律実行サービスの範囲差",
+        "資料の充足度と見積もり・納期の関係"
+      ],
+      "current_check": {
+        "checked_on": "2026-12-26",
+        "outcome": "new_record",
+        "notes": [
+          "2026-12-26の追加調査で既存181件に未掲載だった対象。公式情報の確認範囲を明示して追加。"
+        ],
+        "sources": [
+          {
+            "label": "SHIFT ASIA サービス紹介",
+            "url": "https://shiftasia.com/ja/ai-driven-test-design/"
+          },
+          {
+            "label": "SHIFT ASIA 2026年12月3日 提供開始発表",
+            "url": "https://shiftasia.com/ja/news/ai%E9%A7%86%E5%8B%95%E3%83%86%E3%82%B9%E3%83%88%E8%A8%AD%E8%A8%88%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E9%96%8B%E5%A7%8B/"
+          }
+        ]
+      },
+      "related_slugs": [
+        [
+          "shift",
+          "SHIFT ネムラナイ"
+        ],
+        [
+          "shift-testing",
+          "SHIFT 第三者検証"
+        ]
+      ],
+      "listed_on": "2026-12-26"
+    },
+    {
+      "slug": "sqc-ai-test-design",
+      "name": "SQC 生成AIテスト設計支援",
+      "aliases": [
+        "SQC",
+        "エス・キュー・シー",
+        "生成AI×プロフェッショナル検証"
+      ],
+      "category": "service",
+      "status": "verified",
+      "summary": "エス・キュー・シーが、仕様書・要件定義書からのテスト条件リスト作成を生成AIと専門家で支援。観点・因子・水準の洗い出しと、人による業務条件・優先度の補正を組み合わせる。",
+      "official_url": "https://lp.sqc.co.jp/ja/%E7%94%9F%E6%88%90ai%E3%81%A7%E9%AB%98%E9%80%9F%E3%81%8B%E3%81%A4%E4%BD%8E%E3%82%B3%E3%82%B9%E3%83%88%E3%81%AE%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E3%83%86%E3%82%B9%E3%83%88%E8%A8%AD%E8%A8%88-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%A8%E3%82%B9-%E3%82%AD%E3%83%A5%E3%83%BC-%E3%82%B7%E3%83%BC",
+      "mechanism": "仕様・要件を分析 → テスト目的と条件のドラフトを生成 → 因子・水準を整理 → 専門家が業務ロジックや優先度を確認 → 顧客の書式・ルールに合わせて設計を仕上げる。",
+      "inputs": [
+        "仕様書・要件定義書",
+        "対象システムの業務条件、テスト設計ルール、出力形式"
+      ],
+      "outputs": [
+        "テスト条件リストのドラフトとレビュー後の設計成果物",
+        "テスト目的、因子・水準、設計根拠"
+      ],
+      "price": "公開ページで具体的な料金表は確認できず。導入範囲・カスタマイズ条件は問い合わせが必要。",
+      "limits": [
+        "公開範囲はテスト条件・設計支援が中心で、実ブラウザによる自律実行を確認したものではない。",
+        "既存ツール連携は案内されるが、対応製品・API・契約条件の詳細は要確認。",
+        "初期ドラフト時間の最大70%削減は提供者の訴求で、独立検証した性能値ではない。",
+        "公開された公式説明を確認したもので、契約・ログイン・テスト実行による性能検証は行っていない。"
+      ],
+      "recorded_on": "2026-12-26",
+      "checked_on": "2026-12-26",
+      "detail_source": "catalog",
+      "sources": [
+        {
+          "label": "SQC AI駆動型テスト設計 サービス紹介",
+          "url": "https://lp.sqc.co.jp/ja/%E7%94%9F%E6%88%90ai%E3%81%A7%E9%AB%98%E9%80%9F%E3%81%8B%E3%81%A4%E4%BD%8E%E3%82%B3%E3%82%B9%E3%83%88%E3%81%AE%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E3%83%86%E3%82%B9%E3%83%88%E8%A8%AD%E8%A8%88-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%A8%E3%82%B9-%E3%82%AD%E3%83%A5%E3%83%BC-%E3%82%B7%E3%83%BC"
+        },
+        {
+          "label": "SQC 生成AI×プロフェッショナル検証 提供開始",
+          "url": "https://sqc.co.jp/%E3%80%90%E6%96%B0%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%80%91%E7%94%9F%E6%88%90ai-x-%E3%83%97%E3%83%AD%E3%83%95%E3%82%A7%E3%83%83%E3%82%B7%E3%83%A7%E3%83%8A%E3%83%AB%E6%A4%9C%E8%A8%BC%EF%BD%9C/"
+        }
+      ],
+      "images": 0,
+      "videos": 0,
+      "media_links": [],
+      "execution_verified": false,
+      "retrieval_scope": "公式製品・サービス紹介と、記載した公式発表・料金ページの公開情報を確認。製品内の操作や第三者比較試験は未実施。",
+      "comparison_points": [
+        "観点・因子・水準から設計根拠を示す方法",
+        "業務固有の期待結果を人が確認する工程",
+        "自動実行まで含める場合の追加範囲"
+      ],
+      "current_check": {
+        "checked_on": "2026-12-26",
+        "outcome": "new_record",
+        "notes": [
+          "2026-12-26の追加調査で既存181件に未掲載だった対象。公式情報の確認範囲を明示して追加。"
+        ],
+        "sources": [
+          {
+            "label": "SQC AI駆動型テスト設計 サービス紹介",
+            "url": "https://lp.sqc.co.jp/ja/%E7%94%9F%E6%88%90ai%E3%81%A7%E9%AB%98%E9%80%9F%E3%81%8B%E3%81%A4%E4%BD%8E%E3%82%B3%E3%82%B9%E3%83%88%E3%81%AE%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E3%83%86%E3%82%B9%E3%83%88%E8%A8%AD%E8%A8%88-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%A8%E3%82%B9-%E3%82%AD%E3%83%A5%E3%83%BC-%E3%82%B7%E3%83%BC"
+          },
+          {
+            "label": "SQC 生成AI×プロフェッショナル検証 提供開始",
+            "url": "https://sqc.co.jp/%E3%80%90%E6%96%B0%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%80%91%E7%94%9F%E6%88%90ai-x-%E3%83%97%E3%83%AD%E3%83%95%E3%82%A7%E3%83%83%E3%82%B7%E3%83%A7%E3%83%8A%E3%83%AB%E6%A4%9C%E8%A8%BC%EF%BD%9C/"
+          }
+        ]
+      },
+      "listed_on": "2026-12-26"
+    },
+    {
+      "slug": "veriserve-aidd-kaizen",
+      "name": "ベリサーブ AIDDカイゼンソリューション",
+      "aliases": [
+        "AIDDカイゼンソリューション",
+        "QA4AIDD",
+        "AI生成ソフトウェア検証サービス"
+      ],
+      "category": "service",
+      "status": "verified",
+      "summary": "QA4AIDDの知見をもとに、AI駆動開発の導入、実行環境、プロセス監査、AI生成ソフトウェアの第三者検証を組み合わせる法人向け支援。2026年12月4日に従来サービスを再編して発表。",
+      "official_url": "https://www.veriserve.co.jp/news/2026/news-20261204.html",
+      "mechanism": "開発体制と課題を確認 → 導入・環境構築・監査・生成物検証から必要な支援を選択 → AIへの指示と実行経路、生成物を評価 → 改善提案と継続的な品質評価につなげる。",
+      "inputs": [
+        "AI駆動開発のプロセス・環境・運用ルール",
+        "AIへの指示、実行経路、生成ソフトウェアと業務条件"
+      ],
+      "outputs": [
+        "導入計画・環境整備の支援",
+        "監査で可視化した品質リスクと改善提案",
+        "機能・非機能テストによる評価結果"
+      ],
+      "price": "公開価格は確認できず。4サービスは個別・組み合わせで利用でき、支援範囲は顧客の課題・体制に応じて提案。",
+      "limits": [
+        "人によるコンサルティング・監査・検証を含むサービスであり、単体の自律テストSaaSではない。",
+        "QA4AIDDは本ソリューションの基盤となる既存の品質プロセス。新旧名称を別会社として数えない。",
+        "各支援の具体的な成果物・実施工程・費用は契約で確認が必要。",
+        "公開された公式説明を確認したもので、契約・ログイン・テスト実行による性能検証は行っていない。"
+      ],
+      "recorded_on": "2026-12-26",
+      "checked_on": "2026-12-26",
+      "detail_source": "catalog",
+      "sources": [
+        {
+          "label": "ベリサーブ 2026年12月4日 再編・提供開始",
+          "url": "https://www.veriserve.co.jp/news/2026/news-20261204.html"
+        },
+        {
+          "label": "QA4AIDD 公式サービス紹介",
+          "url": "https://www.veriserve.co.jp/ai/qa4aidd.html"
+        }
+      ],
+      "images": 0,
+      "videos": 0,
+      "media_links": [],
+      "execution_verified": false,
+      "retrieval_scope": "公式製品・サービス紹介と、記載した公式発表・料金ページの公開情報を確認。製品内の操作や第三者比較試験は未実施。",
+      "comparison_points": [
+        "AI生成物の検証と生成プロセス監査の分担",
+        "人によるリリース判断支援の範囲",
+        "顧客固有の品質基準・評価基準の蓄積"
+      ],
+      "current_check": {
+        "checked_on": "2026-12-26",
+        "outcome": "new_record",
+        "notes": [
+          "2026-12-26の追加調査で既存181件に未掲載だった対象。公式情報の確認範囲を明示して追加。"
+        ],
+        "sources": [
+          {
+            "label": "ベリサーブ 2026年12月4日 再編・提供開始",
+            "url": "https://www.veriserve.co.jp/news/2026/news-20261204.html"
+          },
+          {
+            "label": "QA4AIDD 公式サービス紹介",
+            "url": "https://www.veriserve.co.jp/ai/qa4aidd.html"
+          }
+        ]
+      },
+      "related_slugs": [
+        [
+          "veriserve-testing",
+          "ベリサーブ 第三者検証"
+        ],
+        [
+          "testra",
+          "TESTRA"
+        ]
+      ],
+      "listed_on": "2026-12-26"
+    },
+    {
+      "slug": "nec-user-test-simulation",
+      "name": "NEC ユーザーテストシミュレーション",
+      "aliases": [
+        "NEC AX Design Lab",
+        "AIを活用したユーザーテストシミュレーション"
+      ],
+      "category": "research",
+      "status": "verified",
+      "summary": "NEC AX Design Labが開発・運用する、AIペルソナによるUI/UX評価の事例。HTML/CSSなどのソースとタスクを入力し、Claude CodeまたはGitHub Copilotで操作・思考をシミュレートする。",
+      "official_url": "https://note.com/nec_plusdesign/n/n35de86d7ff41",
+      "mechanism": "ソースコードと画面・タスクを入力 → NECの知見を使ってペルソナを生成 → 動きと判断を推論 → 複数ペルソナの問題点を集約 → 人が実ユーザーテストの検討に使う。",
+      "inputs": [
+        "HTML・CSSなど対象サイトのソースコード",
+        "画面・タスクの情報とペルソナの属性・行動条件"
+      ],
+      "outputs": [
+        "動き・思考過程を含むシミュレーション表示",
+        "問題点と改善点をまとめたインタラクティブなレポート"
+      ],
+      "price": "公開記事は開発・運用事例で、独立した商用製品の価格・一般提供条件は確認できない。",
+      "limits": [
+        "商用SaaSの販売開始ではなく、NEC自身の開発・活用事例として掲載。",
+        "公開記事はソースを解析した動き・思考の推論を説明しており、実ブラウザでアプリ全機能を実行したことと同一視しない。",
+        "NECは実ユーザーテストの補完と位置づけ、偏り・幻覚・再現性等の限界も記載している。",
+        "公開された公式説明を確認したもので、契約・ログイン・テスト実行による性能検証は行っていない。"
+      ],
+      "recorded_on": "2026-12-26",
+      "checked_on": "2026-12-26",
+      "detail_source": "catalog",
+      "sources": [
+        {
+          "label": "NEC AX Design Lab 開発チームによる解説",
+          "url": "https://note.com/nec_plusdesign/n/n35de86d7ff41"
+        }
+      ],
+      "images": 0,
+      "videos": 0,
+      "media_links": [],
+      "execution_verified": false,
+      "retrieval_scope": "NEC AX Design Labの開発チームによる公式記事を確認。商用製品の一般提供や実ブラウザでの実行性能を確認したものではない。",
+      "comparison_points": [
+        "ユーザーの目標・知識・背景を評価へ反映する方法",
+        "推論上の行動と実操作の証跡の区別",
+        "AI評価を人による調査で検証する仕組み"
+      ],
+      "current_check": {
+        "checked_on": "2026-12-26",
+        "outcome": "new_record",
+        "notes": [
+          "2026-12-26の追加調査で既存181件に未掲載だった対象。公式情報の確認範囲を明示して追加。"
+        ],
+        "sources": [
+          {
+            "label": "NEC AX Design Lab 開発チームによる解説",
+            "url": "https://note.com/nec_plusdesign/n/n35de86d7ff41"
+          }
+        ]
+      },
+      "listed_on": "2026-12-26"
+    },
+    {
+      "slug": "delve-ai-ux-research",
+      "name": "Delve AI Synthetic Research／AI UX Research",
+      "aliases": [
+        "Delve AI",
+        "Delve AI Synthetic Research"
+      ],
+      "category": "ux",
+      "status": "verified",
+      "summary": "顧客の分析データ・CRM・調査資料などを使ったAIペルソナで、デザインやプロトタイプ、URL上のフローを評価する調査基盤。個別の行動・感情と、集約したジャーニーを確認できる。",
+      "official_url": "https://www.delve.ai/solutions/ai-ux-research",
+      "mechanism": "一次情報と公開データから対象者を構成 → プロトタイプまたはURLと目標を指定 → 合成参加者がシミュレーション → 個別・集約ジャーニーと改善項目を確認 → 追質問・再調査。",
+      "inputs": [
+        "Web分析・CRM・過去の調査資料などの顧客情報",
+        "デザイン・プロトタイプまたはURL、評価目標",
+        "対象者の属性・絞り込み条件"
+      ],
+      "outputs": [
+        "参加者別の行動・感情・思考の記録と追質問への回答",
+        "集約ジャーニー・ヒートマップ",
+        "ユーザビリティ・アクセシビリティ・ヒューリスティック評価と優先改善項目"
+      ],
+      "price": "公式UXページはSynthetic Usersを100人99米ドル、調査を従量制と案内。料金ページにはResearch Essential Bundle月額317米ドル（月払い）の表示もあるが、UX調査の総額・含まれる実行量は契約と利用量の確認が必要。",
+      "limits": [
+        "合成参加者の反応であり、実ユーザーの観測結果と同じ根拠として扱わない。",
+        "公開情報で特定のブラウザ実行方式・認証対応・任意アプリへの対応を検証していない。",
+        "WCAG等のフィードバックの案内はあるが、適合認証や網羅的な監査を保証するものとして扱わない。",
+        "ペルソナ生成費用、調査利用料、データ連携プランを分けて比較する。",
+        "公開された公式説明を確認したもので、契約・ログイン・テスト実行による性能検証は行っていない。"
+      ],
+      "recorded_on": "2026-12-26",
+      "checked_on": "2026-12-26",
+      "detail_source": "catalog",
+      "sources": [
+        {
+          "label": "Delve AI UX Research 公式説明",
+          "url": "https://www.delve.ai/solutions/ai-ux-research"
+        },
+        {
+          "label": "Delve AI 公式料金",
+          "url": "https://www.delve.ai/pricing"
+        }
+      ],
+      "images": 0,
+      "videos": 0,
+      "media_links": [],
+      "execution_verified": false,
+      "retrieval_scope": "公式製品・サービス紹介と、記載した公式発表・料金ページの公開情報を確認。製品内の操作や第三者比較試験は未実施。",
+      "comparison_points": [
+        "顧客の一次情報でペルソナを接地する方法",
+        "個別行動と集約評価のつながり",
+        "調査結果を実ユーザーで検証する手順と費用"
+      ],
+      "current_check": {
+        "checked_on": "2026-12-26",
+        "outcome": "new_record",
+        "notes": [
+          "2026-12-26の追加調査で既存181件に未掲載だった対象。公式情報の確認範囲を明示して追加。"
+        ],
+        "sources": [
+          {
+            "label": "Delve AI UX Research 公式説明",
+            "url": "https://www.delve.ai/solutions/ai-ux-research"
+          },
+          {
+            "label": "Delve AI 公式料金",
+            "url": "https://www.delve.ai/pricing"
+          }
+        ]
+      },
+      "listed_on": "2026-12-26"
+    },
+    {
+      "slug": "mockingbird-ux",
+      "name": "Mockingbird UX Research",
+      "aliases": [
+        "Mockingbird",
+        "Mockingbird UX"
+      ],
+      "category": "ux",
+      "status": "verified",
+      "summary": "画面・動画・Figma・URLなどを文脈として、AIペルソナがコピー、デザイン、フローの問題を評価するUX調査。公式トップでは招待制のprivate betaと案内されている。",
+      "official_url": "https://www.mocking-bird.ai/",
+      "mechanism": "フロー記録・画面・URL等を渡す → 知りたい問いを指定 → 製品に合うペルソナを選択 → 問題と改善案を優先順のレポートとして確認。",
+      "inputs": [
+        "スクリーンショット、ワイヤーフレーム、動画、Figma、URLなど",
+        "評価したい問い・ユーザーフローの文脈"
+      ],
+      "outputs": [
+        "コピー・デザイン・操作上の問題に関する評価",
+        "優先順位と改善提案を含む構造化レポート"
+      ],
+      "price": "公開価格を確認できず。公式は招待制private beta、アクセス申請とデモ相談を案内。",
+      "limits": [
+        "private betaのため、一般利用可能な正式版として扱わない。",
+        "URL入力は案内されるが、任意のWebアプリを自律操作して機能テストを実行する範囲は確認できない。",
+        "AIペルソナの評価は実ユーザーの観測を代替した証拠ではない。",
+        "公開された公式説明を確認したもので、契約・ログイン・テスト実行による性能検証は行っていない。"
+      ],
+      "recorded_on": "2026-12-26",
+      "checked_on": "2026-12-26",
+      "detail_source": "catalog",
+      "sources": [
+        {
+          "label": "Mockingbird 公式サイト・提供状況",
+          "url": "https://www.mocking-bird.ai/"
+        }
+      ],
+      "images": 0,
+      "videos": 0,
+      "media_links": [],
+      "execution_verified": false,
+      "retrieval_scope": "公式製品・サービス紹介と、記載した公式発表・料金ページの公開情報を確認。製品内の操作や第三者比較試験は未実施。",
+      "comparison_points": [
+        "静的画面・フロー記録の評価と実操作の区別",
+        "評価する問いに適したペルソナ設定",
+        "招待制の利用条件と結果の検証"
+      ],
+      "current_check": {
+        "checked_on": "2026-12-26",
+        "outcome": "new_record",
+        "notes": [
+          "2026-12-26の追加調査で既存181件に未掲載だった対象。公式情報の確認範囲を明示して追加。"
+        ],
+        "sources": [
+          {
+            "label": "Mockingbird 公式サイト・提供状況",
+            "url": "https://www.mocking-bird.ai/"
+          }
+        ]
+      },
+      "listed_on": "2026-12-26"
+    },
+    {
+      "slug": "canaryusers",
+      "name": "CanaryUsers",
+      "aliases": [
+        "Canary Users",
+        "Salescadia CanaryUsers"
+      ],
+      "category": "ux",
+      "status": "verified",
+      "summary": "公開・プレビューURLにAIユーザーと目標を設定して、迷い・離脱・視覚上の不具合を探すUX検証。quickの静的チェックとdeepのブラウザ操作を分け、MCP経由の結果取得も案内する。",
+      "official_url": "https://www.canaryusers.ai/",
+      "mechanism": "対象URLと目標を設定 → quickまたはdeepを選択 → AIユーザーの探索・チェック → 優先度と修正案付きの結果を取得 → 開発エージェントで修正し再確認。",
+      "inputs": [
+        "公開・プレビュー・ステージングのURL",
+        "ペルソナ・達成目標、必要に応じた認証条件",
+        "MCP連携時のトークンとスキャン条件"
+      ],
+      "outputs": [
+        "問題の優先順位・理由・修正案",
+        "ユーザーが詰まった段階や完了状況",
+        "MCPから取得するMarkdown形式のレポート"
+      ],
+      "price": "公式トップの月額表示はFree 0米ドル（100 credits）、Starter 9米ドル（1,000）、Pro 19米ドル（2,200）、Team 49米ドル（5,500）。deepの消費量はページ数等で変動するため、表示された実行見積もりを確認。",
+      "limits": [
+        "既存Canary（runcanary.ai）とは別ドメイン・別製品。名称だけで統合しない。",
+        "公式トップにはCI/PR連携の訴求とCLI coming soonが併記される。MCPの公開説明は確認できたが、すべてのCLI・CI機能が提供済みとは断定しない。",
+        "deepとquickでは操作・視覚確認の範囲が異なる。quickだけで実操作を検証したと扱わない。",
+        "ペルソナによる離脱・完了値を、実ユーザーのコンバージョン率と同一視しない。",
+        "公開された公式説明を確認したもので、契約・ログイン・テスト実行による性能検証は行っていない。"
+      ],
+      "recorded_on": "2026-12-26",
+      "checked_on": "2026-12-26",
+      "detail_source": "catalog",
+      "sources": [
+        {
+          "label": "CanaryUsers 公式サイト・料金",
+          "url": "https://www.canaryusers.ai/"
+        },
+        {
+          "label": "CanaryUsers MCP 公式案内",
+          "url": "https://www.canaryusers.ai/mcp"
+        }
+      ],
+      "images": 0,
+      "videos": 0,
+      "media_links": [],
+      "execution_verified": false,
+      "retrieval_scope": "公式製品・サービス紹介と、記載した公式発表・料金ページの公開情報を確認。製品内の操作や第三者比較試験は未実施。",
+      "comparison_points": [
+        "UX上の違和感と機能不具合の判定方法",
+        "実ブラウザ探索と静的評価の境界",
+        "MCPで開発・再検証につなぐ導線と提供状況"
+      ],
+      "current_check": {
+        "checked_on": "2026-12-26",
+        "outcome": "new_record",
+        "notes": [
+          "2026-12-26の追加調査で既存181件に未掲載だった対象。公式情報の確認範囲を明示して追加。"
+        ],
+        "sources": [
+          {
+            "label": "CanaryUsers 公式サイト・料金",
+            "url": "https://www.canaryusers.ai/"
+          },
+          {
+            "label": "CanaryUsers MCP 公式案内",
+            "url": "https://www.canaryusers.ai/mcp"
+          }
+        ]
+      },
+      "listed_on": "2026-12-26"
+    },
+    {
+      "slug": "seldon-finch",
+      "name": "Seldon Finch（Blok系）",
+      "aliases": [
+        "Finch",
+        "Seldon Finch",
+        "Blok",
+        "Blok Intelligence"
+      ],
+      "category": "ux",
+      "status": "verified",
+      "summary": "実ユーザーのクリックストリームや調査文脈で行動エージェントを構成し、プロトタイプ・ステージング・稼働製品のUXを評価する。旧BlokのURLは現在Seldonへ転送される。",
+      "official_url": "https://www.seldon.com/products/finch",
+      "mechanism": "実データとユーザー文脈でエージェントを構成 → インタラクティブな製品・目標を設定 → 行動をシミュレート → 経路と判断根拠を確認 → 実ユーザーの観測で調整・検証。",
+      "inputs": [
+        "クリックストリーム、ユーザー調査、業務固有の文脈",
+        "プロトタイプ、ステージングまたは稼働製品",
+        "ユーザーの目標・知識・判断条件"
+      ],
+      "outputs": [
+        "行動経路・判断箇所を追跡できるシミュレーション",
+        "詰まり・理解の差・改善候補",
+        "行動の前提となった目標・知識・文脈"
+      ],
+      "price": "Enterpriseの個別価格。Seldon公式料金ページにcustom pricingと記載。Wrenの実行単価や無料試用をFinchへ適用しない。",
+      "limits": [
+        "旧joinblok.coはseldon.comへ転送され、公式フッターはBlok Intelligence Inc.。旧Blokと重複した独立企業として数えない。",
+        "行動再現度は顧客データと検証条件に依存。公式も実ユーザーテストとの併用・校正を説明する。",
+        "FinchはUX・ユーザー調査用途。機能不具合のQA製品Wrenとは対象・料金を分ける。",
+        "公開された公式説明を確認したもので、契約・ログイン・テスト実行による性能検証は行っていない。"
+      ],
+      "recorded_on": "2026-12-26",
+      "checked_on": "2026-12-26",
+      "detail_source": "catalog",
+      "sources": [
+        {
+          "label": "Finch 公式製品説明",
+          "url": "https://www.seldon.com/products/finch"
+        },
+        {
+          "label": "Seldon 公式料金",
+          "url": "https://www.seldon.com/pricing"
+        },
+        {
+          "label": "旧Blok URL（Seldonへ転送）",
+          "url": "https://www.joinblok.co/"
+        }
+      ],
+      "images": 0,
+      "videos": 0,
+      "media_links": [],
+      "execution_verified": false,
+      "retrieval_scope": "公式製品・サービス紹介と、記載した公式発表・料金ページの公開情報を確認。製品内の操作や第三者比較試験は未実施。",
+      "comparison_points": [
+        "実行履歴・一次データを行動モデルに反映する方法",
+        "モデルの判断根拠と人の行動の比較",
+        "UX評価と機能QAの責任・契約の分離"
+      ],
+      "current_check": {
+        "checked_on": "2026-12-26",
+        "outcome": "new_record",
+        "notes": [
+          "2026-12-26の追加調査で既存181件に未掲載だった対象。公式情報の確認範囲を明示して追加。"
+        ],
+        "sources": [
+          {
+            "label": "Finch 公式製品説明",
+            "url": "https://www.seldon.com/products/finch"
+          },
+          {
+            "label": "Seldon 公式料金",
+            "url": "https://www.seldon.com/pricing"
+          },
+          {
+            "label": "旧Blok URL（Seldonへ転送）",
+            "url": "https://www.joinblok.co/"
+          }
+        ]
+      },
+      "related_slugs": [
+        [
+          "seldon-wren",
+          "Seldon Wren"
+        ]
+      ],
+      "listed_on": "2026-12-26"
+    },
+    {
+      "slug": "seldon-wren",
+      "name": "Seldon Wren",
+      "aliases": [
+        "Wren",
+        "Seldon Wren"
+      ],
+      "category": "direct",
+      "status": "verified",
+      "summary": "開始場所・タスク・期待結果を平易な英語で指定し、行動モデルを使うエージェントが並列にWebワークフローを検証する。実行の記録と失敗の根拠をたどり、想定外の操作経路も調べる。",
+      "official_url": "https://www.seldon.com/products/wren",
+      "mechanism": "タスクと期待結果を記述 → ブラウザ環境で並列実行 → 観測内容に応じて次の操作を選択 → 問題に至る手順と根拠を確認 → 再現・修正につなげる。",
+      "inputs": [
+        "開始場所、タスク、期待される振る舞い、制約",
+        "検証するWeb環境"
+      ],
+      "outputs": [
+        "実行の記録とステップ単位の証跡",
+        "失敗の内容・経緯・再現手順",
+        "既存の記述ケース外で見つかった検証候補"
+      ],
+      "price": "14日間の無料試用（workspaceごとに1回）後、完了した実行1回3米ドル。1ケース×1ブラウザ×1環境が1回。モデル・ブラウザ実行・結果・記録を含み、別途token課金・seat料金なし。Agent/基盤不具合による未完了は課金せず、対象アプリの不具合を検出した完了Runは課金。",
+      "limits": [
+        "SeldonのソフトウェアQA製品。FinchのUX調査とは料金・用途が異なる。",
+        "公開説明はブラウザ実行を対象とする。ネイティブiOS/Android/Desktopへの対応は確認できない。",
+        "テスト定義の例は公開されるが、CI連携・データ保持・認証方式の詳細を今回独立検証していない。",
+        "公開された公式説明を確認したもので、契約・ログイン・テスト実行による性能検証は行っていない。"
+      ],
+      "recorded_on": "2026-12-26",
+      "checked_on": "2026-12-26",
+      "detail_source": "catalog",
+      "sources": [
+        {
+          "label": "Wren 公式製品説明",
+          "url": "https://www.seldon.com/products/wren"
+        },
+        {
+          "label": "Seldon 公式料金・実行の定義",
+          "url": "https://www.seldon.com/pricing"
+        }
+      ],
+      "images": 0,
+      "videos": 0,
+      "media_links": [],
+      "execution_verified": false,
+      "retrieval_scope": "公式製品・サービス紹介と、記載した公式発表・料金ページの公開情報を確認。製品内の操作や第三者比較試験は未実施。",
+      "comparison_points": [
+        "期待結果を誰が定義・承認するか",
+        "探索で増えた検証経路を再現可能な資産にする方法",
+        "1ケース・ブラウザ・環境あたりの実行費用"
+      ],
+      "current_check": {
+        "checked_on": "2026-12-26",
+        "outcome": "new_record",
+        "notes": [
+          "2026-12-26の追加調査で既存181件に未掲載だった対象。公式情報の確認範囲を明示して追加。"
+        ],
+        "sources": [
+          {
+            "label": "Wren 公式製品説明",
+            "url": "https://www.seldon.com/products/wren"
+          },
+          {
+            "label": "Seldon 公式料金・実行の定義",
+            "url": "https://www.seldon.com/pricing"
+          }
+        ]
+      },
+      "related_slugs": [
+        [
+          "seldon-finch",
+          "Seldon Finch"
+        ]
+      ],
+      "listed_on": "2026-12-26"
+    },
+    {
+      "slug": "apksim",
+      "name": "APKSim（aglose/apksim）",
+      "aliases": [
+        "apksim",
+        "APKSim",
+        "aglose/apksim"
+      ],
+      "category": "framework",
+      "status": "verified",
+      "summary": "Android APKをApple Silicon MacやLinux CIで動かす実行基盤。操作API・adb・MCP、UI検査、画面探索、記録・再生を備え、Android検証の環境候補として比較する。",
+      "official_url": "https://github.com/aglose/apksim",
+      "mechanism": "APKを起動 → 人・スクリプト・MCPで画面を操作 → UIツリーやログを取得 → 既存のAndroidテストや探索・記録再生で挙動を確認する。",
+      "inputs": [
+        "対象APKと必要なテストAPK",
+        "Apple Silicon Mac、またはAPKのABIに対応したLinux実行環境",
+        "操作スクリプト・テスト・MCP接続設定"
+      ],
+      "outputs": [
+        "起動したAndroidアプリの画面・UIツリー",
+        "Compose／Espresso／UiAutomatorテストの実行結果",
+        "画面探索、スクリーンショット、ログ、記録・再生用の.apkrecデータ"
+      ],
+      "price": "Apache 2.0で公開。ホスト、CI、外部モデルを利用する場合の費用は別途必要。マネージドQAサービスの定額料金ではない。",
+      "limits": [
+        "Googleのdroidsim（Android CLI内のapksimコマンド）とは別プロジェクト。",
+        "公式READMEではAndroid 17、Google Play Servicesなし、カメラ・センサーはシミュレーション。端末固有の挙動は実機での確認が必要。",
+        "ネイティブライブラリはホストABIに合う必要があり、Flutter対応はearly support。全APKでの互換性を保証しない。",
+        "実行基盤であり、顧客要求に対する品質判定やリリース判断を単独で完結するサービスではない。"
+      ],
+      "recorded_on": "2026-12-26",
+      "checked_on": "2026-12-26",
+      "detail_source": "catalog",
+      "sources": [
+        {
+          "label": "公式リポジトリ・README",
+          "url": "https://github.com/aglose/apksim"
+        },
+        {
+          "label": "公式ドキュメント",
+          "url": "https://apksim.dev/latest/"
+        }
+      ],
+      "images": 0,
+      "videos": 0,
+      "media_links": [],
+      "execution_verified": false,
+      "retrieval_scope": "公式の公開説明・文書を確認。インストール、製品内の実行、独立した性能評価は行っていない。",
+      "comparison_points": [
+        "Android Emulator／実機との挙動一致と切替条件",
+        "MCP・adbによる操作、証跡の取得範囲",
+        "並列実行時の原価と互換性"
+      ],
+      "current_check": {
+        "checked_on": "2026-12-26",
+        "outcome": "new_record",
+        "notes": [
+          "未掲載の対象として追加。機能・提供条件は公式公開情報に基づき、実行検証とは区別しています。"
+        ],
+        "sources": [
+          {
+            "label": "公式リポジトリ・README",
+            "url": "https://github.com/aglose/apksim"
+          },
+          {
+            "label": "公式ドキュメント",
+            "url": "https://apksim.dev/latest/"
+          }
+        ]
+      },
+      "listed_on": "2026-12-26"
+    },
+    {
+      "slug": "deskdive",
+      "name": "DeskDive",
+      "aliases": [
+        "lymvista/DeskDive",
+        "deskdive.dev"
+      ],
+      "category": "framework",
+      "status": "verified",
+      "summary": "Linux・macOS・Windowsのネイティブ画面取得と操作を、任意のモデルやコーディングエージェントへ接続するRustランタイム。デスクトップ検証の操作基盤として比較する。",
+      "official_url": "https://deskdive.dev/",
+      "mechanism": "ローカルOSの画面を取得 → 設定したモデルまたはMCP接続先が操作を決定 → ポリシーとローカル確認を通して操作 → 観測結果を返す。",
+      "inputs": [
+        "操作対象のローカルデスクトップ・画面権限",
+        "自然言語の指示、またはMCPからの操作要求",
+        "ローカルモデル、クラウドモデル、既存エージェントの接続設定"
+      ],
+      "outputs": [
+        "画面の観測結果・デスクトップ操作結果",
+        "MCP応答と運用ログ",
+        "画面上の注釈・操作状況"
+      ],
+      "price": "MIT OR Apache-2.0で公開。ローカル実行環境や外部モデルの費用は別途。単体QAサービスの価格ではない。",
+      "limits": [
+        "仮想macOS／Windows環境を貸し出すサービスではなく、接続したOSを操作するランタイム。",
+        "現行READMEはX11をfull-featured、Waylandをcapture-onlyとしている。各OSの入力機能や未検証項目を一律の対応済みにしない。",
+        "物理入力による一時停止や、MCPから承認できないローカルConfirmを備える。無人実行の条件はモード・環境ごとに異なる。",
+        "公式サイトはdeskdive.dev。READMEはdeskdive.orgを非公式の第三者サイトと明記。",
+        "要求の解釈、テスト設計、合否判定、証跡の体系的管理は別途構成が必要。"
+      ],
+      "recorded_on": "2026-12-26",
+      "checked_on": "2026-12-26",
+      "detail_source": "catalog",
+      "sources": [
+        {
+          "label": "公式リポジトリ・対応範囲",
+          "url": "https://github.com/lymvista/DeskDive"
+        },
+        {
+          "label": "公式サイト",
+          "url": "https://deskdive.dev/"
+        },
+        {
+          "label": "v0.5.0の変更説明（2026-12-25）",
+          "url": "https://deskdive.dev/notes/v0-5-architecture/"
+        }
+      ],
+      "images": 0,
+      "videos": 0,
+      "media_links": [],
+      "execution_verified": false,
+      "retrieval_scope": "公式の公開説明・文書を確認。インストール、製品内の実行、独立した性能評価は行っていない。",
+      "comparison_points": [
+        "実デスクトップの操作と仮想環境提供の違い",
+        "OSごとの操作可能範囲・人による介入",
+        "モデル接続と画面データの送信先"
+      ],
+      "current_check": {
+        "checked_on": "2026-12-26",
+        "outcome": "new_record",
+        "notes": [
+          "未掲載の対象として追加。機能・提供条件は公式公開情報に基づき、実行検証とは区別しています。"
+        ],
+        "sources": [
+          {
+            "label": "公式リポジトリ・対応範囲",
+            "url": "https://github.com/lymvista/DeskDive"
+          },
+          {
+            "label": "公式サイト",
+            "url": "https://deskdive.dev/"
+          },
+          {
+            "label": "v0.5.0の変更説明（2026-12-25）",
+            "url": "https://deskdive.dev/notes/v0-5-architecture/"
+          }
+        ]
+      },
+      "listed_on": "2026-12-26"
+    },
+    {
+      "slug": "crawljax",
+      "name": "Crawljax",
+      "aliases": [
+        "crawljax/crawljax"
+      ],
+      "category": "framework",
+      "status": "verified",
+      "summary": "イベントを発火しながら動的Webアプリを探索し、DOM状態と遷移のグラフを得るWebテスト基盤。自律探索・状態モデルの比較対象。",
+      "official_url": "https://github.com/crawljax/crawljax",
+      "mechanism": "対象Webアプリへ接続 → イベント駆動で画面を探索 → 動的DOM状態とイベント遷移を状態フローグラフにまとめる。必要に応じプラグインで処理を拡張する。",
+      "inputs": [
+        "対象Webアプリ",
+        "Java／Mavenの実行環境",
+        "利用する拡張プラグイン（任意）"
+      ],
+      "outputs": [
+        "動的DOM状態のグラフ",
+        "イベントによる状態間の遷移",
+        "プラグインにより拡張した探索・検査の出力"
+      ],
+      "price": "Apache 2.0で公開されたライブラリ。実行するブラウザ・サーバー・CIなどの運用費は別途。",
+      "limits": [
+        "主対象はWebのDOMとイベント。ネイティブモバイル・デスクトップ用の統一実行基盤ではない。",
+        "観測した状態グラフだけで業務要求の正しさやユーザー満足を判定できるわけではない。",
+        "探索設定や拡張の実装・保守を利用側が担う。最新ブラウザ・対象アプリでの互換性は未検証。"
+      ],
+      "recorded_on": "2026-12-26",
+      "checked_on": "2026-12-26",
+      "detail_source": "catalog",
+      "sources": [
+        {
+          "label": "公式リポジトリ・README",
+          "url": "https://github.com/crawljax/crawljax"
+        }
+      ],
+      "images": 0,
+      "videos": 0,
+      "media_links": [],
+      "execution_verified": false,
+      "retrieval_scope": "公式の公開説明・文書を確認。インストール、製品内の実行、独立した性能評価は行っていない。",
+      "comparison_points": [
+        "動的DOMの状態同定と重複除去",
+        "探索で得た観測モデルと期待モデルの分離",
+        "プラグイン拡張と保守負担"
+      ],
+      "current_check": {
+        "checked_on": "2026-12-26",
+        "outcome": "new_record",
+        "notes": [
+          "未掲載の対象として追加。機能・提供条件は公式公開情報に基づき、実行検証とは区別しています。"
+        ],
+        "sources": [
+          {
+            "label": "公式リポジトリ・README",
+            "url": "https://github.com/crawljax/crawljax"
+          }
+        ]
+      },
+      "listed_on": "2026-12-26"
+    },
+    {
+      "slug": "fastbot-android",
+      "name": "Fastbot Android",
+      "aliases": [
+        "Fastbot",
+        "Fastbot2",
+        "Fastbot_Android"
+      ],
+      "category": "framework",
+      "status": "verified",
+      "summary": "GUI状態遷移をモデル化し、機械学習・強化学習を用いてAndroidアプリを探索するテストツール。クラッシュ・ANRなどの安定性問題の検出と探索モデル再利用が中心。",
+      "official_url": "https://github.com/bytedance/Fastbot_Android",
+      "mechanism": "端末へ実行資材を配置 → 対象パッケージと探索時間を指定 → GUI情報から次の操作を選択 → クラッシュ・ANR・Activity到達範囲を記録する。",
+      "inputs": [
+        "接続したAndroid端末と対象アプリのパッケージ名",
+        "探索時間・操作間隔などの設定",
+        "必要に応じテスト文字列や既存探索モデル"
+      ],
+      "outputs": [
+        "Java／nativeクラッシュとANRのログ",
+        "探索したActivity一覧と到達率",
+        "再利用できる探索モデル"
+      ],
+      "price": "ソースを公開。Fastbot Revised Licenseは内部利用等に条件を設けるため、一般的な制約の少ないOSSライセンスと同一視しない。端末・CI費用は別途。",
+      "limits": [
+        "公式LICENSEは内部利用を許す一方、第三者への提供・配布を制限している。再配布や製品への組み込みの条件は個別に確認が必要。",
+        "READMEの対応説明はAndroid 5〜14。より新しいOSの互換性を確認済みとはしていない。",
+        "Activity到達率の分母には到達不能・未使用のActivityも含み得る。業務条件の網羅率とは異なる。",
+        "主眼は安定性問題とGUI探索。要求に対する期待結果やUX上の違和感の判定をそのまま代替しない。"
+      ],
+      "recorded_on": "2026-12-26",
+      "checked_on": "2026-12-26",
+      "detail_source": "catalog",
+      "sources": [
+        {
+          "label": "公式リポジトリ・README",
+          "url": "https://github.com/bytedance/Fastbot_Android"
+        },
+        {
+          "label": "Fastbot Revised License",
+          "url": "https://github.com/bytedance/Fastbot_Android/blob/main/LICENSE"
+        }
+      ],
+      "images": 0,
+      "videos": 0,
+      "media_links": [],
+      "execution_verified": false,
+      "retrieval_scope": "公式の公開説明・文書を確認。インストール、製品内の実行、独立した性能評価は行っていない。",
+      "comparison_points": [
+        "探索モデルの再利用と未知画面の到達",
+        "クラッシュ検出と意味的な不具合判定の違い",
+        "利用・配布条件と対応OS"
+      ],
+      "current_check": {
+        "checked_on": "2026-12-26",
+        "outcome": "new_record",
+        "notes": [
+          "未掲載の対象として追加。機能・提供条件は公式公開情報に基づき、実行検証とは区別しています。"
+        ],
+        "sources": [
+          {
+            "label": "公式リポジトリ・README",
+            "url": "https://github.com/bytedance/Fastbot_Android"
+          },
+          {
+            "label": "Fastbot Revised License",
+            "url": "https://github.com/bytedance/Fastbot_Android/blob/main/LICENSE"
+          }
+        ]
+      },
+      "listed_on": "2026-12-26"
+    },
+    {
+      "slug": "android-journeys",
+      "name": "Android Journeys（Android Studio／CLI）",
+      "aliases": [
+        "Journeys for Android Studio",
+        "Android CLI Journeys",
+        "Google Journeys"
+      ],
+      "category": "direct",
+      "status": "verified",
+      "summary": "自然言語で書いたAndroidのE2Eフローと期待結果を、選択したAIエージェントが実機・エミュレーター上で実行するGoogleの検証機能。StudioとCLIから利用する。",
+      "official_url": "https://developer.android.com/studio/gemini/journeys",
+      "mechanism": "自然言語の操作と期待結果をjourneyファイルに記述 → エージェントがアプリを起動して端末を操作 → 見えている結果を検証 → ステップごとの結果・コマンド・スクリーンショットを報告する。",
+      "inputs": [
+        "対象Androidアプリと接続端末・エミュレーター",
+        "自然言語の操作・期待結果を含む.journey.xml",
+        "Android StudioまたはAndroid CLIと、利用するAIエージェント"
+      ],
+      "outputs": [
+        "Journey全体と各ステップの合否",
+        "実行コマンドとエージェントのコメント",
+        "スクリーンショットへのリンクを含むレポート"
+      ],
+      "price": "参照したJourneys公式ページに独立した定額料金はない。選択するエージェントの契約・推論利用、端末・CIの費用と条件は別途確認する。",
+      "limits": [
+        "対象はAndroid。Web／iOS／任意のデスクトップアプリへ同一機能が提供されるとは記載していない。",
+        "Studio Rabbit 3以降のエージェント実行と、Rabbit 2以前のStudio Labs／AGPテストスイート方式を区別する。",
+        "公式は複数指ジェスチャーを未対応、数量のカウントを不安定になり得る機能と記載。",
+        "CLIでCI/CDに組み込めることと、任意の対象で無人・安定実行できることは別。実行検証は未実施。"
+      ],
+      "recorded_on": "2026-12-26",
+      "checked_on": "2026-12-26",
+      "detail_source": "catalog",
+      "sources": [
+        {
+          "label": "Journeys for Android Studio",
+          "url": "https://developer.android.com/studio/gemini/journeys"
+        },
+        {
+          "label": "Android CLI support for Journeys",
+          "url": "https://developer.android.com/tools/agents/android-cli/journeys"
+        },
+        {
+          "label": "Android CLIの概要",
+          "url": "https://developer.android.com/tools/agents/android-cli"
+        }
+      ],
+      "images": 0,
+      "videos": 0,
+      "media_links": [],
+      "execution_verified": false,
+      "retrieval_scope": "公式の公開説明・文書を確認。インストール、製品内の実行、独立した性能評価は行っていない。",
+      "comparison_points": [
+        "自然言語の期待結果と視覚的な検証",
+        "Android開発環境に統合された作成・実行・報告",
+        "CLIによる継続実行と未対応操作"
+      ],
+      "current_check": {
+        "checked_on": "2026-12-26",
+        "outcome": "new_record",
+        "notes": [
+          "未掲載の対象として追加。機能・提供条件は公式公開情報に基づき、実行検証とは区別しています。"
+        ],
+        "sources": [
+          {
+            "label": "Journeys for Android Studio",
+            "url": "https://developer.android.com/studio/gemini/journeys"
+          },
+          {
+            "label": "Android CLI support for Journeys",
+            "url": "https://developer.android.com/tools/agents/android-cli/journeys"
+          },
+          {
+            "label": "Android CLIの概要",
+            "url": "https://developer.android.com/tools/agents/android-cli"
+          }
+        ]
+      },
+      "listed_on": "2026-12-26"
     }
   ],
   "coverage_review": {
@@ -12679,6 +14980,202 @@
       "persol-qa",
       "scarlatti-synthia",
       "touchstone"
-    ]
-  }
+    ],
+    "checked_on": "2026-12-20",
+    "outcome_counts": {
+      "same_day_review": 33,
+      "unresolved": 15,
+      "changed": 85,
+      "confirmed": 25
+    },
+    "highlight_notes": {
+      "testerarmy": [
+        "重要：新規登録終了済み、既存利用は 2027-01-15 まで、その後 dashboard 終了。現在の提供状態を修正しました。",
+        "同チームの e2e は今回の更新調査で判明した後継・関連製品として関連ページに追加。終了告知そのものの掲載日は本文で確認できていない。"
+      ],
+      "testdriver": [
+        "トップページの主訴求を managed AI compatibility testing へ更新し、並行して存在する SDK／CLI を残した。",
+        "料金は現行本文で再確認し、古いキャッシュとの差を解消した。",
+        "現在の主な案内に合わせ、QA代行・支援の分野へ分類しました。SDK・CLIの説明は残しています。"
+      ],
+      "testsprite": [
+        "4.0、共有メモリ、公開 CLI と現行料金を反映する修正。発売日を今回の確認日と同一視しない。"
+      ],
+      "momentic": [
+        "旧カタログのリポジトリ read-only と受け取れる表現を修正。探索と承認後の YAML／PR 生成を区別した。",
+        "料金ページの明示更新日 2026-12-18 を確認した。"
+      ],
+      "qawolf": [
+        "desktop の提供説明、現行 Platform 料金、別契約の専門家サービスを旧カタログへ補足しました。"
+      ],
+      "cursor-cloud-agents": [
+        "料金URLのGrokへの転送を起点に11月30日の公式統合告知を確認。旧名を別名に残し、既存契約の継続と新規料金を分離。"
+      ],
+      "autify-ai-coworker": [
+        "旧AI CoworkerのURLが現行Pro Serviceへ転送されることを確認しました。過去名称を検索用に残し、現在の窓口と提供内容をPro Serviceに更新しました。"
+      ],
+      "versive": [
+        "従来の「実参加者の調査」という説明だけでは不足していました。公式の2026年8月更新ガイドでAIペルソナによる実ブラウザ操作も確認し、両方式を分けて追記しました。"
+      ],
+      "rapiq": [
+        "再取得で旧Early Access価格と現行問い合わせ制を分離。実在回答者のAIインタビューと確認した。"
+      ],
+      "persol-qa": [
+        "提供会社不明のQA代行候補を、過去資料の正しい対象である社内UAT事例へ訂正。"
+      ],
+      "scarlatti-synthia": [
+        "概要の広い機能紹介とロードマップの提供状態を分離。AIテスト提供済みではなくUX開発中候補に訂正。"
+      ],
+      "touchstone": [
+        "Analyst → Architect → Autopilot と承認を挟む基本構造、および Journey 基準の価格体系は確認できた。",
+        "2026-09-30 の一般提供発表に対して現行 Docs は段階展開・待機リストを案内するため、アカウントごとの利用可否は未解決。Virtuoso QA と Touchstone は同一レコードで扱う。"
+      ]
+    }
+  },
+  "update_batches": [
+    {
+      "checked_on": "2026-12-26",
+      "baseline_count": 181,
+      "additions": [
+        {
+          "slug": "smartbear-bearq",
+          "reason": "実アプリを探索して画面・フロー・状態を把握し、ユーザージャーニーの検証と変更後の再探索を行うQAエージェント。人が探索範囲や承認箇所を設定できる。既存のReflectとは別製品。"
+        },
+        {
+          "slug": "shiplight",
+          "reason": "コーディングエージェントからブラウザやモバイルを検証し、自然言語に近いYAMLとしてテストをリポジトリに保存するE2E基盤。WebはPlaywright、mobileはAppiumを使い、既知の操作再生とAIによる修復を分ける。"
+        },
+        {
+          "slug": "minitap",
+          "reason": "iOS・Android・Webのテストを、仕様やチケット、ビルドから作成して実行するQA基盤。変更PRの検証、回帰実行、失敗箇所の動画・ログ確認、リリース用レポートをつなぐ。"
+        },
+        {
+          "slug": "quash",
+          "reason": "Android・iOS・Webを実端末・ブラウザで検証し、画面操作に加えてバックエンドの結果も確認するQA基盤。自然言語のケースをチームがレビューし、Runbookとして繰り返し実行する。"
+        },
+        {
+          "slug": "mobileboost",
+          "reason": "モバイルの継続回帰を担うAI SDETと、ビルド・変更説明から一度の機能検証を行うPR Test Agentを提供する。実機／仮想端末とMCP・APIを共有し、動画や再現手順を開発エージェントへ返す。"
+        },
+        {
+          "slug": "ranger",
+          "reason": "開発エージェントの変更をブラウザで確認し、画像・録画・traceと判定を返すQA基盤。人が承認したテストをsuiteへ追加し、デプロイ前の選択実行や保守へつなげる。"
+        },
+        {
+          "slug": "contextqa",
+          "reason": "Web・mobile・API等のテスト基盤ContextQAと、PR影響分析・不具合再現・回帰実行を進めるQAエージェントShip。コード、仕様、チケット、過去の不具合を検証文脈として使う。"
+        },
+        {
+          "slug": "botgauge",
+          "reason": "現在の提供範囲はAIエージェントの評価・trace・red-teaming。一般UI検証と異なる隣接製品。"
+        },
+        {
+          "slug": "testcollab",
+          "reason": "テスト管理とAIによる作成・実行支援をまとめる基盤。QA Copilotは要求や自然言語ケースから提案・自動化を作り、外部の開発エージェントの結果もMCP／CLI経由で同じテスト記録へ集約する。"
+        },
+        {
+          "slug": "autonoma",
+          "reason": "リポジトリから自然言語のE2Eテストを生成し、PRごとのpreview環境でブラウザを操作してレビューを返す基盤。実行前後のテストデータをEnvironment Factoryで隔離・作成・削除する構成を説明している。"
+        },
+        {
+          "slug": "mechasm",
+          "reason": "自然言語のユーザージャーニーを実行可能なブラウザテストへ変換し、変更時の修復や複数ユーザー・タブをまたぐ検証を扱う。CLI・Skillからテスト作成、実行、ログ・証跡の取得ができる。"
+        },
+        {
+          "slug": "testlio",
+          "reason": "AIによる運用支援と人のテスターを組み合わせるマネージドQA。機能・決済・ローカライズ等に加え、AIエージェントのタスク達成やツール利用を人の文脈判断付きで検証する。"
+        },
+        {
+          "slug": "panto-ai",
+          "reason": "開発エージェントからAndroid・iOSの実機を使い、自然言語で検証・結果確認を進めるモバイルQA。端末差の結果、原因分析、レポート、Appium／Maestroのテスト作成・保守を案内している。"
+        },
+        {
+          "slug": "testdino",
+          "reason": "Playwrightの実行結果・証跡・失敗の分析を集約する品質観測・実行支援基盤。CIの結果、flaky test、PRの品質基準を管理し、MCP経由で開発エージェントから結果の調査や再実行を扱える。"
+        },
+        {
+          "slug": "sofy",
+          "reason": "自然言語によるテスト作成・実行・失敗分析を、Web・モバイル・API・企業向け業務システムで提供するAIテスト基盤。実機を使うモバイル検証と、Webの継続的な回帰検証を比較対象にする。"
+        },
+        {
+          "slug": "shift-asia-ai-test-design",
+          "reason": "仕様書からAIがテストケースを起こし、SHIFT ASIAのテストエンジニアが確認・補完して設計書を納品するサービス。2026年12月3日発表。顧客によるAIツールの導入・操作を前提としない。"
+        },
+        {
+          "slug": "sqc-ai-test-design",
+          "reason": "エス・キュー・シーが、仕様書・要件定義書からのテスト条件リスト作成を生成AIと専門家で支援。観点・因子・水準の洗い出しと、人による業務条件・優先度の補正を組み合わせる。"
+        },
+        {
+          "slug": "veriserve-aidd-kaizen",
+          "reason": "QA4AIDDの知見をもとに、AI駆動開発の導入、実行環境、プロセス監査、AI生成ソフトウェアの第三者検証を組み合わせる法人向け支援。2026年12月4日に従来サービスを再編して発表。"
+        },
+        {
+          "slug": "nec-user-test-simulation",
+          "reason": "AIペルソナを用いる開発・運用事例。商用SaaSではなく研究・事例として掲載。"
+        },
+        {
+          "slug": "delve-ai-ux-research",
+          "reason": "顧客の分析データ・CRM・調査資料などを使ったAIペルソナで、デザインやプロトタイプ、URL上のフローを評価する調査基盤。個別の行動・感情と、集約したジャーニーを確認できる。"
+        },
+        {
+          "slug": "mockingbird-ux",
+          "reason": "画面・動画・Figma・URLなどを文脈として、AIペルソナがコピー、デザイン、フローの問題を評価するUX調査。公式トップでは招待制のprivate betaと案内されている。"
+        },
+        {
+          "slug": "canaryusers",
+          "reason": "公開・プレビューURLにAIユーザーと目標を設定して、迷い・離脱・視覚上の不具合を探すUX検証。quickの静的チェックとdeepのブラウザ操作を分け、MCP経由の結果取得も案内する。"
+        },
+        {
+          "slug": "seldon-finch",
+          "reason": "実ユーザーのクリックストリームや調査文脈で行動エージェントを構成し、プロトタイプ・ステージング・稼働製品のUXを評価する。旧BlokのURLは現在Seldonへ転送される。"
+        },
+        {
+          "slug": "seldon-wren",
+          "reason": "開始場所・タスク・期待結果を平易な英語で指定し、行動モデルを使うエージェントが並列にWebワークフローを検証する。実行の記録と失敗の根拠をたどり、想定外の操作経路も調べる。"
+        },
+        {
+          "slug": "apksim",
+          "reason": "最近の調査で参照したAndroid実行基盤。Googleの同名コマンドとは分けて掲載。"
+        },
+        {
+          "slug": "deskdive",
+          "reason": "最近の調査で参照したデスクトップ操作ランタイム。仮想OSの提供サービスとは分けて掲載。"
+        },
+        {
+          "slug": "crawljax",
+          "reason": "探索・状態遷移モデルの比較に関係する、未掲載のWebテスト基盤。"
+        },
+        {
+          "slug": "fastbot-android",
+          "reason": "参照付録の研究候補Fastbot2を、実装・ライセンスを確認してFastbot Androidの本編ページとして補足。"
+        },
+        {
+          "slug": "android-journeys",
+          "reason": "Android Studio／CLIの自然言語E2E検証。既存一覧に未掲載だった公式機能。"
+        }
+      ],
+      "updated": [
+        {
+          "slug": "e2e",
+          "reason": "12月22日の公式記事から、決定モデルとテキストモデルを分担するdecisionExecutorの構成を追記。別製品として重複追加していない。"
+        }
+      ],
+      "scope": [
+        "前回の181件と、公式製品ページ・料金・ドキュメント・公開リポジトリを照合し、未掲載の29件を追加しました。すべてがこの期間に新発売されたという意味ではありません。",
+        "最近の調査で参照した対象も照合しました。今回は過去チャット検索を利用できなかったため、会話で共有されたURLと関連する調査課題で回収できた名称を使い、製品の説明は公式公開資料で確認しています。",
+        "追加対象はAIテスト、UX調査、テスト管理、QA支援、実行基盤、研究事例に分けています。用途・提供段階・料金条件・未検証事項は各ページに記載しています。",
+        "既存全181件をこの日に再調査したものではありません。各製品の確認日を保持し、e2eの追加記事のみ新しい確認として記録しました。"
+      ],
+      "notes": [
+        "Minitap／Mini／Minitest、ContextQA／Shipは製品群として統合しました。旧BlokはSeldon Finchとの関係を記録し、Blokという別カードは増やしていません。",
+        "CanaryUsersと既存Canaryは別製品。SeldonのRookは国防向けであり、既存の未同定Rookへ推測で結びつけていません。",
+        "Mockingbirdは招待制private beta。NECの取り組みは研究・開発事例として扱います。API・CI・端末対応の予告は、提供済みと区別しています。",
+        "APKSim・DeskDiveは実行基盤、Crawljax・Fastbotは探索テストの基盤として掲載し、要求やリリース可否を単独で判断する製品とはしていません。",
+        "Capy、Midscene.js、NOCA、OpenShell、Peach、e2eは既掲載。excalictl等の作図・モデル表現用ツールは今回のQA製品の追加対象外です。",
+        "LaunchQAとMeerkatは今回、現行の公式本文・提供範囲を確認できず追加を保留しました。サイト取得の失敗だけを終了の証拠にはしていません。",
+        "追加ページは公式資料の読解に基づきます。新規の製品内操作・実行性能の検証・画面や動画の収録は行っていません。",
+        "Fastbot2は従来の参照付録に研究候補名がありました。今回、Fastbot Androidの詳細ページへ結びつけています。付録の構成部品35件とは別の記述のため、その35件の件数は変えていません。"
+      ]
+    }
+  ]
 }

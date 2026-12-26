@@ -1,10 +1,72 @@
 # 掲載漏れの確認と更新結果
 
-確認日：2026-12-20。
+一覧更新日：2026-12-26。現在の掲載対象：**210件**。
 
 [製品一覧](index.md)・[比較表](catalog-comparison.md)・[確認結果を含むCSV](catalog.csv)・[出典つきJSON](catalog.json)
 
-以前の158件には、過去に調査済みの対象の掲載漏れがありました。今回、**22件**を本編に補い、更新確認で発見した後継製品も追加して、掲載対象は**181件**になりました。Sauce Labsは参照付録からの移動です。件数は製品・サービス・基盤・研究・未同定候補の合計で、競合企業数ではありません。
+件数は製品・サービス・基盤・研究・未同定候補の合計で、競合企業数ではありません。製品ごとの確認日は各詳細ページに記載しています。
+
+<h2 id="update-20261226">2026-12-26：未掲載の対象を追加</h2>
+
+前回の**181件**に**29件**を追加し、この更新後は**210件**になりました。
+
+- 前回の181件と、公式製品ページ・料金・ドキュメント・公開リポジトリを照合し、未掲載の29件を追加しました。すべてがこの期間に新発売されたという意味ではありません。
+- 最近の調査で参照した対象も照合しました。今回は過去チャット検索を利用できなかったため、会話で共有されたURLと関連する調査課題で回収できた名称を使い、製品の説明は公式公開資料で確認しています。
+- 追加対象はAIテスト、UX調査、テスト管理、QA支援、実行基盤、研究事例に分けています。用途・提供段階・料金条件・未検証事項は各ページに記載しています。
+- 既存全181件をこの日に再調査したものではありません。各製品の確認日を保持し、e2eの追加記事のみ新しい確認として記録しました。
+
+| 追加対象 | 分野 | 掲載理由・確認した特徴 |
+| --- | --- | --- |
+| [SmartBear BearQ](competitor-products/smartbear-bearq.md) | AIテスト・回帰 | 実アプリを探索して画面・フロー・状態を把握し、ユーザージャーニーの検証と変更後の再探索を行うQAエージェント。人が探索範囲や承認箇所を設定できる。既存のReflectとは別製品。 |
+| [Shiplight](competitor-products/shiplight.md) | AIテスト・回帰 | コーディングエージェントからブラウザやモバイルを検証し、自然言語に近いYAMLとしてテストをリポジトリに保存するE2E基盤。WebはPlaywright、mobileはAppiumを使い、既知の操作再生とAIによる修復を分ける。 |
+| [Minitap／Mini](competitor-products/minitap.md) | AIテスト・回帰 | iOS・Android・Webのテストを、仕様やチケット、ビルドから作成して実行するQA基盤。変更PRの検証、回帰実行、失敗箇所の動画・ログ確認、リリース用レポートをつなぐ。 |
+| [Quash](competitor-products/quash.md) | AIテスト・回帰 | Android・iOS・Webを実端末・ブラウザで検証し、画面操作に加えてバックエンドの結果も確認するQA基盤。自然言語のケースをチームがレビューし、Runbookとして繰り返し実行する。 |
+| [MobileBoost（AI SDET／PR Test Agent）](competitor-products/mobileboost.md) | AIテスト・回帰 | モバイルの継続回帰を担うAI SDETと、ビルド・変更説明から一度の機能検証を行うPR Test Agentを提供する。実機／仮想端末とMCP・APIを共有し、動画や再現手順を開発エージェントへ返す。 |
+| [Ranger](competitor-products/ranger.md) | AIテスト・回帰 | 開発エージェントの変更をブラウザで確認し、画像・録画・traceと判定を返すQA基盤。人が承認したテストをsuiteへ追加し、デプロイ前の選択実行や保守へつなげる。 |
+| [ContextQA／Ship](competitor-products/contextqa.md) | AIテスト・回帰 | Web・mobile・API等のテスト基盤ContextQAと、PR影響分析・不具合再現・回帰実行を進めるQAエージェントShip。コード、仕様、チケット、過去の不具合を検証文脈として使う。 |
+| [BotGauge（AIエージェント評価）](competitor-products/botgauge.md) | AIテスト・回帰 | 現在の提供範囲はAIエージェントの評価・trace・red-teaming。一般UI検証と異なる隣接製品。 |
+| [TestCollab／QA Copilot](competitor-products/testcollab.md) | 要求・品質判断 | テスト管理とAIによる作成・実行支援をまとめる基盤。QA Copilotは要求や自然言語ケースから提案・自動化を作り、外部の開発エージェントの結果もMCP／CLI経由で同じテスト記録へ集約する。 |
+| [Autonoma](competitor-products/autonoma.md) | AIテスト・回帰 | リポジトリから自然言語のE2Eテストを生成し、PRごとのpreview環境でブラウザを操作してレビューを返す基盤。実行前後のテストデータをEnvironment Factoryで隔離・作成・削除する構成を説明している。 |
+| [Mechasm](competitor-products/mechasm.md) | AIテスト・回帰 | 自然言語のユーザージャーニーを実行可能なブラウザテストへ変換し、変更時の修復や複数ユーザー・タブをまたぐ検証を扱う。CLI・Skillからテスト作成、実行、ログ・証跡の取得ができる。 |
+| [Testlio](competitor-products/testlio.md) | QA代行・支援 | AIによる運用支援と人のテスターを組み合わせるマネージドQA。機能・決済・ローカライズ等に加え、AIエージェントのタスク達成やツール利用を人の文脈判断付きで検証する。 |
+| [Panto AI QA Testing](competitor-products/panto-ai.md) | AIテスト・回帰 | 開発エージェントからAndroid・iOSの実機を使い、自然言語で検証・結果確認を進めるモバイルQA。端末差の結果、原因分析、レポート、Appium／Maestroのテスト作成・保守を案内している。 |
+| [TestDino](competitor-products/testdino.md) | リリース・品質観測 | Playwrightの実行結果・証跡・失敗の分析を集約する品質観測・実行支援基盤。CIの結果、flaky test、PRの品質基準を管理し、MCP経由で開発エージェントから結果の調査や再実行を扱える。 |
+| [Sofy](competitor-products/sofy.md) | AIテスト・回帰 | 自然言語によるテスト作成・実行・失敗分析を、Web・モバイル・API・企業向け業務システムで提供するAIテスト基盤。実機を使うモバイル検証と、Webの継続的な回帰検証を比較対象にする。 |
+| [SHIFT ASIA AI駆動テスト設計サービス](competitor-products/shift-asia-ai-test-design.md) | QA代行・支援 | 仕様書からAIがテストケースを起こし、SHIFT ASIAのテストエンジニアが確認・補完して設計書を納品するサービス。2026年12月3日発表。顧客によるAIツールの導入・操作を前提としない。 |
+| [SQC 生成AIテスト設計支援](competitor-products/sqc-ai-test-design.md) | QA代行・支援 | エス・キュー・シーが、仕様書・要件定義書からのテスト条件リスト作成を生成AIと専門家で支援。観点・因子・水準の洗い出しと、人による業務条件・優先度の補正を組み合わせる。 |
+| [ベリサーブ AIDDカイゼンソリューション](competitor-products/veriserve-aidd-kaizen.md) | QA代行・支援 | QA4AIDDの知見をもとに、AI駆動開発の導入、実行環境、プロセス監査、AI生成ソフトウェアの第三者検証を組み合わせる法人向け支援。2026年12月4日に従来サービスを再編して発表。 |
+| [NEC ユーザーテストシミュレーション](competitor-products/nec-user-test-simulation.md) | 研究・参考技術 | AIペルソナを用いる開発・運用事例。商用SaaSではなく研究・事例として掲載。 |
+| [Delve AI Synthetic Research／AI UX Research](competitor-products/delve-ai-ux-research.md) | UX・ユーザー調査 | 顧客の分析データ・CRM・調査資料などを使ったAIペルソナで、デザインやプロトタイプ、URL上のフローを評価する調査基盤。個別の行動・感情と、集約したジャーニーを確認できる。 |
+| [Mockingbird UX Research](competitor-products/mockingbird-ux.md) | UX・ユーザー調査 | 画面・動画・Figma・URLなどを文脈として、AIペルソナがコピー、デザイン、フローの問題を評価するUX調査。公式トップでは招待制のprivate betaと案内されている。 |
+| [CanaryUsers](competitor-products/canaryusers.md) | UX・ユーザー調査 | 公開・プレビューURLにAIユーザーと目標を設定して、迷い・離脱・視覚上の不具合を探すUX検証。quickの静的チェックとdeepのブラウザ操作を分け、MCP経由の結果取得も案内する。 |
+| [Seldon Finch（Blok系）](competitor-products/seldon-finch.md) | UX・ユーザー調査 | 実ユーザーのクリックストリームや調査文脈で行動エージェントを構成し、プロトタイプ・ステージング・稼働製品のUXを評価する。旧BlokのURLは現在Seldonへ転送される。 |
+| [Seldon Wren](competitor-products/seldon-wren.md) | AIテスト・回帰 | 開始場所・タスク・期待結果を平易な英語で指定し、行動モデルを使うエージェントが並列にWebワークフローを検証する。実行の記録と失敗の根拠をたどり、想定外の操作経路も調べる。 |
+| [APKSim（aglose/apksim）](competitor-products/apksim.md) | 実行基盤・OSS | 最近の調査で参照したAndroid実行基盤。Googleの同名コマンドとは分けて掲載。 |
+| [DeskDive](competitor-products/deskdive.md) | 実行基盤・OSS | 最近の調査で参照したデスクトップ操作ランタイム。仮想OSの提供サービスとは分けて掲載。 |
+| [Crawljax](competitor-products/crawljax.md) | 実行基盤・OSS | 探索・状態遷移モデルの比較に関係する、未掲載のWebテスト基盤。 |
+| [Fastbot Android](competitor-products/fastbot-android.md) | 実行基盤・OSS | 参照付録の研究候補Fastbot2を、実装・ライセンスを確認してFastbot Androidの本編ページとして補足。 |
+| [Android Journeys（Android Studio／CLI）](competitor-products/android-journeys.md) | AIテスト・回帰 | Android Studio／CLIの自然言語E2E検証。既存一覧に未掲載だった公式機能。 |
+
+### 既存項目の更新
+
+| 対象 | 更新内容 |
+| --- | --- |
+| [e2e](competitor-products/e2e.md) | 12月22日の公式記事から、決定モデルとテキストモデルを分担するdecisionExecutorの構成を追記。別製品として重複追加していない。 |
+
+### 重複・掲載範囲の確認
+
+- Minitap／Mini／Minitest、ContextQA／Shipは製品群として統合しました。旧BlokはSeldon Finchとの関係を記録し、Blokという別カードは増やしていません。
+- CanaryUsersと既存Canaryは別製品。SeldonのRookは国防向けであり、既存の未同定Rookへ推測で結びつけていません。
+- Mockingbirdは招待制private beta。NECの取り組みは研究・開発事例として扱います。API・CI・端末対応の予告は、提供済みと区別しています。
+- APKSim・DeskDiveは実行基盤、Crawljax・Fastbotは探索テストの基盤として掲載し、要求やリリース可否を単独で判断する製品とはしていません。
+- Capy、Midscene.js、NOCA、OpenShell、Peach、e2eは既掲載。excalictl等の作図・モデル表現用ツールは今回のQA製品の追加対象外です。
+- LaunchQAとMeerkatは今回、現行の公式本文・提供範囲を確認できず追加を保留しました。サイト取得の失敗だけを終了の証拠にはしていません。
+- 追加ページは公式資料の読解に基づきます。新規の製品内操作・実行性能の検証・画面や動画の収録は行っていません。
+- Fastbot2は従来の参照付録に研究候補名がありました。今回、Fastbot Androidの詳細ページへ結びつけています。付録の構成部品35件とは別の記述のため、その35件の件数は変えていません。
+
+## 2026-12-20：過去の調査との照合
+
+以前の158件には、過去に調査済みの対象の掲載漏れがありました。この照合で**22件**を本編に補い、更新確認で発見した後継製品も追加して、当時の掲載対象は**181件**になりました。Sauce Labsは参照付録からの移動です。
 
 ## 確認した範囲
 
@@ -79,7 +141,7 @@
 | [Scarlatti／Synthia（開発中）](competitor-products/scarlatti-synthia.md) | 概要の広い機能紹介とロードマップの提供状態を分離。AIテスト提供済みではなくUX開発中候補に訂正。 |
 | [Virtuoso QA／Touchstone](competitor-products/touchstone.md) | Analyst → Architect → Autopilot と承認を挟む基本構造、および Journey 基準の価格体系は確認できた。 / 2026-09-30 の一般提供発表に対して現行 Docs は段階展開・待機リストを案内するため、アカウントごとの利用可否は未解決。Virtuoso QA と Touchstone は同一レコードで扱う。 |
 
-## 確認が残る対象
+## 現在のカタログで確認が残る対象
 
 公式ページの取得制約、同名製品、提供範囲の不明確さを残しています。取得できないことだけで終了や非対応とは判断していません。
 

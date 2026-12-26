@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DeskDive — 機能・導線・出典 | Oprol QA Research</title>
+<meta name="description" content="AI QA・テスト支援210件の製品・サービス・実行基盤・調査候補を整理。機能、出典、確認日、画像・動画を比較できます。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="DeskDive — 機能・導線・出典 | Oprol QA Research">
+<meta property="og:description" content="AI QA・テスト支援210件の製品・サービス・実行基盤・調査候補を整理。機能、出典、確認日、画像・動画を比較できます。">
+<meta property="og:url" content="https://mine2424.github.io/oprol-qa-research/competitor-products/deskdive.html">
+<meta property="og:image" content="https://mine2424.github.io/oprol-qa-research/social.png">
+<link rel="canonical" href="https://mine2424.github.io/oprol-qa-research/competitor-products/deskdive.html">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../styles.css?v=6">
+<link rel="stylesheet" href="../research.css?v=6">
+</head><body><a class="skip" href="#content">本文へ移動</a>
+<header class="site-header"><div class="header-inner"><div class="header-top"><a class="brand" href="../index.html">Oprol QA <span>Research</span></a><span class="edition">一覧更新 / 2026.12.26</span></div><nav aria-label="資料ナビゲーション"><a href="../index.html" aria-current="page">製品一覧</a><a href="../catalog-comparison.html">比較表</a><a href="../coverage-review.html">更新・漏れ確認</a><a href="../competitor-evidence/2026-10-27/gallery.html">画像と動画</a><a href="../02-competitors.html">市場と価格</a></nav></div></header>
+<div class="page-layout page-document with-toc"><main id="content" tabindex="-1"><p class="breadcrumb"><a href="../index.html">製品一覧</a><span aria-hidden="true"> / </span>DeskDive</p><h1>DeskDive — 機能・導線・出典</h1>
+<p>公開資料を確認：2026-12-26。一覧への追加：2026-12-26。</p>
+<p><a href="../index.html">製品一覧</a>・<a href="../catalog-comparison.html">比較表</a>・<a href="../competitor-inventory.html">掲載範囲</a></p>
+<p><strong>分類：実行基盤・OSS / 公開資料を確認済み</strong></p>
+<p>別名・関連名称：lymvista/DeskDive / deskdive.dev</p>
+<h2 id="section-1">今回の確認結果（2026-12-26）</h2>
+<p><strong>追加対象を確認</strong>。公開資料の読解であり、製品内での実操作・性能の検証ではありません。</p>
+<ul>
+<li>未掲載の対象として追加。機能・提供条件は公式公開情報に基づき、実行検証とは区別しています。</li>
+</ul>
+<h2 id="section-2">調査範囲</h2>
+<p>Linux・macOS・Windowsのネイティブ画面取得と操作を、任意のモデルやコーディングエージェントへ接続するRustランタイム。デスクトップ検証の操作基盤として比較する。</p>
+<p>公式の公開説明・文書を確認。インストール、製品内の実行、独立した性能評価は行っていない。</p>
+<h2 id="section-3">作業の流れ</h2>
+<p>ローカルOSの画面を取得 → 設定したモデルまたはMCP接続先が操作を決定 → ポリシーとローカル確認を通して操作 → 観測結果を返す。</p>
+<h2 id="section-4">入力と成果物</h2>
+<h3>入力・準備</h3>
+<ul>
+<li>操作対象のローカルデスクトップ・画面権限</li>
+<li>自然言語の指示、またはMCPからの操作要求</li>
+<li>ローカルモデル、クラウドモデル、既存エージェントの接続設定</li>
+</ul>
+<h3>得られる成果物</h3>
+<ul>
+<li>画面の観測結果・デスクトップ操作結果</li>
+<li>MCP応答と運用ログ</li>
+<li>画面上の注釈・操作状況</li>
+</ul>
+<h2 id="section-5">人の担当と比較上の着眼点</h2>
+<ul>
+<li>実デスクトップの操作と仮想環境提供の違い</li>
+<li>OSごとの操作可能範囲・人による介入</li>
+<li>モデル接続と画面データの送信先</li>
+</ul>
+<p>この節は比較・検証のための着眼点です。製品性能の優劣を実証した評価ではありません。</p>
+<h2 id="section-6">料金・提供条件</h2>
+<p>MIT OR Apache-2.0で公開。ローカル実行環境や外部モデルの費用は別途。単体QAサービスの価格ではない。</p>
+<h2 id="section-7">未確認事項・制約</h2>
+<ul>
+<li>仮想macOS／Windows環境を貸し出すサービスではなく、接続したOSを操作するランタイム。</li>
+<li>現行READMEはX11をfull-featured、Waylandをcapture-onlyとしている。各OSの入力機能や未検証項目を一律の対応済みにしない。</li>
+<li>物理入力による一時停止や、MCPから承認できないローカルConfirmを備える。無人実行の条件はモード・環境ごとに異なる。</li>
+<li>公式サイトはdeskdive.dev。READMEはdeskdive.orgを非公式の第三者サイトと明記。</li>
+<li>要求の解釈、テスト設計、合否判定、証跡の体系的管理は別途構成が必要。</li>
+</ul>
+<h2 id="section-8">画面・動画・デモ</h2>
+<p>製品内画面・操作動画は未収録です。公開資料の記述から実操作の成功や品質の判定精度を推定しません。</p>
+<h2 id="section-9">出典</h2>
+<ul>
+<li><p><a href="https://github.com/lymvista/DeskDive">公式リポジトリ・対応範囲</a></p>
+</li>
+<li><p><a href="https://deskdive.dev/">公式サイト</a></p>
+</li>
+<li><p><a href="https://deskdive.dev/notes/v0-5-architecture/">v0.5.0の変更説明（2026-12-25）</a></p>
+</li>
+</ul>
+</main><aside class="page-toc"><details open><summary>このページの目次</summary><nav aria-label="このページの目次"><a href="#section-1">今回の確認結果（2026-12-26）</a><a href="#section-2">調査範囲</a><a href="#section-3">作業の流れ</a><a href="#section-4">入力と成果物</a><a href="#section-5">人の担当と比較上の着眼点</a><a href="#section-6">料金・提供条件</a><a href="#section-7">未確認事項・制約</a><a href="#section-8">画面・動画・デモ</a><a href="#section-9">出典</a></nav></details></aside></div>
+<footer><p><a href="../competitor-flows.html">比較の見どころ</a> · <a href="../competitor-inventory.html">掲載範囲と確認状況</a> · <a href="../competitor-evidence/2026-10-27/README.html">画像・動画の出典と確認方法</a></p><p>機能・価格の確認日は各ページに記載 · 各社の画面・映像の権利は各権利者に帰属します。</p></footer>
+<dialog id="image-viewer" aria-labelledby="image-title">
+<div class="viewer-toolbar"><h2 id="image-title">画面を拡大</h2><a id="image-original" target="_blank" rel="noopener">元画像を開く</a><button type="button" id="image-close" autofocus>閉じる</button></div>
+<p id="image-status" role="status" hidden></p><div class="viewer-scroll"><img id="image-full" alt=""></div></dialog><script src="../site.js?v=6" defer></script></body></html>

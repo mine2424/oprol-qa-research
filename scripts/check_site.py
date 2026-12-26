@@ -95,8 +95,25 @@ def check():
     review = catalog.get("coverage_review")
     if review:
         added = [row["slug"] for row in review["additions"]]
-        if len(set(added)) != len(added) or not set(added) <= slugs or review["baseline_count"] + len(added) != len(products):
+        batches = catalog.get("update_batches", [])
+        total = review["baseline_count"] + len(added)
+        known_additions = set(added)
+        if len(known_additions) != len(added) or not known_additions <= slugs:
             errors.append("Coverage audit additions do not reconcile with the catalog")
+        for batch in batches:
+            batch_slugs = [row["slug"] for row in batch["additions"]]
+            if batch["baseline_count"] != total or len(set(batch_slugs)) != len(batch_slugs) or known_additions.intersection(batch_slugs) or not set(batch_slugs) <= slugs:
+                errors.append(f"Update batch does not reconcile: {batch['checked_on']}")
+            for slug in batch_slugs:
+                product = next((p for p in products if p["slug"] == slug), None)
+                if product is None:
+                    continue
+                if product.get("listed_on") != batch["checked_on"]:
+                    errors.append(f"Addition date differs from batch: {slug}")
+            known_additions.update(batch_slugs)
+            total += len(batch_slugs)
+        if total != len(products):
+            errors.append("Audit history total differs from current catalog")
     serialized = json.dumps(catalog, ensure_ascii=False)
     if re.search(r"libfile_|/workspace/|mine2424/QA-Mesh|\"provenance\"", serialized):
         errors.append("Internal source identifiers found in public catalog")

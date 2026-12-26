@@ -1,28 +1,28 @@
 # e2e — 機能・導線・出典
 
-公開資料を確認：2026-12-20。一覧への統合：2026-12-20。
+公開資料を再確認：2026-12-26。一覧への追加：2026-12-20。
 
 [製品一覧](../index.md)・[比較表](../catalog-comparison.md)・[掲載範囲](../competitor-inventory.md)
 
-**分類：実行基盤・OSS / 今回、公開資料を確認**
+**分類：実行基盤・OSS / 公開資料を確認済み**
 
 別名・関連名称：e2e.com / e2e-inc/e2e
 
-## 今回の確認結果（2026-12-20）
+## 今回の確認結果（2026-12-26）
 
-**追加対象を確認**。公開資料の読解であり、製品内での実操作・性能の検証ではありません。
+**記載を更新**。公開資料の読解であり、製品内での実操作・性能の検証ではありません。
 
-- 更新確認で発見した後継製品。公式の製品説明・文書で掲載内容を確認しました。
+- 2026-12-22の公式記事で、decisionExecutorを使い、操作・対象選択をTypeSafe Jev、入力文字列の生成を別モデルに分担する構成を確認。既存製品への追加情報として扱う。
 
 ## 調査範囲
 
 TesterArmy の終了告知から確認した同じチームの後継・関連プロジェクト。TypeScript の E2E テストで、決定的な locator・assertion と自然言語のエージェント操作を組み合わせる OSS runner。ローカル環境・自分の CI で Web と mobile を検証する。
 
-公式 e2e.com の説明と TesterArmy の終了・後継案内を確認。GitHub URL は公式サイトからのリンクを確認したもの。リポジトリの独立監査・インストール・製品内実行・新規収録は行っていない。
+公式 e2e.com の説明と TesterArmy の終了・後継案内を確認。GitHub URL は公式サイトからのリンクを確認したもの。リポジトリの独立監査・インストール・製品内実行・新規収録は行っていない。 2026年12月26日は公式のSystem Oneモデル記事を追加確認。既存の全機能・料金を同日に再検証したものではない。
 
 ## 作業の流れ
 
-TypeScript に locator・assertion と agent の目標を記述 → ローカルまたは CI で Web／mobile を操作 → 結果・証跡を確認 → 再現テストで問題を確かめる。検証済みの agent.act の操作は cache から再生できるが、agent.assert／waitFor／extract はモデルで評価する。
+TypeScript に locator・assertion と agent の目標を記述 → ローカルまたは CI で Web／mobile を操作 → 結果・証跡を確認 → 再現テストで問題を確かめる。検証済みの agent.act の操作は cache から再生できるが、agent.assert／waitFor／extract はモデルで評価する。 2026年12月22日の公式記事では、decisionExecutorで操作・対象選択を決定モデル、入力文字列の生成を別モデルへ分担する構成を紹介している。
 
 ## 入力と成果物
 
@@ -58,6 +58,7 @@ TypeScript に locator・assertion と agent の目標を記述 → ローカル
 - 確認できた具体的なセットアップは Web と mobile。トップの broader desktop 表現だけで任意の native desktop に全面対応と断定しない。
 - agent.act の cache と、常に live 評価する agent.assert／waitFor／extract を区別する。
 - 公式サイト・終了告知の公開説明のみ確認。コードをインストール・実行したり、モデルへ接続したりしていない。
+- System Oneモデルの記事は著者が作成した9件のE2Eテストでの比較。全アプリでの速度・費用・成功率の優位を保証するものではない。
 
 ## 画面・動画・デモ
 
@@ -70,6 +71,8 @@ TypeScript に locator・assertion と agent の目標を記述 → ローカル
 - [公式サイトから案内された GitHub リポジトリ](https://github.com/e2e-inc/e2e)
 
 - [TesterArmy 公式終了告知・後継案内](https://tester.army/)
+
+- [System Oneモデルをe2eで使う公式記事（2026-12-22）](https://e2e.com/blog/system-one-models-with-e2e)
 
 ## 関連する比較対象
 

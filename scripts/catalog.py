@@ -27,7 +27,7 @@ CATEGORIES = {
     "unknown": "製品の同定待ち",
 }
 STATUSES = {
-    "verified": "今回、公開資料を確認",
+    "verified": "公開資料を確認済み",
     "documented": "過去の詳細調査あり",
     "historical": "過去の調査を統合",
     "candidate": "追加調査が必要",
@@ -163,10 +163,17 @@ def directory(poster_paths, page):
     comparison = relative("catalog-comparison.html", page)
     inventory = relative("competitor-inventory.html", page)
     audit = relative("coverage-review.html", page)
+    latest_update = (catalog.get("update_batches") or [None])[-1]
+    update_notice = ""
+    if latest_update:
+        update_notice = (f'<p class="catalog-intro-links"><strong>{html.escape(latest_update["checked_on"])}：'
+                         f'未掲載の{len(latest_update["additions"])}件を追加</strong> '
+                         f'<a href="{audit}#update-{latest_update["checked_on"].replace("-", "")}">今回の追加内容を見る →</a></p>')
     return f'''<h1>AI QA・テスト支援ツール比較</h1>
 <p class="page-intro">これまで調べた競合、代替サービス、実行基盤を一か所に。機能・作業の流れ・出典から比較できます。</p>
 <div class="catalog-summary" aria-label="掲載状況"><p><strong>{len(products)}</strong><span>掲載対象</span></p><p><strong>{with_media}</strong><span>画像・動画あり</span></p><p><strong>{candidates}</strong><span>現行の確認に保留あり</span></p></div>
 <p class="catalog-intro-links"><a href="{comparison}">同じ項目で比較する →</a><a href="{audit}">掲載漏れの確認・更新内容</a><a href="{inventory}">掲載範囲・確認状況を見る</a></p>
+{update_notice}
 <p class="muted">一覧更新 {catalog["updated_on"]}。機能・価格の確認日は各ページに記載しています。候補や研究も含むため、掲載数は競合企業数ではありません。</p>
 <div data-filter-root>{filter_controls(products, "directory")}<ul class="directory-grid" data-filter-list>{"".join(cards)}</ul></div>
 <p class="muted">画像・動画は公開素材と実操作の記録を区別しています。今回追加した公開資料の読解は、製品の実操作検証を意味しません。</p>'''
@@ -230,7 +237,7 @@ def product_document(product):
     if status == "candidate":
         scope = product.get("retrieval_scope", "過去の比較資料に挙がった候補です。公式情報、現行の提供状況、製品の同一性の確認が残っています。")
     parts = [f'# {product["name"]} — 機能・導線・出典',
-             f'{date_label(product)}。一覧への統合：2026-12-20。\n\n[製品一覧](../index.md)・[比較表](../catalog-comparison.md)・[掲載範囲](../competitor-inventory.md)',
+             f'{date_label(product)}。一覧への追加：{product.get("listed_on", "2026-12-20")}。\n\n[製品一覧](../index.md)・[比較表](../catalog-comparison.md)・[掲載範囲](../competitor-inventory.md)',
              f'**分類：{CATEGORIES[product["category"]]} / {STATUSES[status]}**',
              f'別名・関連名称：{aliases}' if aliases else "",
              review_document(product),
@@ -285,6 +292,9 @@ def sync_inventory(catalog):
     text = path.read_text()
     products = catalog["products"]
     counts = Counter(product["status"] for product in products)
+    text = re.sub(r"一覧更新：[^。]+。", f'一覧更新：{catalog["updated_on"]}。', text, count=1)
+    text = text.replace("今回、公開資料を確認", STATUSES["verified"])
+    text = text.replace("今回、公式ページなどの公開資料を読解。", "各ページの確認日に、公式ページなどの公開資料を読解。")
     text = re.sub(r"\*\*\d+件\*\*", f"**{len(products)}件**", text, count=1)
     for status, label in STATUSES.items():
         text = re.sub(rf"\| {re.escape(label)} \| \d+ \|", f"| {label} | {counts[status]} |", text)
@@ -316,17 +326,35 @@ def sync_coverage_review(catalog):
     by_slug = {p["slug"]: p for p in products}
     additions = review["additions"]
     added_slugs = {item["slug"] for item in additions}
-    existing = [p for p in products if p["slug"] not in added_slugs]
-    counts = Counter(p.get("current_check", {}).get("outcome", "") for p in existing)
+    batches = catalog.get("update_batches", [])
+    later_slugs = {item["slug"] for batch in batches for item in batch["additions"]}
+    existing = [p for p in products if p["slug"] not in added_slugs | later_slugs]
+    counts = review.get("outcome_counts") or Counter(p.get("current_check", {}).get("outcome", "") for p in existing)
     missing = [a for a in additions if a["reason"] != "更新確認で発見した後継製品"]
     unresolved = [p for p in products if p.get("current_check", {}).get("outcome") == "unresolved"]
     def cell(value):
         return str(value).replace("|", "／").replace("\n", " ")
     def product_link(p):
         return f'[{p["name"]}](competitor-products/{p["slug"]}.md)'
-    parts = ['# 掲載漏れの確認と更新結果', f'確認日：{catalog["updated_on"]}。',
+    parts = ['# 掲載漏れの確認と更新結果', f'一覧更新日：{catalog["updated_on"]}。現在の掲載対象：**{len(products)}件**。',
              '[製品一覧](index.md)・[比較表](catalog-comparison.md)・[確認結果を含むCSV](catalog.csv)・[出典つきJSON](catalog.json)',
-             f'以前の{review["baseline_count"]}件には、過去に調査済みの対象の掲載漏れがありました。今回、**{len(missing)}件**を本編に補い、更新確認で発見した後継製品も追加して、掲載対象は**{len(products)}件**になりました。Sauce Labsは参照付録からの移動です。件数は製品・サービス・基盤・研究・未同定候補の合計で、競合企業数ではありません。',
+             '件数は製品・サービス・基盤・研究・未同定候補の合計で、競合企業数ではありません。製品ごとの確認日は各詳細ページに記載しています。']
+    for batch in reversed(batches):
+        parts += [f'<h2 id="update-{batch["checked_on"].replace("-", "")}">{batch["checked_on"]}：未掲載の対象を追加</h2>',
+                  f'前回の**{batch["baseline_count"]}件**に**{len(batch["additions"])}件**を追加し、この更新後は**{batch["baseline_count"] + len(batch["additions"])}件**になりました。',
+                  bullet_lines(batch.get("scope", [])),
+                  '| 追加対象 | 分野 | 掲載理由・確認した特徴 |\n| --- | --- | --- |']
+        for item in batch["additions"]:
+            p = by_slug[item["slug"]]
+            parts.append(f'| {product_link(p)} | {CATEGORIES[p["category"]]} | {cell(item["reason"])} |')
+        if batch.get("updated"):
+            parts += ['### 既存項目の更新', '| 対象 | 更新内容 |\n| --- | --- |']
+            for item in batch["updated"]:
+                parts.append(f'| {product_link(by_slug[item["slug"]])} | {cell(item["reason"])} |')
+        if batch.get("notes"):
+            parts += ['### 重複・掲載範囲の確認', bullet_lines(batch["notes"])]
+    parts += [f'## {review.get("checked_on", "2026-12-20")}：過去の調査との照合',
+             f'以前の{review["baseline_count"]}件には、過去に調査済みの対象の掲載漏れがありました。この照合で**{len(missing)}件**を本編に補い、更新確認で発見した後継製品も追加して、当時の掲載対象は**{review["baseline_count"] + len(additions)}件**になりました。Sauce Labsは参照付録からの移動です。',
              '## 確認した範囲', bullet_lines(review["source_scope"]),
              '[過去の調査名と掲載先の対応表](coverage-mapping.md)には、初期比較・世界市場・国内調査・9月の台帳で回収した93行の名称と、掲載先・重複・除外の扱いを載せています。同じ製品が複数の調査に出るため、93製品という意味ではありません。',
              '## 全チャットを確認できたか', bullet_lines(review["limitations"]),
@@ -345,8 +373,9 @@ def sync_coverage_review(catalog):
     for slug in review["highlights"]:
         if slug in by_slug:
             p=by_slug[slug]
-            parts.append(f'| {product_link(p)} | {cell(" / ".join(p.get("current_check", {}).get("notes", [])))} |')
-    parts += ['## 確認が残る対象',
+            notes = review.get("highlight_notes", {}).get(slug, p.get("current_check", {}).get("notes", []))
+            parts.append(f'| {product_link(p)} | {cell(" / ".join(notes))} |')
+    parts += ['## 現在のカタログで確認が残る対象',
               '公式ページの取得制約、同名製品、提供範囲の不明確さを残しています。取得できないことだけで終了や非対応とは判断していません。',
               '| 対象 | 確認が残る理由 |\n| --- | --- |']
     for p in unresolved:

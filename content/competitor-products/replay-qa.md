@@ -1,10 +1,10 @@
 # Replay QA — 機能・導線・出典
 
-公開資料を確認：2026-12-20。一覧への統合：2026-12-20。
+公開資料を確認：2026-12-20。一覧への追加：2026-12-20。
 
 [製品一覧](../index.md)・[比較表](../catalog-comparison.md)・[掲載範囲](../competitor-inventory.md)
 
-**分類：AIテスト・回帰 / 今回、公開資料を確認**
+**分類：AIテスト・回帰 / 公開資料を確認済み**
 
 別名・関連名称：Replay.io Automated QA Testing
 
